@@ -1,5 +1,21 @@
 [
  {
+  "company": "Airwallex",
+  "title": "Senior Software Engineer Backend, Billing",
+  "location": "SG - Singapore",
+  "url": "https://jobs.ashbyhq.com/airwallex/89024599-bb13-4208-815f-5a80a9e83967",
+  "posted": "2026-11-30",
+  "ai": false
+ },
+ {
+  "company": "Agoda",
+  "title": "[Tech Cooperative Internship 2027] Software Engineer in Back End intern (6 months)",
+  "location": "Singapore",
+  "url": "https://job-boards.greenhouse.io/agoda/jobs/8416604",
+  "posted": "2026-11-29",
+  "ai": false
+ },
+ {
   "company": "Thunes",
   "title": "Product Manager - AI & Automation",
   "location": "Singapore, Central, Singapore",
@@ -17,7 +33,7 @@
  },
  {
   "company": "Binance",
-  "title": "Senior Software Engineer – Developer Experience & Supply Chain Security",
+  "title": "Senior Software Engineer – Platform & Supply Chain Security",
   "location": "Singapore",
   "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5048967101",
   "posted": "2026-11-27",
@@ -107,7 +123,7 @@
   "company": "Twilio",
   "title": "Presales Architect",
   "location": "Remote - Singapore",
-  "url": "https://job-boards.greenhouse.io/twilio/jobs/8405801",
+  "url": "https://job-boards.greenhouse.io/twilio/jobs/8405829",
   "posted": "2026-11-24",
   "ai": false
  },
@@ -115,7 +131,7 @@
   "company": "Twilio",
   "title": "Presales Architect",
   "location": "Remote - Singapore",
-  "url": "https://job-boards.greenhouse.io/twilio/jobs/8405829",
+  "url": "https://job-boards.greenhouse.io/twilio/jobs/8405801",
   "posted": "2026-11-24",
   "ai": false
  },
@@ -412,14 +428,6 @@
   "title": "Senior Software Engineer, Infra (Cloud & Security)",
   "location": "SG - Singapore",
   "url": "https://jobs.ashbyhq.com/airwallex/9d770432-8a34-44d4-9273-6dbce7d93aeb",
-  "posted": "2026-11-11",
-  "ai": false
- },
- {
-  "company": "Adyen",
-  "title": "Technical Support Engineer",
-  "location": "Singapore",
-  "url": "https://job-boards.greenhouse.io/adyen/jobs/8352219",
   "posted": "2026-11-11",
   "ai": false
  },
@@ -1257,7 +1265,7 @@
  },
  {
   "company": "Airwallex",
-  "title": "Senior Data Scientist, Anaytics (Risk & Compliance)",
+  "title": "Senior Data Scientist, Analytics (Risk & Compliance)",
   "location": "SG - Singapore",
   "url": "https://jobs.ashbyhq.com/airwallex/70f6500b-5b70-485e-88b0-9ab77d739a7e",
   "posted": "2026-10-05",
@@ -1512,14 +1520,6 @@
   "ai": false
  },
  {
-  "company": "OpenAI",
-  "title": "Manager, Applied AI Engineering (Southeast Asia)",
-  "location": "Singapore",
-  "url": "https://jobs.ashbyhq.com/openai/41df4950-f6b1-4f97-8b29-cd0a11f19e25",
-  "posted": "2026-09-09",
-  "ai": true
- },
- {
   "company": "Databricks",
   "title": "Sr. Solutions Architect",
   "location": "Singapore",
@@ -1689,7 +1689,7 @@
  },
  {
   "company": "MongoDB",
-  "title": "Senior Solutions Architect",
+  "title": "Senior Solutions Architect (Thai Speaking)",
   "location": "Singapore",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8152623",
   "posted": "2026-08-25",
@@ -1860,14 +1860,6 @@
   "title": "Staff/Senior Java Engineer, OKX Web3 Wallet",
   "location": "Hong Kong, Hong Kong SAR; Singapore, Singapore",
   "url": "https://job-boards.greenhouse.io/okx/jobs/7821268003",
-  "posted": "2026-07-30",
-  "ai": false
- },
- {
-  "company": "Adyen",
-  "title": "Compliance Officer - Financial & Data Integrity Programs",
-  "location": "Singapore",
-  "url": "https://job-boards.greenhouse.io/adyen/jobs/8055561",
   "posted": "2026-07-30",
   "ai": false
  },
@@ -2174,6 +2166,14 @@
   "url": "https://job-boards.greenhouse.io/okx/jobs/7777028003",
   "posted": "2026-06-17",
   "ai": true
+ },
+ {
+  "company": "OKX",
+  "title": "Senior/Staff Software Engineer, Liquidity Platform",
+  "location": "Hong Kong, Hong Kong SAR; Singapore, Singapore",
+  "url": "https://job-boards.greenhouse.io/okx/jobs/7774178003",
+  "posted": "2026-06-16",
+  "ai": false
  },
  {
   "company": "Sierra",
@@ -2605,6 +2605,14 @@
   "location": "Singapore, Singapore",
   "url": "https://job-boards.greenhouse.io/okx/jobs/7596531003",
   "posted": "2026-01-27",
+  "ai": false
+ },
+ {
+  "company": "OKX",
+  "title": "Senior/Staff Engineer, P2P Trading",
+  "location": "Hong Kong, Hong Kong SAR; Singapore, Singapore",
+  "url": "https://job-boards.greenhouse.io/okx/jobs/7601870003",
+  "posted": "2026-01-23",
   "ai": false
  },
  {
