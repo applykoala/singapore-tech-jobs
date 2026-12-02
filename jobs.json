@@ -1,7 +1,15 @@
 [
  {
+  "company": "Xendit",
+  "title": "Salesforce Engineer",
+  "location": "Singapore, Singapore",
+  "url": "https://job-boards.greenhouse.io/xendit/jobs/8221923003",
+  "posted": "2026-12-01",
+  "ai": false
+ },
+ {
   "company": "Binance",
-  "title": "Senior Software Engineer, Developer Platform",
+  "title": "DevOps Platform Engineer",
   "location": "Singapore",
   "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5041039101",
   "posted": "2026-12-01",
@@ -616,14 +624,6 @@
   "ai": true
  },
  {
-  "company": "Snowflake",
-  "title": "Senior AI/ML Architect, Applied Field Engineering/Field CTO",
-  "location": "SG-Singapore",
-  "url": "https://jobs.ashbyhq.com/snowflake/30e6db17-33e6-4c5e-b2d0-8d0a7d5ab60e",
-  "posted": "2026-11-02",
-  "ai": true
- },
- {
   "company": "Ripple",
   "title": "Senior Cloud Architect",
   "location": "Singapore",
@@ -968,14 +968,6 @@
   "ai": false
  },
  {
-  "company": "Snowflake",
-  "title": "Senior Solution Engineer (Expansion)",
-  "location": "SG-Singapore",
-  "url": "https://jobs.ashbyhq.com/snowflake/53062740-a42c-4fd2-8c33-c4d5dbee27bf",
-  "posted": "2026-10-15",
-  "ai": false
- },
- {
   "company": "Binance",
   "title": "Senior Android Developer - Cryptographic",
   "location": "Hong Kong; Singapore; Taiwan",
@@ -1066,16 +1058,16 @@
  {
   "company": "Binance",
   "title": "Pioneer Talent Program - Applied Data Scientist",
-  "location": "Hong Kong; Singapore",
-  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002575101",
+  "location": "Hong Kong; Singapore; Taiwan",
+  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002729101",
   "posted": "2026-10-13",
   "ai": false
  },
  {
   "company": "Binance",
   "title": "Pioneer Talent Program - Applied Data Scientist",
-  "location": "Hong Kong; Singapore; Taiwan",
-  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002729101",
+  "location": "Hong Kong; Singapore",
+  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002575101",
   "posted": "2026-10-13",
   "ai": false
  },
@@ -1165,14 +1157,6 @@
   "location": "Hong Kong; Singapore",
   "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002679101",
   "posted": "2026-10-12",
-  "ai": false
- },
- {
-  "company": "Thunes",
-  "title": "Software Engineer (B2B/B2X)",
-  "location": "Singapore, Central, Singapore",
-  "url": "https://www.thunes.com/jobs/8011541003?gh_jid=8011541003",
-  "posted": "2026-10-09",
   "ai": false
  },
  {
@@ -1669,14 +1653,6 @@
   "location": "Singapore",
   "url": "https://www.janestreet.com/join-jane-street/apply/8646746002?gh_jid=8646746002",
   "posted": "2026-08-31",
-  "ai": false
- },
- {
-  "company": "Gemini",
-  "title": "Senior Software Engineer, Invest / Trade (Full Stack, React)",
-  "location": "Singapore, Singapore",
-  "url": "https://boards.greenhouse.io/embed/job_app?for=gemini&token=8164166&gh_jid=8164166",
-  "posted": "2026-08-30",
   "ai": false
  },
  {
@@ -2736,14 +2712,6 @@
   "ai": false
  },
  {
-  "company": "Airwallex",
-  "title": "Engineering Manager, Financial Platform",
-  "location": "SG - Singapore",
-  "url": "https://jobs.ashbyhq.com/airwallex/8323ef8a-a728-41a6-a82d-addb2d645a85",
-  "posted": "2025-08-14",
-  "ai": false
- },
- {
   "company": "OKX",
   "title": "Senior Staff Software Engineer, Trading Service (Retail Trading)",
   "location": "Singapore, Singapore",
@@ -2861,14 +2829,6 @@
   "location": "Singapore, Singapore",
   "url": "https://job-boards.greenhouse.io/okx/jobs/6498663003",
   "posted": "2025-03-04",
-  "ai": false
- },
- {
-  "company": "Akuna Capital",
-  "title": "Systems Engineer",
-  "location": "Singapore",
-  "url": "https://www.akunacapital.com/careers/job/6632731/?gh_jid=6632731",
-  "posted": "2025-02-14",
   "ai": false
  },
  {
