@@ -1,5 +1,45 @@
 [
  {
+  "company": "OpenAI",
+  "title": "Applied AI Engineer, Startups",
+  "location": "Singapore",
+  "url": "https://jobs.ashbyhq.com/openai/a49dc6f5-752e-4c4b-9e48-1e73d6981220",
+  "posted": "2026-12-03",
+  "ai": true
+ },
+ {
+  "company": "Databricks",
+  "title": "Solutions Architect",
+  "location": "Singapore",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8937340002",
+  "posted": "2026-12-03",
+  "ai": false
+ },
+ {
+  "company": "Binance",
+  "title": "Senior Security Architect - SPIFFE / SPIRE",
+  "location": "Singapore",
+  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5049681101",
+  "posted": "2026-12-03",
+  "ai": false
+ },
+ {
+  "company": "Binance",
+  "title": "Senior Internal Auditor – QA, Methodology and Reporting Lead",
+  "location": "Hong Kong; Malaysia; Singapore",
+  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5057004101",
+  "posted": "2026-12-03",
+  "ai": false
+ },
+ {
+  "company": "Jump Trading",
+  "title": "Python Software Engineer",
+  "location": "Singapore, Hong Kong",
+  "url": "https://www.jumptrading.com/hr/job?gh_jid=8377367",
+  "posted": "2026-12-02",
+  "ai": false
+ },
+ {
   "company": "Xendit",
   "title": "Salesforce Engineer",
   "location": "Singapore, Singapore",
@@ -9,18 +49,10 @@
  },
  {
   "company": "Binance",
-  "title": "DevOps Platform Engineer",
-  "location": "Singapore",
+  "title": "Platform Engineer (CI/CD & Developer Productivity) - Fully Remote",
+  "location": "Australia; Hong Kong; Malaysia; New Zealand; Singapore; Taiwan",
   "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5041039101",
   "posted": "2026-12-01",
-  "ai": false
- },
- {
-  "company": "Binance",
-  "title": "Senior Software Engineer (Java)",
-  "location": "Singapore",
-  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5055543101",
-  "posted": "2026-11-30",
   "ai": false
  },
  {
@@ -73,8 +105,8 @@
  },
  {
   "company": "Binance",
-  "title": "Senior Software Engineer – Platform & Supply Chain Security",
-  "location": "Singapore",
+  "title": "Senior Software Engineer (Security) – Platform & Supply Chain Security (Fully Remote)",
+  "location": "Australia; Hong Kong; Malaysia; New Zealand; Singapore; Taiwan",
   "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5048967101",
   "posted": "2026-11-27",
   "ai": false
@@ -163,7 +195,7 @@
   "company": "Twilio",
   "title": "Presales Architect",
   "location": "Remote - Singapore",
-  "url": "https://job-boards.greenhouse.io/twilio/jobs/8405801",
+  "url": "https://job-boards.greenhouse.io/twilio/jobs/8405829",
   "posted": "2026-11-24",
   "ai": false
  },
@@ -171,7 +203,7 @@
   "company": "Twilio",
   "title": "Presales Architect",
   "location": "Remote - Singapore",
-  "url": "https://job-boards.greenhouse.io/twilio/jobs/8405829",
+  "url": "https://job-boards.greenhouse.io/twilio/jobs/8405801",
   "posted": "2026-11-24",
   "ai": false
  },
@@ -736,14 +768,6 @@
   "ai": false
  },
  {
-  "company": "Coinbase",
-  "title": "Regional Security Manager, APAC",
-  "location": "Remote - Singapore",
-  "url": "https://www.coinbase.com/careers/positions/8312623?gh_jid=8312623",
-  "posted": "2026-10-26",
-  "ai": false
- },
- {
   "company": "Binance",
   "title": "Techops Engineer",
   "location": "Singapore",
@@ -1180,22 +1204,6 @@
   "title": "Analytics Engineer",
   "location": "Singapore",
   "url": "https://www.workato.com/careers?gh_jid=8870119002#open-roles",
-  "posted": "2026-10-08",
-  "ai": false
- },
- {
-  "company": "OpenAI",
-  "title": "Applied AI Engineer, Codex",
-  "location": "Singapore",
-  "url": "https://jobs.ashbyhq.com/openai/02ec1893-17df-420c-8d19-48eca8edd884",
-  "posted": "2026-10-08",
-  "ai": true
- },
- {
-  "company": "Block",
-  "title": "Foundry Interface Engineer",
-  "location": "Singapore, Singapore",
-  "url": "http://block.xyz/careers/jobs/5445289008?gh_jid=5445289008",
   "posted": "2026-10-08",
   "ai": false
  },
@@ -1729,14 +1737,6 @@
  },
  {
   "company": "Thunes",
-  "title": "Software Engineering Lead (Core)",
-  "location": "Singapore, Central, Singapore",
-  "url": "https://www.thunes.com/jobs/7869356003?gh_jid=7869356003",
-  "posted": "2026-08-20",
-  "ai": false
- },
- {
-  "company": "Thunes",
   "title": "Senior Software Engineer (Core)",
   "location": "Singapore, Central, Singapore",
   "url": "https://www.thunes.com/jobs/7869355003?gh_jid=7869355003",
@@ -1925,14 +1925,6 @@
   "location": "Singapore",
   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8555674002",
   "posted": "2026-07-09",
-  "ai": false
- },
- {
-  "company": "Stripe",
-  "title": "Data Scientist",
-  "location": "Singapore",
-  "url": "https://stripe.com/jobs/search?gh_jid=8043052",
-  "posted": "2026-07-08",
   "ai": false
  },
  {
@@ -2157,14 +2149,6 @@
   "location": "Singapore",
   "url": "https://jobs.ashbyhq.com/Sierra/b37a6f9e-53c7-4c47-beb5-1ab4451f3001",
   "posted": "2026-06-12",
-  "ai": false
- },
- {
-  "company": "Databricks",
-  "title": "Solutions Architect (Lakebase)",
-  "location": "Singapore",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8567985002",
-  "posted": "2026-06-11",
   "ai": false
  },
  {

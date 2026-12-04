@@ -2,7 +2,7 @@
 
 Software, AI and data jobs in Singapore, taken straight from the companies' own career pages and refreshed every day.
 
-**392 open roles at 37 companies** · updated 2026-12-02
+**390 open roles at 36 companies** · updated 2026-12-04
 
 Every link goes to the company's official posting. The list is built by [`update.py`](update.py) from the public job boards
 (Greenhouse, Lever, Ashby) of the companies in [`companies.json`](companies.json), and keeps only roles located in Singapore.
@@ -15,69 +15,69 @@ Every link goes to the company's official posting. The list is built by [`update
 
 | Company | Role | Location | Link | Posted |
 |---|---|---|---|---|
-| **Binance** | AI Agent Product Manager | Hong Kong; Singapore | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5025840101) | 2d |
-| **Thunes** | Product Manager - AI & Automation | Singapore, Central, Singapore | [Apply](https://www.thunes.com/jobs/8207888003?gh_jid=8207888003) | 5d |
-| **OKX** | Senior Product Manager, DevOps and AI Agent | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/8217487003) | 6d |
-| **OpenAI** | Manager, Applied AI Architects (Singapore) | Singapore | [Apply](https://jobs.ashbyhq.com/openai/143198ab-45e9-4ece-8604-d402b50cc3a9) | 8d |
-| **Binance** | AI Security Engineer (APAC Remote) | Hong Kong; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5030531101) | 8d |
-| **Binance** | AI Engineer （internal tool) | Hong Kong; Singapore | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5041060101) | 8d |
-| **Agoda** | Staff AI Security Researcher, Singapore based | Guoco, Singapore | [Apply](https://job-boards.greenhouse.io/agoda/jobs/8323409) | 8d |
-| **OKX** | Staff Engineer, Machine Learning & Data Infrastructure | APAC; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/8206913003) | 15d |
-| **Thunes** | AI Engineer | Singapore, Central, Singapore | [Apply](https://www.thunes.com/jobs/8204609003?gh_jid=8204609003) | 16d |
-| **Stripe** | Solution Architect, Metronome (AI Native) | Singapore | [Apply](https://stripe.com/jobs/search?gh_jid=8338845) | 19d |
-| **Binance** | Data Scientist – Computer Vision / AI Manipulation Detection (Risk AI) | Australia; Hong Kong; Singapore; Taiwan; Thailand | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5032464101) | 22d |
-| **Binance** | Data Analyst (AI compliance) | Hong Kong; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5024711101) | 26d |
-| **OpenAI** | AI Deployment Manager | Singapore | [Apply](https://jobs.ashbyhq.com/openai/c2016d32-1994-471d-8900-1b49259c647c) | 27d |
-| **Anthropic** | Head of ASEAN, Applied AI | Singapore | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5424312008) | 29d |
-| **Airwallex** | Staff Data Engineer, Data and AI, Customer Data Platform | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/e77c835b-90e8-4d77-9a44-38d2f6d929fd) | 29d |
-| **Airwallex** | Senior Data Engineer, Data and AI, Customer Data Platform | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/7b252696-914f-49a9-86ff-5a6b10136219) | 29d |
-| **OKX** | Senior Finance Transformation & Strategy PMO (BI / AI) | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/8042491003) | 40d |
-| **Binance** | Financial Data Engineer, Stock & AI Data（APAC - Remote) | Australia; Hong Kong; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5014488101) | 40d |
-| **OpenAI** | Applied AI Engineer, Startups (Mandarin-speaking) | Singapore | [Apply](https://jobs.ashbyhq.com/openai/502fcf97-75b2-4e54-9957-a29cee8eb1ca) | 44d |
-| **Binance** | LLM Data Scientist/Algorithm Engineer (Top Talent Program) | Australia; Hong Kong; New Zealand; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5009522101) | 45d |
-| **Binance** | Full Stack Engineer (Web,Frontend Oriented) — AI Facial Recognition, Identity & Security (Fully Remote) | Australia; Hong Kong; New Zealand; Singapore; Taiwan; United Arab Emirates | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5007086101) | 45d |
-| **Binance** | LLM Applied Data Scientist (RAG/ NLP) | Hong Kong; Singapore | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5002635101) | 50d |
-| **Binance** | Financial Data Engineer, AI/LLM | Hong Kong; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5002687101) | 50d |
-| **Binance** | AI Product Manager | Singapore | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5002533101) | 50d |
-| **Binance** | AI Agent  Engineer | Hong Kong; Singapore | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5002667101) | 50d |
-| **Binance** | AI & Recommendation Product Manager | Hong Kong; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5002703101) | 50d |
-| **OKX** | Senior Product Director, AI & Agent | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/8018487003) | 54d |
-| **OpenAI** | Applied AI Engineer, Codex | Singapore | [Apply](https://jobs.ashbyhq.com/openai/02ec1893-17df-420c-8d19-48eca8edd884) | 55d |
-| **Airwallex** | Senior Software Engineer, Machine Learning Platform | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/89fccb81-c8cc-4769-be0c-9ed078e1a03b) | 55d |
-| **Agoda** | Staff Software Engineer, GenAI | Singapore | [Apply](https://job-boards.greenhouse.io/agoda/jobs/8263843) | 55d |
-| **Agoda** | Senior AI Security Researcher, Singapore based | Singapore | [Apply](https://job-boards.greenhouse.io/agoda/jobs/8239196) | 63d |
-| **OpenAI** | AI Support Engineer - Singapore (Weekend Shift) | Singapore | [Apply](https://jobs.ashbyhq.com/openai/bfd83255-8491-4c92-be4d-04dd0911cbe6) | 64d |
-| **OpenAI** | Applied AI Engineer | Singapore | [Apply](https://jobs.ashbyhq.com/openai/8acfba11-707e-4d8e-a860-88643fae24ba) | 78d |
-| **Databricks** | Sr. Specialist Solutions Architect (AI/ML) | Singapore | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8762362002) | 91d |
-| **OpenAI** | AI Support Engineer - Singapore (Korean Speaking) | Singapore | [Apply](https://jobs.ashbyhq.com/openai/c8270289-d73d-4ad6-8cae-2b537f8d9062) | 92d |
-| **OpenAI** | Applied AI Architect | Singapore | [Apply](https://jobs.ashbyhq.com/openai/b8fbe6d1-6363-4366-8484-de32cf4d1410) | 93d |
-| **Airwallex** | Lead AI Engineer | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/02234e0a-e1fc-4b23-b3e6-513200e4ff80) | 98d |
-| **Airwallex** | Senior AI Engineer (Risk & Payments) | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/c7070452-6ec6-443c-8015-db339403634a) | 99d |
-| **Jump Trading** | Campus AI/ML Researcher (Intern) | Hong Kong; Shanghai; Singapore | [Apply](https://www.jumptrading.com/hr/job?gh_jid=8027938) | 100d |
-| **OKX** | Senior Product Manager, AI Risk Strategy (Buy/Sell Crypto) | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7899835003) | 105d |
-| **OKX** | AI Enablement Project Director | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7814862003) | 131d |
-| **OpenAI** | AI Support Engineer - Singapore | Singapore | [Apply](https://jobs.ashbyhq.com/openai/278990f1-59be-41ee-aad2-a9c69c5c7064) | 133d |
-| **OpenAI** | Applied AI Engineer, Cyber | Singapore | [Apply](https://jobs.ashbyhq.com/openai/29f15e50-1611-4256-afad-03b7df0b7aa7) | 147d |
-| **OKX** | Growth & AI Initiatives Manager 增长与 AI 专项经理 | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7762046003) | 153d |
-| **OKX** | Principal/Senior Product Manager, AI & Web3 Wallet | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7777028003) | 168d |
-| **OKX** | AI Application Architect | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7761002003) | 183d |
-| **OKX** | Senior Risk Manager, Trading (AI-Augmented Operations) | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7718885003) | 218d |
-| **OKX** | Product Manager / Director, AI Trading | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7712844003) | 222d |
-| **OKX** | Senior/Staff Engineer, AI Agent Development | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7699598003) | 232d |
-| **OKX** | Head of Product, AI and Agent | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7691998003) | 239d |
-| **OKX** | Vice President, AI Strategy & Transformation | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7684887003) | 246d |
-| **OKX** | Senior AI Engineer, Identity Risk & Trust | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7675050003) | 254d |
-| **OKX** | Growth & AI Initiatives Manager | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7668551003) | 254d |
-| **Airwallex** | Senior Data Platform Engineer, Knowledge Platform & AI Enablement | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/6e975468-e033-4f50-95fe-0f4351457003) | 271d |
-| **OKX** | Principal AI Engineer, Chatbot Development | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7648781003) | 275d |
-| **Workato** | Senior Infrastructure Engineer (AI Lab) | Singapore | [Apply](https://www.workato.com/careers?gh_jid=8288630002#open-roles) | 296d |
-| **OKX** | Principal/Senior Product Manager, AI and Agent | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7531921003) | 379d |
-| **OKX** | Principal AI Engineer, AI Agent Development | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/6690158003) | 467d |
-| **Airwallex** | Staff AI Engineer | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/260fdad2-74f5-4b94-b7af-caa7eec0393e) | 560d |
-| **Airwallex** | Senior AI Engineer | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/f5c945c9-dc25-4b35-a6bd-ae2fef539727) | 560d |
-| **Jump Trading** | Research Engineer \| AI Agents | Singapore | [Apply](https://www.jumptrading.com/hr/job?gh_jid=6881808) | 569d |
-| **Jump Trading** | Deep Learning Researcher \| Trading Team | Shanghai, Singapore or Hong Kong | [Apply](https://www.jumptrading.com/hr/job?gh_jid=6603013) | 666d |
-| **Squarepoint Capital** | Junior Quant Researcher - ML Alpha Research | London, New York, Singapore, Boston, Paris, Zug, Geneva, Hong Kong, Bangalore | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=6069464&gh_jid=6069464) | 874d |
+| **OpenAI** | Applied AI Engineer, Startups | Singapore | [Apply](https://jobs.ashbyhq.com/openai/a49dc6f5-752e-4c4b-9e48-1e73d6981220) | 1d |
+| **Binance** | AI Agent Product Manager | Hong Kong; Singapore | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5025840101) | 4d |
+| **Thunes** | Product Manager - AI & Automation | Singapore, Central, Singapore | [Apply](https://www.thunes.com/jobs/8207888003?gh_jid=8207888003) | 7d |
+| **OKX** | Senior Product Manager, DevOps and AI Agent | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/8217487003) | 8d |
+| **OpenAI** | Manager, Applied AI Architects (Singapore) | Singapore | [Apply](https://jobs.ashbyhq.com/openai/143198ab-45e9-4ece-8604-d402b50cc3a9) | 10d |
+| **Binance** | AI Security Engineer (APAC Remote) | Hong Kong; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5030531101) | 10d |
+| **Binance** | AI Engineer （internal tool) | Hong Kong; Singapore | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5041060101) | 10d |
+| **Agoda** | Staff AI Security Researcher, Singapore based | Guoco, Singapore | [Apply](https://job-boards.greenhouse.io/agoda/jobs/8323409) | 10d |
+| **OKX** | Staff Engineer, Machine Learning & Data Infrastructure | APAC; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/8206913003) | 17d |
+| **Thunes** | AI Engineer | Singapore, Central, Singapore | [Apply](https://www.thunes.com/jobs/8204609003?gh_jid=8204609003) | 18d |
+| **Stripe** | Solution Architect, Metronome (AI Native) | Singapore | [Apply](https://stripe.com/jobs/search?gh_jid=8338845) | 21d |
+| **Binance** | Data Scientist – Computer Vision / AI Manipulation Detection (Risk AI) | Australia; Hong Kong; Singapore; Taiwan; Thailand | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5032464101) | 24d |
+| **Binance** | Data Analyst (AI compliance) | Hong Kong; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5024711101) | 28d |
+| **OpenAI** | AI Deployment Manager | Singapore | [Apply](https://jobs.ashbyhq.com/openai/c2016d32-1994-471d-8900-1b49259c647c) | 29d |
+| **Anthropic** | Head of ASEAN, Applied AI | Singapore | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5424312008) | 31d |
+| **Airwallex** | Staff Data Engineer, Data and AI, Customer Data Platform | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/e77c835b-90e8-4d77-9a44-38d2f6d929fd) | 31d |
+| **Airwallex** | Senior Data Engineer, Data and AI, Customer Data Platform | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/7b252696-914f-49a9-86ff-5a6b10136219) | 31d |
+| **OKX** | Senior Finance Transformation & Strategy PMO (BI / AI) | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/8042491003) | 42d |
+| **Binance** | Financial Data Engineer, Stock & AI Data（APAC - Remote) | Australia; Hong Kong; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5014488101) | 42d |
+| **OpenAI** | Applied AI Engineer, Startups (Mandarin-speaking) | Singapore | [Apply](https://jobs.ashbyhq.com/openai/502fcf97-75b2-4e54-9957-a29cee8eb1ca) | 46d |
+| **Binance** | LLM Data Scientist/Algorithm Engineer (Top Talent Program) | Australia; Hong Kong; New Zealand; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5009522101) | 47d |
+| **Binance** | Full Stack Engineer (Web,Frontend Oriented) — AI Facial Recognition, Identity & Security (Fully Remote) | Australia; Hong Kong; New Zealand; Singapore; Taiwan; United Arab Emirates | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5007086101) | 47d |
+| **Binance** | LLM Applied Data Scientist (RAG/ NLP) | Hong Kong; Singapore | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5002635101) | 52d |
+| **Binance** | Financial Data Engineer, AI/LLM | Hong Kong; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5002687101) | 52d |
+| **Binance** | AI Product Manager | Singapore | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5002533101) | 52d |
+| **Binance** | AI Agent  Engineer | Hong Kong; Singapore | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5002667101) | 52d |
+| **Binance** | AI & Recommendation Product Manager | Hong Kong; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5002703101) | 52d |
+| **OKX** | Senior Product Director, AI & Agent | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/8018487003) | 56d |
+| **Airwallex** | Senior Software Engineer, Machine Learning Platform | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/89fccb81-c8cc-4769-be0c-9ed078e1a03b) | 57d |
+| **Agoda** | Staff Software Engineer, GenAI | Singapore | [Apply](https://job-boards.greenhouse.io/agoda/jobs/8263843) | 57d |
+| **Agoda** | Senior AI Security Researcher, Singapore based | Singapore | [Apply](https://job-boards.greenhouse.io/agoda/jobs/8239196) | 65d |
+| **OpenAI** | AI Support Engineer - Singapore (Weekend Shift) | Singapore | [Apply](https://jobs.ashbyhq.com/openai/bfd83255-8491-4c92-be4d-04dd0911cbe6) | 66d |
+| **OpenAI** | Applied AI Engineer | Singapore | [Apply](https://jobs.ashbyhq.com/openai/8acfba11-707e-4d8e-a860-88643fae24ba) | 80d |
+| **Databricks** | Sr. Specialist Solutions Architect (AI/ML) | Singapore | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8762362002) | 93d |
+| **OpenAI** | AI Support Engineer - Singapore (Korean Speaking) | Singapore | [Apply](https://jobs.ashbyhq.com/openai/c8270289-d73d-4ad6-8cae-2b537f8d9062) | 94d |
+| **OpenAI** | Applied AI Architect | Singapore | [Apply](https://jobs.ashbyhq.com/openai/b8fbe6d1-6363-4366-8484-de32cf4d1410) | 95d |
+| **Airwallex** | Lead AI Engineer | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/02234e0a-e1fc-4b23-b3e6-513200e4ff80) | 100d |
+| **Airwallex** | Senior AI Engineer (Risk & Payments) | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/c7070452-6ec6-443c-8015-db339403634a) | 101d |
+| **Jump Trading** | Campus AI/ML Researcher (Intern) | Hong Kong; Shanghai; Singapore | [Apply](https://www.jumptrading.com/hr/job?gh_jid=8027938) | 102d |
+| **OKX** | Senior Product Manager, AI Risk Strategy (Buy/Sell Crypto) | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7899835003) | 107d |
+| **OKX** | AI Enablement Project Director | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7814862003) | 133d |
+| **OpenAI** | AI Support Engineer - Singapore | Singapore | [Apply](https://jobs.ashbyhq.com/openai/278990f1-59be-41ee-aad2-a9c69c5c7064) | 135d |
+| **OpenAI** | Applied AI Engineer, Cyber | Singapore | [Apply](https://jobs.ashbyhq.com/openai/29f15e50-1611-4256-afad-03b7df0b7aa7) | 149d |
+| **OKX** | Growth & AI Initiatives Manager 增长与 AI 专项经理 | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7762046003) | 155d |
+| **OKX** | Principal/Senior Product Manager, AI & Web3 Wallet | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7777028003) | 170d |
+| **OKX** | AI Application Architect | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7761002003) | 185d |
+| **OKX** | Senior Risk Manager, Trading (AI-Augmented Operations) | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7718885003) | 220d |
+| **OKX** | Product Manager / Director, AI Trading | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7712844003) | 224d |
+| **OKX** | Senior/Staff Engineer, AI Agent Development | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7699598003) | 234d |
+| **OKX** | Head of Product, AI and Agent | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7691998003) | 241d |
+| **OKX** | Vice President, AI Strategy & Transformation | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7684887003) | 248d |
+| **OKX** | Senior AI Engineer, Identity Risk & Trust | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7675050003) | 256d |
+| **OKX** | Growth & AI Initiatives Manager | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7668551003) | 256d |
+| **Airwallex** | Senior Data Platform Engineer, Knowledge Platform & AI Enablement | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/6e975468-e033-4f50-95fe-0f4351457003) | 273d |
+| **OKX** | Principal AI Engineer, Chatbot Development | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7648781003) | 277d |
+| **Workato** | Senior Infrastructure Engineer (AI Lab) | Singapore | [Apply](https://www.workato.com/careers?gh_jid=8288630002#open-roles) | 298d |
+| **OKX** | Principal/Senior Product Manager, AI and Agent | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7531921003) | 381d |
+| **OKX** | Principal AI Engineer, AI Agent Development | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/6690158003) | 469d |
+| **Airwallex** | Staff AI Engineer | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/260fdad2-74f5-4b94-b7af-caa7eec0393e) | 562d |
+| **Airwallex** | Senior AI Engineer | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/f5c945c9-dc25-4b35-a6bd-ae2fef539727) | 562d |
+| **Jump Trading** | Research Engineer \| AI Agents | Singapore | [Apply](https://www.jumptrading.com/hr/job?gh_jid=6881808) | 571d |
+| **Jump Trading** | Deep Learning Researcher \| Trading Team | Shanghai, Singapore or Hong Kong | [Apply](https://www.jumptrading.com/hr/job?gh_jid=6603013) | 668d |
+| **Squarepoint Capital** | Junior Quant Researcher - ML Alpha Research | London, New York, Singapore, Boston, Paris, Zug, Geneva, Hong Kong, Bangalore | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=6069464&gh_jid=6069464) | 876d |
 
 ## All roles
 
@@ -85,398 +85,396 @@ Newest first.
 
 | Company | Role | Location | Link | Posted |
 |---|---|---|---|---|
-| **Xendit** | Salesforce Engineer | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/xendit/jobs/8221923003) | 1d |
-| **Binance** | DevOps Platform Engineer | Singapore | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5041039101) | 1d |
-| **Binance** | Senior Software Engineer (Java) | Singapore | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5055543101) | 2d |
-| **Binance** | Senior Data Engineer | Hong Kong; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5047457101) | 2d |
-| **Binance** | AI Agent Product Manager | Hong Kong; Singapore | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5025840101) | 2d |
-| **Airwallex** | Staff Software Engineer Backend, Billing | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/56e65cc5-719a-4e23-880e-7131ffb850df) | 2d |
-| **Agoda** | [Tech Cooperative Internship 2027] Software Engineer in Back End intern (6 months) | Singapore | [Apply](https://job-boards.greenhouse.io/agoda/jobs/8416604) | 3d |
-| **Thunes** | Product Manager - AI & Automation | Singapore, Central, Singapore | [Apply](https://www.thunes.com/jobs/8207888003?gh_jid=8207888003) | 5d |
-| **OKX** | Senior Product Manager, Localization Platform and Quality | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/8218197003) | 5d |
-| **Binance** | Senior Software Engineer – Platform & Supply Chain Security | Singapore | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5048967101) | 5d |
-| **Squarepoint Capital** | Senior Quant Researcher - Portfolio Optimization | Geneva, Hong Kong, London, Paris, Singapore, Zug | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=8370429&gh_jid=8370429) | 6d |
-| **OKX** | Staff / Senior Staff Engineer, BOSS Operation Platform | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/8217522003) | 6d |
-| **OKX** | Senior Product Manager, DevOps and AI Agent | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/8217487003) | 6d |
-| **Binance** | Senior Product Manager, Trading & Data | Hong Kong; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5047657101) | 6d |
-| **Databricks** | Solutions Architect | Singapore | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8937350002) | 7d |
-| **Databricks** | Manager, Field Engineering (Greater China) | Singapore | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8963204002) | 7d |
-| **Airwallex** | Software Engineer II - Financial Platform | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/64f4b43e-586e-4a9f-b96f-f9725f4ba1b9) | 7d |
-| **Airwallex** | Senior Software Engineer, Global Payments | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/d2770857-8f59-487e-9622-5c7ea64a54be) | 7d |
-| **Airwallex** | Senior Software Engineer, Backend - Org & Identity, SG | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/0a383ae1-654d-4537-a1de-3151e50a35da) | 7d |
-| **Airwallex** | Senior Software Engineer - Financial Platform | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/45b65dc1-ecf4-4d10-9e7e-61f433dbd81a) | 7d |
-| **Twilio** | Presales Architect | Remote - Singapore | [Apply](https://job-boards.greenhouse.io/twilio/jobs/8405801) | 8d |
-| **Twilio** | Presales Architect | Remote - Singapore | [Apply](https://job-boards.greenhouse.io/twilio/jobs/8405829) | 8d |
-| **OpenAI** | Manager, Applied AI Architects (Singapore) | Singapore | [Apply](https://jobs.ashbyhq.com/openai/143198ab-45e9-4ece-8604-d402b50cc3a9) | 8d |
-| **Binance** | Recommendation Engine & Audio Backend Engineer (Golang) (APAC Remote) | Hong Kong; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5021408101) | 8d |
-| **Binance** | AI Security Engineer (APAC Remote) | Hong Kong; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5030531101) | 8d |
-| **Binance** | AI Engineer （internal tool) | Hong Kong; Singapore | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5041060101) | 8d |
-| **Agoda** | Staff AI Security Researcher, Singapore based | Guoco, Singapore | [Apply](https://job-boards.greenhouse.io/agoda/jobs/8323409) | 8d |
-| **Jump Trading** | Network Engineer | Singapore | [Apply](https://www.jumptrading.com/hr/job?gh_jid=8398057) | 9d |
-| **Airwallex** | Senior Software Engineer, Backend - Regulatory Reporting | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/dcd0eab6-0f75-432c-87a6-0f7fe9c4d34c) | 9d |
-| **Binance** | TechOps Engineer | Hong Kong; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5041062101) | 12d |
-| **HoYoverse** | Social Platform Partnerships Manager | Singapore | [Apply](https://jobs.ashbyhq.com/hoyoverse/65352ec1-6d8e-44fd-981b-cb29978548da) | 13d |
-| **Coinbase** | Senior Software Engineer, Native Mobile - International | Remote - Singapore | [Apply](https://www.coinbase.com/careers/positions/8349028?gh_jid=8349028) | 13d |
-| **Binance** | Senior Infrastructure Security Engineer(DevSecOps) - APAC Remote | Australia; Hong Kong; Malaysia; New Zealand; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5041041101) | 13d |
-| **Binance** | Backend Engineer (Java) - KYB Tech | Hong Kong; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5008234101) | 13d |
-| **Elastic** | Senior Solutions Architect | Singapore | [Apply](https://jobs.elastic.co/jobs?gh_jid=8382571&gh_jid=8382571) | 14d |
-| **Binance** | Security Architect | Singapore | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5040021101) | 14d |
-| **Airwallex** | Software Engineer, Risk | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/c992a940-930c-400f-b73d-1ab303d10b45) | 14d |
-| **Airwallex** | Engineering Lead, Lending Platform | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/9557ef8e-b2a2-4897-9900-ac1f45428643) | 14d |
-| **Airwallex** | Engineering Lead, Lending | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/5259d830-5b43-4547-9771-d73938ec9587) | 14d |
-| **OKX** | Staff Engineer, Machine Learning & Data Infrastructure | APAC; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/8206913003) | 15d |
-| **Airwallex** | Senior Software Engineer, Infrastructure (Cloud Platform) | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/8858b315-3daf-4d13-b88b-e6a3ce4ec6bb) | 15d |
-| **Thunes** | IT Security Specialist | Singapore, Central, Singapore | [Apply](https://www.thunes.com/jobs/8201844003?gh_jid=8201844003) | 16d |
-| **Thunes** | AI Engineer | Singapore, Central, Singapore | [Apply](https://www.thunes.com/jobs/8204609003?gh_jid=8204609003) | 16d |
-| **OKX** | Staff / Senior Engineer - Compliance, Account | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/8204703003) | 16d |
-| **OKX** | Senior/Staff Engineer, Core Infrastructure | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/8204648003) | 16d |
-| **Databricks** | Manager, Field Engineering (Launchpad Program) | Singapore | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8857696002) | 17d |
-| **Stripe** | Technical Solutions Engineer | Singapore | [Apply](https://stripe.com/jobs/search?gh_jid=8368656) | 19d |
-| **Stripe** | Solutions Architect, Metronome (Startups) | Singapore | [Apply](https://stripe.com/jobs/search?gh_jid=8338839) | 19d |
-| **Stripe** | Solution Architect, Metronome (AI Native) | Singapore | [Apply](https://stripe.com/jobs/search?gh_jid=8338845) | 19d |
-| **Stripe** | Solutions Architect (Korea Market) | Singapore | [Apply](https://stripe.com/jobs/search?gh_jid=8354762) | 20d |
-| **Stripe** | Integration Reliability Engineer, Technical Operations | Singapore | [Apply](https://stripe.com/jobs/search?gh_jid=8282171) | 20d |
-| **Binance** | Mobile Security Engineer (Android / Web) | Australia; Hong Kong; Singapore; Taiwan; Thailand | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5029666101) | 20d |
-| **Binance** | Full Stack Engineer - Recommendation Engine (APAC Remote) | Hong Kong; Japan; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5025783101) | 20d |
-| **Airwallex** | Senior Data Scientist, Analytics (Risk & Payments) | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/4401779c-419c-46d4-9c9d-4aea013652a5) | 20d |
-| **Snowflake** | Technical Architect | SG-Singapore | [Apply](https://jobs.ashbyhq.com/snowflake/8ca0b89c-45ee-4891-8db0-c7588661986c) | 21d |
-| **OpenAI** | Manager, Deployment Lead, Forward Deployed Engineering (FDE) - Singapore | Singapore | [Apply](https://jobs.ashbyhq.com/openai/1ddf1fcf-a647-4016-92c3-2da4b45d1b15) | 21d |
-| **HoYoverse** | Senior Software Engineer (Payment) | Singapore | [Apply](https://jobs.ashbyhq.com/hoyoverse/7a5f141c-c49b-4ba5-9b4e-a3cf3a7c079b) | 21d |
-| **Airwallex** | Senior Software Engineer, Infra (Cloud & Security) | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/9d770432-8a34-44d4-9273-6dbce7d93aeb) | 21d |
-| **Adyen** | Technical Support Engineer | Singapore | [Apply](https://job-boards.greenhouse.io/adyen/jobs/8352219) | 21d |
-| **Adyen** | Implementation Engineer | Singapore | [Apply](https://job-boards.greenhouse.io/adyen/jobs/8370587) | 21d |
-| **Stripe** | Specialist Solutions Architect, Crypto and Stablecoins | Singapore | [Apply](https://stripe.com/jobs/search?gh_jid=8352154) | 22d |
-| **Jump Trading** | Cloud Systems Engineer \| Production Engineering | Hong Kong or Singapore  | [Apply](https://www.jumptrading.com/hr/job?gh_jid=8370626) | 22d |
-| **Binance** | Data Scientist – Computer Vision / AI Manipulation Detection (Risk AI) | Australia; Hong Kong; Singapore; Taiwan; Thailand | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5032464101) | 22d |
-| **Airwallex** | Senior Software Engineer, Billing (Frontend) | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/739ae3d3-12ca-4f26-bd9a-a80a74c4b0e0) | 22d |
-| **Nium** | Senior Analyst - Compliance Analytics | Singapore | [Apply](https://jobs.lever.co/nium/0f064170-7681-4e6c-99e6-b2b131be2a37) | 23d |
-| **Elastic** | Senior Support Engineer | Singapore | [Apply](https://jobs.elastic.co/jobs?gh_jid=8346174&gh_jid=8346174) | 25d |
-| **OKX** | Senior Management, Platform & Infrastructure Audit | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/8197696003) | 26d |
-| **Binance** | Fullstack Engineer - Square (APAC Remote) | Hong Kong; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5028202101) | 26d |
-| **Binance** | Data Analyst (compliance) | Hong Kong; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5015530101) | 26d |
-| **Binance** | Data Analyst (AI compliance) | Hong Kong; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5024711101) | 26d |
-| **Snowflake** | Activation Solution Engineer | SG-Singapore | [Apply](https://jobs.ashbyhq.com/snowflake/6f5862ef-d3c2-48cd-99c0-c79382cc5c32) | 27d |
-| **Sierra** | Software Engineer, Agent | Singapore | [Apply](https://jobs.ashbyhq.com/Sierra/43e6eda7-6e46-43e8-82a5-6e5035f063bb) | 27d |
-| **OpenAI** | AI Deployment Manager | Singapore | [Apply](https://jobs.ashbyhq.com/openai/c2016d32-1994-471d-8900-1b49259c647c) | 27d |
-| **Binance** | Senior Data Engineer - Square (APAC Remote) | Hong Kong; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5028320101) | 27d |
-| **EBANX** | Mid-level Software Production Engineer \| Singapore | Singapore \| Hybrid | [Apply](https://job-boards.greenhouse.io/ebanx/jobs/8040041003) | 28d |
-| **Anthropic** | Head of ASEAN, Applied AI | Singapore | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5424312008) | 29d |
-| **Airwallex** | Staff Data Engineer, Data and AI, Customer Data Platform | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/e77c835b-90e8-4d77-9a44-38d2f6d929fd) | 29d |
-| **Airwallex** | Senior Data Engineer, Data and AI, Customer Data Platform | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/7b252696-914f-49a9-86ff-5a6b10136219) | 29d |
-| **Ripple** | Senior Cloud Architect | Singapore | [Apply](https://ripple.com/careers/all-jobs/job/8346319?gh_jid=8346319) | 30d |
-| **Pinterest** | Sr. Technical Program Manager | Singapore, SG | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8016646) | 30d |
-| **MongoDB** | Solutions Architect - Thai Speaking | Malaysia; Singapore | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8333381) | 30d |
-| **Databricks** | Sr. Designated Support Engineer - Spark | Singapore | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8907735002) | 30d |
-| **OKX** | Infrastructure Architect | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/8108181003) | 33d |
-| **Okta** | Senior Solutions Engineer - ASEAN | Singapore | [Apply](https://www.okta.com/company/careers/opportunity/8333120?gh_jid=8333120) | 34d |
-| **MongoDB** | Senior Solutions Architect (Public Sector) | Singapore | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8331146) | 34d |
-| **Squarepoint Capital** | Senior Quant Researcher - Intraday Statistical Arbitrage | Bangalore, Dubai, Geneva, Hong Kong, Houston, London, Madrid, Montreal, New York, Paris, Singapore, Zug, Boston | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=253413&gh_jid=253413) | 35d |
-| **Squarepoint Capital** | Senior Quant Researcher - Fixed Income | Houston, London, Madrid, Montreal, New York, Paris, Singapore, Zug, Bangalore, Dubai, Geneva, Hong Kong, Boston | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=1163559&gh_jid=1163559) | 35d |
-| **Squarepoint Capital** | Senior Quant Researcher - Equity Mid/Low Frequency | Bangalore, Dubai, Geneva, Hong Kong, Houston, London, Madrid, Montreal, New York, Paris, Singapore, Zug, Boston | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=253411&gh_jid=253411) | 35d |
-| **Squarepoint Capital** | Senior Quant Researcher - CTA/Short-Term | Houston, London, Madrid, Montreal, New York, Paris, Singapore, Zug, Bangalore, Dubai, Geneva, Hong Kong, Boston | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=253410&gh_jid=253410) | 35d |
-| **OKX** | Engineering VP / Director | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/8045820003) | 36d |
-| **Airwallex** | Software Engineer Backend, Billing | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/f4d64c0e-2425-409c-a296-4c4c6b9fe824) | 36d |
-| **OKX** | Software Engineer, Mobile (Android) | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/8045415003) | 37d |
-| **Coinbase** | Regional Security Manager, APAC | Remote - Singapore | [Apply](https://www.coinbase.com/careers/positions/8312623?gh_jid=8312623) | 37d |
-| **Binance** | Techops Engineer | Singapore | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5011501101) | 37d |
-| **Binance** | Software Engineer - Blockchain Security (Full-stack) | Hong Kong; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5002691101) | 37d |
-| **Binance** | Senior iOS Engineer, Futures | Hong Kong; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5002723101) | 37d |
-| **Binance** | Binance Acceleration Program - Product Data Analyst | Hong Kong; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5013528101) | 37d |
-| **OKX** | Senior Finance Transformation & Strategy PMO (BI / AI) | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/8042491003) | 40d |
-| **Binance** | Financial Data Engineer, Stock & AI Data（APAC - Remote) | Australia; Hong Kong; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5014488101) | 40d |
-| **Airwallex** | Software Engineer, Developer Experience | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/3c5176fb-6eee-4bf4-8031-36f0528c71a3) | 40d |
-| **Airwallex** | Engineering Lead, Full Stack, Growth Team | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/96a870c7-9a25-4e8a-8b4d-7ae5456e7475) | 40d |
-| **Adyen** | Team Lead - Software Engineer | Singapore | [Apply](https://job-boards.greenhouse.io/adyen/jobs/8264727) | 40d |
-| **Stripe** | Engineering Manager, Payments | Singapore | [Apply](https://stripe.com/jobs/search?gh_jid=8256027) | 41d |
-| **Airwallex** | Senior Engineering Manager, Issuing Platform | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/252a825e-ac40-41fa-b12e-dda400167e68) | 41d |
-| **Airwallex** | Head of Engineering, Payments Platform | SG - Singapore / US - Seattle / UK - London / US - San Francisco | [Apply](https://jobs.ashbyhq.com/airwallex/1df645e6-47a1-4317-808c-8ebc07af9f96) | 41d |
-| **Linear** | Solutions Engineer, APAC | Singapore / Australia | [Apply](https://jobs.ashbyhq.com/linear/d8890a6d-ce76-4c3d-aacc-34c1ed150d91) | 42d |
-| **GitLab** | Senior Solutions Architect | Remote, Singapore | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8880947002) | 42d |
-| **Coinbase** | Software Engineer Intern | Hybrid - Singapore | [Apply](https://www.coinbase.com/careers/positions/8175873?gh_jid=8175873) | 42d |
-| **Airwallex** | Staff Data Scientist, Algorithm, Financial Markets | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/b0269bf6-01b3-4793-bd3a-3565d60ed2cc) | 42d |
-| **Stripe** | Engineering Manager, Money as a Service (MaaS) | Singapore | [Apply](https://stripe.com/jobs/search?gh_jid=8282169) | 43d |
-| **Binance** | Techical Support Engineer | Singapore | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5008266101) | 43d |
-| **Airwallex** | Senior Software Engineer Backend, Billing | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/9e064013-6286-4984-9541-7bd702286d64) | 43d |
-| **Stripe** | Solutions Architect Manager, Platforms (Asia-Pacific) | Singapore | [Apply](https://stripe.com/jobs/search?gh_jid=8064171) | 44d |
-| **OpenAI** | Applied AI Engineer, Startups (Mandarin-speaking) | Singapore | [Apply](https://jobs.ashbyhq.com/openai/502fcf97-75b2-4e54-9957-a29cee8eb1ca) | 44d |
-| **Binance** | Algorithm Engineer - Search & Recommendation（APAC - Remote) | Hong Kong; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5002683101) | 44d |
-| **Airwallex** | Senior Data Engineer, Knowledge Platform | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/39069d1d-9a56-4ef2-b326-8cc1f46a25f9) | 44d |
-| **Binance** | LLM Data Scientist/Algorithm Engineer (Top Talent Program) | Australia; Hong Kong; New Zealand; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5009522101) | 45d |
-| **Binance** | Full Stack Engineer (Web,Frontend Oriented) — AI Facial Recognition, Identity & Security (Fully Remote) | Australia; Hong Kong; New Zealand; Singapore; Taiwan; United Arab Emirates | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5007086101) | 45d |
-| **OKX** | Senior / Staff Engineer, DEX Trading System | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/8034335003) | 47d |
-| **HoYoverse** | Test Development Engineer - Entry Level | Singapore | [Apply](https://jobs.ashbyhq.com/hoyoverse/68d044cb-57b9-4fee-a4e3-b35ae4b63f94) | 47d |
-| **Airwallex** | Engineering Director, Org & Identity | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/8bb6719a-71ae-48fb-a007-01fd10776587) | 47d |
-| **Binance** | Senior Android Developer - Cryptographic | Hong Kong; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5002707101) | 48d |
-| **Binance** | Senior Algorithmic Trader / Liquidity Researcher | Hong Kong; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5002369101) | 48d |
-| **Airwallex** | Software Engineer, Ecosystem | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/78947679-269c-427f-9b09-36b716493088) | 48d |
-| **Airwallex** | Senior Software Engineer, Ecosystem | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/d6562166-17e8-4df0-a97c-0596adef6bf6) | 48d |
-| **Airwallex** | Engineering Manager, Issuing Platform | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/a4a0c074-1f3f-4f17-b824-98cae00d8e41) | 48d |
-| **Snowflake** | Senior Solution Engineer, Public Sector | SG-Singapore | [Apply](https://jobs.ashbyhq.com/snowflake/a14ea6ec-9be5-4de1-8494-1a044a319c4e) | 49d |
-| **Binance** | Pioneer Talent Program - Research Data Scientist (APAC Remote) | Hong Kong; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5002565101) | 49d |
-| **Binance** | Data Analyst (12 months contract) | Hong Kong; Malaysia; Singapore | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5004445101) | 49d |
-| **Binance** | Business Intelligence/ Data Analytics Manager | Hong Kong; Malaysia; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5002365101) | 49d |
-| **Binance** | Binance Accelerator Program - Research Data Analyst | Hong Kong; Malaysia; Singapore | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5002563101) | 49d |
-| **Binance** | Senior Application Security Architect | Hong Kong; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5002487101) | 50d |
-| **Binance** | Pioneer Talent Program - Applied Data Scientist | Hong Kong; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5002729101) | 50d |
-| **Binance** | Pioneer Talent Program - Applied Data Scientist | Hong Kong; Singapore | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5002575101) | 50d |
-| **Binance** | LLM Applied Data Scientist (RAG/ NLP) | Hong Kong; Singapore | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5002635101) | 50d |
-| **Binance** | Java Backend Engineer, Global Travel Rule (GTR) | Hong Kong; Singapore | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5002673101) | 50d |
-| **Binance** | Frontend Engineer - KYC | Hong Kong; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5002661101) | 50d |
-| **Binance** | Financial Data Engineer, AI/LLM | Hong Kong; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5002687101) | 50d |
-| **Binance** | Backend Engineer (Java) -Trading | Hong Kong; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5002248101) | 50d |
-| **Binance** | Backend Engineer (Java) - KYC Tech | Hong Kong; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5002387101) | 50d |
-| **Binance** | AI Product Manager | Singapore | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5002533101) | 50d |
-| **Binance** | AI Agent  Engineer | Hong Kong; Singapore | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5002667101) | 50d |
-| **Binance** | AI & Recommendation Product Manager | Hong Kong; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5002703101) | 50d |
-| **OKX** | Software Engineer, Mobile Core (Compliance) | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/8026443003) | 51d |
-| **Binance** | Backend Engineer, Java - Web 3 Wallet | Hong Kong; Singapore | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5002679101) | 51d |
-| **Thunes** | Senior Software Engineer (B2B/B2X) | Singapore, Central, Singapore | [Apply](https://www.thunes.com/jobs/8011534003?gh_jid=8011534003) | 54d |
-| **OKX** | Senior Product Director, AI & Agent | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/8018487003) | 54d |
-| **Workato** | Analytics Engineer | Singapore | [Apply](https://www.workato.com/careers?gh_jid=8870119002#open-roles) | 55d |
-| **OpenAI** | Applied AI Engineer, Codex | Singapore | [Apply](https://jobs.ashbyhq.com/openai/02ec1893-17df-420c-8d19-48eca8edd884) | 55d |
-| **Block** | Foundry Interface Engineer | Singapore, Singapore | [Apply](http://block.xyz/careers/jobs/5445289008?gh_jid=5445289008) | 55d |
-| **Airwallex** | Senior Software Engineer, Machine Learning Platform | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/89fccb81-c8cc-4769-be0c-9ed078e1a03b) | 55d |
-| **Agoda** | Staff Software Engineer, GenAI | Singapore | [Apply](https://job-boards.greenhouse.io/agoda/jobs/8263843) | 55d |
-| **OKX** | Senior Staff Engineer, Payment | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/8016081003) | 56d |
-| **Databricks** | Sr. Solutions Architect (Greater China) | Singapore | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8849932002) | 56d |
-| **Stripe** | Specialist Solutions Architect, Fraud & Risk (Asia-Pacific) | Singapore | [Apply](https://stripe.com/jobs/search?gh_jid=8225567) | 57d |
-| **OKX** | Rust Developer, Exchange OS Trading Engine | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/8014194003) | 57d |
-| **MongoDB** | Senior Solutions Architect | Malaysia; Singapore | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8230043) | 57d |
-| **Crypto.com** | VP, Product Analytics | Singapore | [Apply](https://jobs.lever.co/crypto/be6c09e2-5f24-4a9f-a05f-125301db5097) | 58d |
-| **Airwallex** | Senior Data Scientist, Analytics (Risk & Compliance) | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/70f6500b-5b70-485e-88b0-9ab77d739a7e) | 58d |
-| **Airwallex** | Senior Data Scientist, Analytics (Regulatory Reporting) | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/c54f9e87-56f0-4bb1-9dce-fbf3b0b7060c) | 58d |
-| **Riot Games** | Senior Manager, Software Engineering - Teamfight Tactics - Store & Cosmetics | Singapore | [Apply](https://www.riotgames.com/en/work-with-us/job/8221981?gh_jid=8221981) | 59d |
-| **Ripple** | Physical Security Manager, APAC/MENA | Singapore | [Apply](https://ripple.com/careers/all-jobs/job/8245075?gh_jid=8245075) | 62d |
-| **OKX** | Technology and Security Risk Director | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/8010225003) | 62d |
-| **Jane Street** | Data Centre Facilities Engineer | Singapore | [Apply](https://www.janestreet.com/join-jane-street/apply/8859670002?gh_jid=8859670002) | 62d |
-| **Airwallex** | Senior Manager - Solution Engineering (APAC) | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/6740fbbf-da73-4d34-a0a6-056058bdcff2) | 62d |
-| **OKX** | Product Lead, Growth Platform | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/8009074003) | 63d |
-| **OKX** | Global Financial Operations Platform Director | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/8010134003) | 63d |
-| **Agoda** | Senior AI Security Researcher, Singapore based | Singapore | [Apply](https://job-boards.greenhouse.io/agoda/jobs/8239196) | 63d |
-| **OpenAI** | AI Support Engineer - Singapore (Weekend Shift) | Singapore | [Apply](https://jobs.ashbyhq.com/openai/bfd83255-8491-4c92-be4d-04dd0911cbe6) | 64d |
-| **Agoda** | Lead/Principal Data Scientist | Guoco, Singapore | [Apply](https://job-boards.greenhouse.io/agoda/jobs/8238989) | 64d |
-| **Twilio** | Solution Engineer | Remote - Singapore | [Apply](https://job-boards.greenhouse.io/twilio/jobs/8114393) | 65d |
-| **Databricks** | Sr. Delivery Solutions Architect | Singapore | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8849858002) | 65d |
-| **Sierra** | Sales Engineering Manager, APJ | Singapore | [Apply](https://jobs.ashbyhq.com/Sierra/460d88d5-6ae9-4cf8-95e8-c6d29aa4e5f2) | 68d |
-| **OpenAI** | Dedicated Support Engineer - Singapore | Singapore | [Apply](https://jobs.ashbyhq.com/openai/85feb543-f234-4db3-9d9c-a6fb195ddc19) | 68d |
-| **OKX** | Software Engineer, Mobile (iOS) | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/8005095003) | 68d |
-| **OKX** | Senior/Staff Engineer - Web3 - Onchain Data | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7990958003) | 68d |
-| **Stripe** | Financial Data Analyst Intern, Technical Operations | Singapore | [Apply](https://stripe.com/jobs/search?gh_jid=8186442) | 69d |
-| **OKX** | Senior/Staff Software Engineer, Trading Services | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/8004213003) | 69d |
-| **OKX** | Senior Product Manager, Data | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/8004107003) | 70d |
-| **Agoda** | [Data Scientist] Principal Data Scientist - SG | Singapore | [Apply](https://job-boards.greenhouse.io/agoda/jobs/8229408) | 70d |
-| **Stripe** | Integration Reliability Engineer, Technical Operations | Singapore | [Apply](https://stripe.com/jobs/search?gh_jid=8186445) | 71d |
-| **Stripe** | Integration Reliability Engineer Intern, Technical Operations | Singapore | [Apply](https://stripe.com/jobs/search?gh_jid=8186367) | 71d |
-| **OKX** | Staff Engineer, Public Cloud Operations | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/8002221003) | 71d |
-| **Virtu Financial** | Electronic Trading Engineer (Retail Routing) | Singapore | [Apply](https://job-boards.greenhouse.io/virtu/jobs/8798302002) | 75d |
-| **Stripe** | Technical Support Engineer, Metronome | Singapore | [Apply](https://stripe.com/jobs/search?gh_jid=8171220) | 76d |
-| **OpenAI** | Applied AI Engineer | Singapore | [Apply](https://jobs.ashbyhq.com/openai/8acfba11-707e-4d8e-a860-88643fae24ba) | 78d |
-| **Xendit** | UX Researcher | Bangkok, Thailand; Jakarta, Indonesia; Kuala Lumpur, Malaysia; Manila, Philippines; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/xendit/jobs/7992382003) | 82d |
-| **Xendit** | Product Manager - Developer Experience | Bali, Indonesia; Bangkok, Thailand; Jakarta, Indonesia; Kuala Lumpur, Malaysia; Manila, Philippines; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/xendit/jobs/7992374003) | 82d |
-| **Roblox** | Head of Developer Relations, SEA and OCE | Singapore | [Apply](https://careers.roblox.com/jobs/8164394?gh_jid=8164394) | 84d |
-| **OpenAI** | Quality Engineer, Rack Infrastructure & Site Operations | Singapore | [Apply](https://jobs.ashbyhq.com/openai/b71906c2-51a9-4ad7-a744-2390ccdc1ad8) | 84d |
-| **Databricks** | Sr. Solutions Architect | Singapore | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8789428002) | 84d |
-| **Stripe** | Software Engineer, Intern | Singapore | [Apply](https://stripe.com/jobs/search?gh_jid=8130883) | 86d |
-| **Sierra** | Software Engineer, Agent (New Grad 2027) | Singapore | [Apply](https://jobs.ashbyhq.com/Sierra/79953d72-60d4-43e0-8c8c-6eccda422dce) | 86d |
-| **Sierra** | Software Engineer Intern, Agent (Summer 2027) | Singapore | [Apply](https://jobs.ashbyhq.com/Sierra/eb8e8b58-394b-43f0-b9bd-4f1407d9aa17) | 86d |
-| **Datadog** | Director, Sales Engineering - ASEAN | Singapore, Singapore | [Apply](https://careers.datadoghq.com/detail/8172864/?gh_jid=8172864) | 86d |
-| **Airwallex** | Product Lead, Financial Markets (FX) & Financial Platform | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/07055859-7ded-4c23-8e2d-fe67c96ea8da) | 86d |
-| **OpenAI** | Senior Support Engineer - Singapore | Singapore | [Apply](https://jobs.ashbyhq.com/openai/b3e5fcf7-50ad-4765-ac03-ac71e8b20cb8) | 89d |
-| **Datadog** | Senior Partner Manager - Channels (Security) | Singapore, Singapore | [Apply](https://careers.datadoghq.com/detail/8164588/?gh_jid=8164588) | 89d |
-| **Databricks** | Sr. Solutions Engineer | Singapore | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8783420002) | 90d |
-| **Databricks** | Solutions Architect | Singapore | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8783421002) | 90d |
-| **Workato** | Intern, Data Engineering | Singapore | [Apply](https://www.workato.com/careers?gh_jid=8731177002#open-roles) | 91d |
-| **Databricks** | Sr. Specialist Solutions Architect (AI/ML) | Singapore | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8762362002) | 91d |
-| **OpenAI** | AI Support Engineer - Singapore (Korean Speaking) | Singapore | [Apply](https://jobs.ashbyhq.com/openai/c8270289-d73d-4ad6-8cae-2b537f8d9062) | 92d |
-| **Airwallex** | Staff Data Scientist, Algorithm (Risk Product – AML & Financial Crime) | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/3644405e-f350-4a3a-bb53-54bfb9400efe) | 92d |
-| **Airwallex** | Senior Salesforce Engineer, Growth | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/4647580d-7a98-4881-9aa7-aa3db4cecde5) | 92d |
-| **OpenAI** | Applied AI Architect | Singapore | [Apply](https://jobs.ashbyhq.com/openai/b8fbe6d1-6363-4366-8484-de32cf4d1410) | 93d |
-| **Jane Street** | Software Engineer | Singapore | [Apply](https://www.janestreet.com/join-jane-street/apply/8646746002?gh_jid=8646746002) | 93d |
-| **OKX** | Staff Software Engineer, Mobile Security | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7795765003) | 96d |
-| **OKX** | Software / Senior Software Engineer, Mobile | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7978927003) | 98d |
-| **Airwallex** | Lead AI Engineer | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/02234e0a-e1fc-4b23-b3e6-513200e4ff80) | 98d |
-| **MongoDB** | Senior Solutions Architect (Thai Speaking) | Singapore | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8152623) | 99d |
-| **Airwallex** | Senior AI Engineer (Risk & Payments) | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/c7070452-6ec6-443c-8015-db339403634a) | 99d |
-| **Jump Trading** | Quantitative Developer \| Trading Team | Singapore or Hong Kong  | [Apply](https://www.jumptrading.com/hr/job?gh_jid=8105914) | 100d |
-| **Jump Trading** | Campus AI/ML Researcher (Intern) | Hong Kong; Shanghai; Singapore | [Apply](https://www.jumptrading.com/hr/job?gh_jid=8027938) | 100d |
-| **Stripe** | Solutions Architect (China Market) | Singapore | [Apply](https://stripe.com/jobs/search?gh_jid=8144223) | 103d |
-| **Coinbase** | Senior Data Scientist | Remote - Singapore | [Apply](https://www.coinbase.com/careers/positions/8147917?gh_jid=8147917) | 103d |
-| **Thunes** | Software Engineering Lead (Core) | Singapore, Central, Singapore | [Apply](https://www.thunes.com/jobs/7869356003?gh_jid=7869356003) | 104d |
-| **Thunes** | Senior Software Engineer (Core) | Singapore, Central, Singapore | [Apply](https://www.thunes.com/jobs/7869355003?gh_jid=7869355003) | 104d |
-| **Jane Street** | Network Engineer | Singapore | [Apply](https://www.janestreet.com/join-jane-street/apply/8693539002?gh_jid=8693539002) | 104d |
-| **Ripple** | Staff Cloud Architect | Singapore | [Apply](https://ripple.com/careers/all-jobs/job/7685310?gh_jid=7685310) | 105d |
-| **OKX** | Senior Product Manager, AI Risk Strategy (Buy/Sell Crypto) | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7899835003) | 105d |
-| **Airwallex** | Staff Product Security Engineer | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/1b63af30-7155-4ecb-af13-12f934dd8ad3) | 105d |
-| **GitLab** | Senior Solutions Architect (Singapore) | Remote, Singapore | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8627768002) | 107d |
-| **OpenAI** | PCBA Manufacturing Engineer | Singapore | [Apply](https://jobs.ashbyhq.com/openai/a547274b-246c-41a0-8590-a874fcc6f28b) | 111d |
-| **Airwallex** | Engineering Director, Payments Platform | SG - Singapore / US - Seattle / UK - London / US - San Francisco | [Apply](https://jobs.ashbyhq.com/airwallex/17fa30b4-c813-461a-acff-f2f2e23c31d6) | 113d |
-| **OKX** | Senior/Staff Engineer - Trading Exchange Middle Platform- Market Analysis | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/6543531003) | 117d |
-| **OKX** | Staff Engineer, Security Platform Development | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7825508003) | 120d |
-| **Jump Trading** | Campus Systems Engineer (Intern) | Singapore | [Apply](https://www.jumptrading.com/hr/job?gh_jid=8027952) | 121d |
-| **Jump Trading** | Campus Quantitative Researcher (Intern) | Singapore | [Apply](https://www.jumptrading.com/hr/job?gh_jid=8027939) | 121d |
-| **OKX** | Staff/Senior Java Engineer, OKX Web3 Wallet | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7821268003) | 125d |
-| **Squarepoint Capital** | Software Developer - Data Reliability | London, Warsaw, Singapore, Bangalore, Montreal | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=8092644&gh_jid=8092644) | 127d |
-| **Squarepoint Capital** | Software Developer - Data Platform |  London, Montreal, Singapore | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=8092777&gh_jid=8092777) | 127d |
-| **Airwallex** | Senior Data Scientist, Analytics (Lending) | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/341d23f4-f254-4a2b-a75c-eb267eedfffc) | 127d |
-| **OKX** | AI Enablement Project Director | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7814862003) | 131d |
-| **Squarepoint Capital** | Junior SRE | New York, London, Singapore | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=6380892&gh_jid=6380892) | 132d |
-| **OpenAI** | AI Support Engineer - Singapore | Singapore | [Apply](https://jobs.ashbyhq.com/openai/278990f1-59be-41ee-aad2-a9c69c5c7064) | 133d |
-| **Airwallex** | Senior Data Scientist, Algorithm (Lending & Onboarding) | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/9a620994-db83-4dca-b9bd-0e5c792cf2f3) | 133d |
-| **Jane Street** | Software Engineer | Singapore | [Apply](https://www.janestreet.com/join-jane-street/apply/8632392002?gh_jid=8632392002) | 134d |
-| **OKX** | Senior Java Backend Engineer — Asset & Earn | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7749091003) | 138d |
-| **Airwallex** | Senior Software Engineer, Org & Identity | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/aa6d6432-8871-4aea-9c8c-50f60e2bffa2) | 141d |
-| **Databricks** | Sr. Staff Forward Deployed Engineer | Singapore | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8555674002) | 146d |
-| **Stripe** | Data Scientist | Singapore | [Apply](https://stripe.com/jobs/search?gh_jid=8043052) | 147d |
-| **OpenAI** | Applied AI Engineer, Cyber | Singapore | [Apply](https://jobs.ashbyhq.com/openai/29f15e50-1611-4256-afad-03b7df0b7aa7) | 147d |
-| **OKX** | Senior/Staff Engineer, Security Platform Development | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7795714003) | 149d |
-| **OKX** | Senior/Staff Engineer, R&D Efficiency Platform | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7795698003) | 149d |
-| **OKX** | Product Manager, R&D Efficiency Platform | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7795777003) | 149d |
-| **OKX** | Big Data Engineer, Web3 | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7795796003) | 149d |
-| **WorldQuant** | Senior C++ Software Engineer | Singapore | [Apply](https://job-boards.greenhouse.io/worldquant/jobs/4451658006) | 153d |
-| **OKX** | Growth & AI Initiatives Manager 增长与 AI 专项经理 | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7762046003) | 153d |
-| **OKX** | Principal/Senior Mobile Engineer, Trading Strategies, CEX | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7789825003) | 155d |
-| **OKX** | Senior Staff Software Engineer, Mobile Infrastructure | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7777031003) | 156d |
-| **OKX** | Engineering Director, Mobile Infrastructure | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7777037003) | 156d |
-| **MongoDB** | Advisory Solutions Architect | Singapore | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8023912) | 159d |
-| **Jump Trading** | Site Reliability Engineer \| Production Infrastructure | Singapore | [Apply](https://www.jumptrading.com/hr/job?gh_jid=7809761) | 160d |
-| **Jump Trading** | Senior Software Engineer  \| Core Development | Singapore, Hong Kong or Shanghai | [Apply](https://www.jumptrading.com/hr/job?gh_jid=7809758) | 160d |
-| **OKX** | Senior/Staff Data Engineer, Risk Control | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7783020003) | 161d |
-| **Airwallex** | Senior Mobile Engineer (iOS), Global Payments | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/a06a8ae0-1328-424a-ae5f-e0bfaa5dbf1a) | 161d |
-| **Airwallex** | Senior Product Manager, Liquidity Platform | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/879ff772-adc3-4873-a011-09bc1f747b8d) | 162d |
-| **OKX** | Software Engineer, Mobile, Web3 | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7777043003) | 163d |
-| **OKX** | Engineering Director, Mobile, Web3 | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7778747003) | 163d |
-| **Airwallex** | Staff Software Engineer, Lending Platform | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/4a1e2e02-59c0-4c96-bc86-4164609eedfb) | 163d |
-| **Airwallex** | Staff Software Engineer, Lending | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/078de7a5-2f5b-4420-ba5c-8d82a2110548) | 163d |
-| **Airwallex** | Senior Software Engineer, Lending Platform | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/0887ecca-15c1-479b-b4be-b0cb705d168a) | 163d |
-| **Airwallex** | Senior Software Engineer, Lending | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/6c29e112-c94c-4346-9721-283aa4f4bcdc) | 163d |
-| **OKX** | Senior Staff Software Engineer, Mobile | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7777048003) | 166d |
-| **OKX** | Engineering Director, Mobile (iOS/Android) | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7777137003) | 166d |
-| **OKX** | Tech Governance - Security Compliance & Governance Engineer | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7777063003) | 167d |
-| **OKX** | Principal/Senior Product Manager, AI & Web3 Wallet | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7777028003) | 168d |
-| **OKX** | Senior/Staff Software Engineer, Liquidity Platform | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7774178003) | 169d |
-| **Sierra** | Software Engineer, Agent (Mandarin Speaking) | Singapore | [Apply](https://jobs.ashbyhq.com/Sierra/b37a6f9e-53c7-4c47-beb5-1ab4451f3001) | 173d |
-| **Databricks** | Solutions Architect (Lakebase) | Singapore | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8567985002) | 174d |
-| **OKX** | Staff/Senior Staff Engineer, Kubernetes | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7767880003) | 175d |
-| **OKX** | Principal/Senior Software Engineer, Mobile, CEX | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7768121003) | 175d |
-| **OKX** | DevOps / Site Reliability Engineer | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7767872003) | 175d |
-| **OKX** | Staff/Senior Staff Engineer, Public Cloud Operations | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7767815003) | 176d |
-| **OKX** | Application Architect (Senior Staff Enginer) | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7766838003) | 176d |
-| **OKX** | Staff Data Engineer, Finance Data Platform | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7765811003) | 177d |
-| **OKX** | Senior Data Engineer, Compliance Data Platform | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7765814003) | 177d |
-| **OpenAI** | Manufacturing Test Engineer | Singapore | [Apply](https://jobs.ashbyhq.com/openai/94172ebc-2219-40b4-ae04-c10be0fd2158) | 180d |
-| **OKX** | AI Application Architect | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7761002003) | 183d |
-| **Squarepoint Capital** | Platform Storage Specialist | Singapore  | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=7907168&gh_jid=7907168) | 190d |
-| **Airwallex** | Staff Data Platform Engineer, Knowledge Platform | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/5fa97d90-9c8c-452a-9ec0-d0949ec10ae0) | 194d |
-| **OKX** | (Senior) Data Infra Product Manager, On Chain (Algorithm and Search) | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7742384003) | 195d |
-| **OKX** | Product Manager / Director, Trading Infrastructure | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7739030003) | 197d |
-| **OKX** | Principal / Staff Engineer - Compliance | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7736920003) | 199d |
-| **Jump Trading** | Software Engineer \| Trading Team | Shanghai, Hong Kong or Singapore | [Apply](https://www.jumptrading.com/hr/job?gh_jid=7929540) | 201d |
-| **Squarepoint Capital** | Graduate Quant Developer | London, Montreal, Singapore | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=7918610&gh_jid=7918610) | 204d |
-| **Airwallex** | Senior Software Engineer, Risk | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/a532b09a-bfdc-4537-8bb7-d1c35f5dc0bc) | 210d |
-| **Squarepoint Capital** | Trading Infrastructure Specialist – Graduate Program | London, Montreal, Hong Kong, New York, Singapore | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=7757021&gh_jid=7757021) | 211d |
-| **OKX** | Senior Risk Manager, Trading (AI-Augmented Operations) | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7718885003) | 218d |
-| **OKX** | Staff/Senior Staff Frontend Engineer - Growth | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7712939003) | 222d |
-| **OKX** | Staff/Senior Staff Frontend Engineer - Customer Genius & BOSS | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7712938003) | 222d |
-| **OKX** | Product Manager / Director, AI Trading | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7712844003) | 222d |
-| **OpenAI** | Forward Deployed Engineer - Singapore | Singapore | [Apply](https://jobs.ashbyhq.com/openai/4c078f82-93b9-427c-8fd8-95de198884b4) | 225d |
-| **Jane Street** | Cybersecurity Engineer | Singapore | [Apply](https://www.janestreet.com/join-jane-street/apply/8057314002?gh_jid=8057314002) | 225d |
-| **Crypto.com** | Growth Data Analyst | Singapore | [Apply](https://jobs.lever.co/crypto/7983ff1a-dd4a-45c2-9f6a-dda28ccca9ce) | 225d |
-| **Squarepoint Capital** | Trade Flow Support - Trading Infrastructure Support Lead | Montreal, London, New York, Singapore  | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=7709566&gh_jid=7709566) | 226d |
-| **OKX** | Senior/Staff Engineer, AI Agent Development | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7699598003) | 232d |
-| **Workato** | Senior Software Engineer (Golang - Platform team) | Singapore | [Apply](https://www.workato.com/careers?gh_jid=8499680002#open-roles) | 237d |
-| **Airwallex** | Staff Data Scientist, Algorithm (Payments Fraud & Optimization) | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/089d131a-0b3c-4f5d-9eb4-db8643eb42fc) | 238d |
-| **OKX** | Head of Product, AI and Agent | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7691998003) | 239d |
-| **OKX** | Engineering Director, Frontend Business Lead | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7687326003) | 244d |
-| **OKX** | Engineering Director, Frontend | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7687329003) | 244d |
-| **OKX** | Vice President, AI Strategy & Transformation | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7684887003) | 246d |
-| **Jane Street** | Network Engineer, Security | Singapore | [Apply](https://www.janestreet.com/join-jane-street/apply/8480752002?gh_jid=8480752002) | 248d |
-| **OKX** | Senior/Staff Java Engineer, Fraud Risk | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7678342003) | 252d |
-| **OKX** | Senior AI Engineer, Identity Risk & Trust | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7675050003) | 254d |
-| **OKX** | Growth & AI Initiatives Manager | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7668551003) | 254d |
-| **OKX** | VP/ Senior Engineering Director, Trading Services | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7673170003) | 257d |
-| **WorldQuant** | Software Engineering Lead | Singapore | [Apply](https://job-boards.greenhouse.io/worldquant/jobs/4661177006) | 258d |
-| **OKX** | (Senior) Data Infra Product Manager, On Chain (Web3) | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7671639003) | 258d |
-| **Airwallex** | Staff Corporate Security Engineer | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/57669e71-5a32-46a6-8821-e672bc57c774) | 265d |
-| **Airwallex** | Staff Software Engineer,  Risk | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/9ff4c0f1-d279-40c4-8dfd-beba4ba69815) | 271d |
-| **Airwallex** | Senior Data Platform Engineer, Knowledge Platform & AI Enablement | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/6e975468-e033-4f50-95fe-0f4351457003) | 271d |
-| **Airwallex** | (Senior) iOS Engineer, Mobile - Identity & Org | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/0248185e-80e7-49e5-bef2-269323b4c0c4) | 274d |
-| **OKX** | Principal Engineer, Agent Infrastructure & Memory Architecture | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7648794003) | 275d |
-| **OKX** | Principal AI Engineer, Chatbot Development | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7648781003) | 275d |
-| **OpenAI** | Product Manufacturing Engineer | Singapore | [Apply](https://jobs.ashbyhq.com/openai/cb9280db-df39-4c88-b411-5fdf149a6e52) | 286d |
-| **Workato** | Senior Infrastructure Engineer (AI Lab) | Singapore | [Apply](https://www.workato.com/careers?gh_jid=8288630002#open-roles) | 296d |
-| **OKX** | Senior/Staff Engineer, Decentralize Exchange (DEX) | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7611329003) | 306d |
-| **OKX** | Senior Java Engineer, OKX Pay Smart Account Team | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7596531003) | 309d |
-| **OKX** | Senior/Staff Engineer, P2P Trading | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7601870003) | 313d |
-| **OKX** | Senior/Staff Data Engineer, Analytics and Reporting | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7601762003) | 313d |
-| **OKX** | Data Engineer, Product Data Development | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7601723003) | 313d |
-| **OKX** | Senior/Staff Engineer, Growth | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7594323003) | 320d |
-| **Airwallex** | Senior Backend Engineer, Spend | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/8c7f2601-c8c6-44e8-855e-699ad8ba3bda) | 320d |
-| **Palantir** | Software Engineer, Internship | Singapore, Singapore | [Apply](https://jobs.lever.co/palantir/3531977a-9b2f-40a0-a486-4eeb38e75fc1) | 322d |
-| **OKX** | Senior Data Scientist, Risk (Risk Strategy) | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7575853003) | 334d |
-| **Squarepoint Capital** | Senior Information Security Engineer | Singapore | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=7479509&gh_jid=7479509) | 350d |
-| **Riot Games** | Manager, Software Engineering, Publishing Engagement - Publishing Platform (based in Seoul, South Korea) | Seoul, Korea; Singapore | [Apply](https://www.riotgames.com/en/work-with-us/job/7454356?gh_jid=7454356) | 357d |
-| **OKX** | Senior/Staff Engineer, Data Governance | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7535733003) | 377d |
-| **OKX** | Principal/Senior Product Manager, AI and Agent | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7531921003) | 379d |
-| **Jane Street** | Facilities Operations Engineer | Singapore | [Apply](https://www.janestreet.com/join-jane-street/apply/8210335002?gh_jid=8210335002) | 398d |
-| **Jump Trading** | Quantitative Researcher \| Trading Team | Singapore | [Apply](https://www.jumptrading.com/hr/job?gh_jid=5870589) | 434d |
-| **Airwallex** | Engineering Manager, Org & Identity | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/65c33a72-d6e5-4fe3-b39b-048b08e411e0) | 443d |
-| **Jane Street** | FIX Onboarding and Connectivity Engineer | Singapore | [Apply](https://www.janestreet.com/join-jane-street/apply/8159216002?gh_jid=8159216002) | 447d |
-| **Airwallex** | Engineering Lead / Manager, KYC | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/f217b125-5639-4e88-befd-7b070cc1b701) | 449d |
-| **OKX** | Principal AI Engineer, AI Agent Development | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/6690158003) | 467d |
-| **Airwallex** | Staff Software Engineer, Spend | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/1711508a-927f-48c2-b3ef-0a79ccd0299d) | 469d |
-| **OKX** | Senior Staff Software Engineer, Trading Service (Retail Trading) | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/6664617003) | 491d |
-| **OKX** | Senior Software Engineer, Trading Services | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/6656607003) | 498d |
-| **OKX** | Senior/Staff Engineer, Data Platform Development | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/6651092003) | 504d |
-| **Squarepoint Capital** | Network Specialist - Security | Montreal, New York, Singapore | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=7068120&gh_jid=7068120) | 506d |
-| **Agoda** | Lead Data Scientist - (Singapore Based) | Singapore | [Apply](https://job-boards.greenhouse.io/agoda/jobs/7009865) | 525d |
-| **OKX** | Senior Staff Software Engineer, Trading Services | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/6610645003) | 532d |
-| **OKX** | Senior Staff Software Engineer, Trading Service (C++) | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/6615074003) | 532d |
-| **Airwallex** | Staff AI Engineer | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/260fdad2-74f5-4b94-b7af-caa7eec0393e) | 560d |
-| **Airwallex** | Senior AI Engineer | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/f5c945c9-dc25-4b35-a6bd-ae2fef539727) | 560d |
-| **OKX** | Staff Engineer, Middleware | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/6576781003) | 566d |
-| **Jump Trading** | Research Engineer \| AI Agents | Singapore | [Apply](https://www.jumptrading.com/hr/job?gh_jid=6881808) | 569d |
-| **OKX** | Engineering Director, DBA | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/6569486003) | 573d |
-| **OKX** | Staff / Senior Staff Software Engineer, Matching Engine | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/6543530003) | 596d |
-| **OKX** | Infrastructure Stability Architect  (Senior Staff Engineer) | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/6507075003) | 630d |
-| **OKX** | Senior Product Manager - Risk Platform | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/6498663003) | 638d |
-| **Palantir** | Production Engineer - Database Operations | Singapore, Singapore | [Apply](https://jobs.lever.co/palantir/c80690ca-704b-46c2-9d95-e4f6e98ce4e2) | 664d |
-| **Jump Trading** | Deep Learning Researcher \| Trading Team | Shanghai, Singapore or Hong Kong | [Apply](https://www.jumptrading.com/hr/job?gh_jid=6603013) | 666d |
-| **WorldQuant** | Quantitative Developer | Singapore | [Apply](https://job-boards.greenhouse.io/worldquant/jobs/4435904006) | 684d |
-| **Squarepoint Capital** | Trade Flow Support - Trading Infrastructure Support | Singapore, London, Houston, Montreal | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=6420505&gh_jid=6420505) | 728d |
-| **Squarepoint Capital** | Software Developer - Risk Technology | Singapore, Montreal, Bangalore  | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=6212106&gh_jid=6212106) | 793d |
-| **Palantir** | Software Engineer, New Grad | Singapore, Singapore | [Apply](https://jobs.lever.co/palantir/2458ba08-de79-4e8f-b553-060f9568727e) | 799d |
-| **Jane Street** | Cybersecurity Engineer - Detection and Response | Singapore | [Apply](https://www.janestreet.com/join-jane-street/apply/7642974002?gh_jid=7642974002) | 800d |
-| **Virtu Financial** | 2027 Internship - Quantitative Researcher (PhD) | Singapore | [Apply](https://job-boards.greenhouse.io/virtu/jobs/7617953002) | 824d |
-| **Squarepoint Capital** | Platform Application Specialist | Montreal, New York, Houston, Boston, Singapore, Hong Kong, London | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=6212084&gh_jid=6212084) | 826d |
-| **Squarepoint Capital** | Intern Software Developer - Singapore - 2027 | Singapore  | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=6201998&gh_jid=6201998) | 826d |
-| **Squarepoint Capital** | Junior Platform Specialist | Montreal, London, Singapore, Warsaw, Houston | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=6099903&gh_jid=6099903) | 846d |
-| **Squarepoint Capital** | Platform Compute Specialist | Montreal, New York, London, Singapore, Bangalore  | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=6119781&gh_jid=6119781) | 860d |
-| **Squarepoint Capital** | Junior Quant Researcher - ML Alpha Research | London, New York, Singapore, Boston, Paris, Zug, Geneva, Hong Kong, Bangalore | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=6069464&gh_jid=6069464) | 874d |
-| **Squarepoint Capital** | Junior Software Developer - Front-end | London, Montreal, Singapore | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=6034447&gh_jid=6034447) | 894d |
-| **Squarepoint Capital** | Junior Software Developer (KDB+/Q) | London, Montreal, Singapore | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=6040773&gh_jid=6040773) | 894d |
-| **Squarepoint Capital** | Junior Software Developer (C++) | London, Montreal, Singapore | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=6040731&gh_jid=6040731) | 894d |
-| **Squarepoint Capital** | Junior Software Developer (Python) | London, Montreal, Singapore | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=6033550&gh_jid=6033550) | 901d |
-| **Squarepoint Capital** | Junior Quant Developer | London, Montreal, Singapore | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=6034466&gh_jid=6034466) | 901d |
-| **Squarepoint Capital** | Graduate Software Developer | London, Montreal, Singapore, Warsaw | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=6040910&gh_jid=6040910) | 901d |
-| **Squarepoint Capital** | Software Developer - Internal Compute Frameworks (Rust) | London, Montreal, Singapore, Warsaw | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=5986280&gh_jid=5986280) | 918d |
-| **Jane Street** | Senior Network Engineer | Singapore | [Apply](https://www.janestreet.com/join-jane-street/apply/7284911002?gh_jid=7284911002) | 990d |
-| **Squarepoint Capital** | Software Developer - Internal Compute Frameworks (Python) | London, Montreal, Singapore, Warsaw | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=4906785&gh_jid=4906785) | 1083d |
-| **Squarepoint Capital** | Software Developer - Risk Reliability | Singapore, Montreal , London | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=5384579&gh_jid=5384579) | 1164d |
-| **Squarepoint Capital** | Intern Quant Researcher | London, Paris, New York, Singapore, Hong Kong | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=243853&gh_jid=243853) | 1245d |
-| **Squarepoint Capital** | Software Developer – Internal Compute Frameworks (C++) | London, Montreal, Singapore | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=4992227&gh_jid=4992227) | 1310d |
-| **Jane Street** | Data Centre Engineer | Singapore | [Apply](https://www.janestreet.com/join-jane-street/apply/6102180002?gh_jid=6102180002) | 1335d |
-| **Virtu Financial** | 2027 Internship – Core Operations Engineer | Singapore | [Apply](https://job-boards.greenhouse.io/virtu/jobs/6329460002) | 1570d |
-| **Squarepoint Capital** | Software Developer - Data Products and Services | Montreal, London, Singapore, Bangalore | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=4346989&gh_jid=4346989) | 1623d |
-| **Jane Street** | Production Engineer | Singapore | [Apply](https://www.janestreet.com/join-jane-street/apply/5807405002?gh_jid=5807405002) | 1787d |
-| **Jane Street** | Software Engineer | Singapore | [Apply](https://www.janestreet.com/join-jane-street/apply/5791948002?gh_jid=5791948002) | 1799d |
-| **Jane Street** | Linux Engineer | Singapore | [Apply](https://www.janestreet.com/join-jane-street/apply/5701269002?gh_jid=5701269002) | 1842d |
-| **Virtu Financial** | 2027 Internship – Software Engineer | Singapore | [Apply](https://job-boards.greenhouse.io/virtu/jobs/5513756002) | 1919d |
-| **Squarepoint Capital** | Quant Developer (KDB) | London, Montreal, Singapore, Hong Kong | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=3277003&gh_jid=3277003) | 1975d |
-| **Squarepoint Capital** | Software Developer - Core Data | Singapore, Hong Kong, Montreal, London | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=1468761&gh_jid=1468761) | 2193d |
-| **Virtu Financial** | Core Developer - China Desk | Singapore | [Apply](https://job-boards.greenhouse.io/virtu/jobs/4678573002) | 2456d |
-| **Squarepoint Capital** | Quant Developer (Python) | London, Montreal, Warsaw, Hong Kong, Singapore, Madrid, Houston, Bangalore | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=1433622&gh_jid=1433622) | 2597d |
-| **Squarepoint Capital** | Senior Quant Researcher - Volatility | Bangalore, Dubai, Geneva, Hong Kong, Houston, London, Madrid, Montreal, New York, Paris, Singapore, Zug, Boston | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=253414&gh_jid=253414) | 2745d |
-| **Squarepoint Capital** | Junior Quant Researcher | London, New York, Singapore, Boston, Paris, Zug, Geneva, Hong Kong, Bangalore | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=239376&gh_jid=239376) | 2800d |
+| **OpenAI** | Applied AI Engineer, Startups | Singapore | [Apply](https://jobs.ashbyhq.com/openai/a49dc6f5-752e-4c4b-9e48-1e73d6981220) | 1d |
+| **Databricks** | Solutions Architect | Singapore | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8937340002) | 1d |
+| **Binance** | Senior Security Architect - SPIFFE / SPIRE | Singapore | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5049681101) | 1d |
+| **Binance** | Senior Internal Auditor – QA, Methodology and Reporting Lead | Hong Kong; Malaysia; Singapore | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5057004101) | 1d |
+| **Jump Trading** | Python Software Engineer | Singapore, Hong Kong | [Apply](https://www.jumptrading.com/hr/job?gh_jid=8377367) | 2d |
+| **Xendit** | Salesforce Engineer | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/xendit/jobs/8221923003) | 3d |
+| **Binance** | Platform Engineer (CI/CD & Developer Productivity) - Fully Remote | Australia; Hong Kong; Malaysia; New Zealand; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5041039101) | 3d |
+| **Binance** | Senior Data Engineer | Hong Kong; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5047457101) | 4d |
+| **Binance** | AI Agent Product Manager | Hong Kong; Singapore | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5025840101) | 4d |
+| **Airwallex** | Staff Software Engineer Backend, Billing | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/56e65cc5-719a-4e23-880e-7131ffb850df) | 4d |
+| **Agoda** | [Tech Cooperative Internship 2027] Software Engineer in Back End intern (6 months) | Singapore | [Apply](https://job-boards.greenhouse.io/agoda/jobs/8416604) | 5d |
+| **Thunes** | Product Manager - AI & Automation | Singapore, Central, Singapore | [Apply](https://www.thunes.com/jobs/8207888003?gh_jid=8207888003) | 7d |
+| **OKX** | Senior Product Manager, Localization Platform and Quality | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/8218197003) | 7d |
+| **Binance** | Senior Software Engineer (Security) – Platform & Supply Chain Security (Fully Remote) | Australia; Hong Kong; Malaysia; New Zealand; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5048967101) | 7d |
+| **Squarepoint Capital** | Senior Quant Researcher - Portfolio Optimization | Geneva, Hong Kong, London, Paris, Singapore, Zug | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=8370429&gh_jid=8370429) | 8d |
+| **OKX** | Staff / Senior Staff Engineer, BOSS Operation Platform | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/8217522003) | 8d |
+| **OKX** | Senior Product Manager, DevOps and AI Agent | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/8217487003) | 8d |
+| **Binance** | Senior Product Manager, Trading & Data | Hong Kong; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5047657101) | 8d |
+| **Databricks** | Solutions Architect | Singapore | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8937350002) | 9d |
+| **Databricks** | Manager, Field Engineering (Greater China) | Singapore | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8963204002) | 9d |
+| **Airwallex** | Software Engineer II - Financial Platform | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/64f4b43e-586e-4a9f-b96f-f9725f4ba1b9) | 9d |
+| **Airwallex** | Senior Software Engineer, Global Payments | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/d2770857-8f59-487e-9622-5c7ea64a54be) | 9d |
+| **Airwallex** | Senior Software Engineer, Backend - Org & Identity, SG | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/0a383ae1-654d-4537-a1de-3151e50a35da) | 9d |
+| **Airwallex** | Senior Software Engineer - Financial Platform | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/45b65dc1-ecf4-4d10-9e7e-61f433dbd81a) | 9d |
+| **Twilio** | Presales Architect | Remote - Singapore | [Apply](https://job-boards.greenhouse.io/twilio/jobs/8405829) | 10d |
+| **Twilio** | Presales Architect | Remote - Singapore | [Apply](https://job-boards.greenhouse.io/twilio/jobs/8405801) | 10d |
+| **OpenAI** | Manager, Applied AI Architects (Singapore) | Singapore | [Apply](https://jobs.ashbyhq.com/openai/143198ab-45e9-4ece-8604-d402b50cc3a9) | 10d |
+| **Binance** | Recommendation Engine & Audio Backend Engineer (Golang) (APAC Remote) | Hong Kong; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5021408101) | 10d |
+| **Binance** | AI Security Engineer (APAC Remote) | Hong Kong; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5030531101) | 10d |
+| **Binance** | AI Engineer （internal tool) | Hong Kong; Singapore | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5041060101) | 10d |
+| **Agoda** | Staff AI Security Researcher, Singapore based | Guoco, Singapore | [Apply](https://job-boards.greenhouse.io/agoda/jobs/8323409) | 10d |
+| **Jump Trading** | Network Engineer | Singapore | [Apply](https://www.jumptrading.com/hr/job?gh_jid=8398057) | 11d |
+| **Airwallex** | Senior Software Engineer, Backend - Regulatory Reporting | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/dcd0eab6-0f75-432c-87a6-0f7fe9c4d34c) | 11d |
+| **Binance** | TechOps Engineer | Hong Kong; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5041062101) | 14d |
+| **HoYoverse** | Social Platform Partnerships Manager | Singapore | [Apply](https://jobs.ashbyhq.com/hoyoverse/65352ec1-6d8e-44fd-981b-cb29978548da) | 15d |
+| **Coinbase** | Senior Software Engineer, Native Mobile - International | Remote - Singapore | [Apply](https://www.coinbase.com/careers/positions/8349028?gh_jid=8349028) | 15d |
+| **Binance** | Senior Infrastructure Security Engineer(DevSecOps) - APAC Remote | Australia; Hong Kong; Malaysia; New Zealand; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5041041101) | 15d |
+| **Binance** | Backend Engineer (Java) - KYB Tech | Hong Kong; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5008234101) | 15d |
+| **Elastic** | Senior Solutions Architect | Singapore | [Apply](https://jobs.elastic.co/jobs?gh_jid=8382571&gh_jid=8382571) | 16d |
+| **Binance** | Security Architect | Singapore | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5040021101) | 16d |
+| **Airwallex** | Software Engineer, Risk | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/c992a940-930c-400f-b73d-1ab303d10b45) | 16d |
+| **Airwallex** | Engineering Lead, Lending Platform | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/9557ef8e-b2a2-4897-9900-ac1f45428643) | 16d |
+| **Airwallex** | Engineering Lead, Lending | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/5259d830-5b43-4547-9771-d73938ec9587) | 16d |
+| **OKX** | Staff Engineer, Machine Learning & Data Infrastructure | APAC; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/8206913003) | 17d |
+| **Airwallex** | Senior Software Engineer, Infrastructure (Cloud Platform) | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/8858b315-3daf-4d13-b88b-e6a3ce4ec6bb) | 17d |
+| **Thunes** | IT Security Specialist | Singapore, Central, Singapore | [Apply](https://www.thunes.com/jobs/8201844003?gh_jid=8201844003) | 18d |
+| **Thunes** | AI Engineer | Singapore, Central, Singapore | [Apply](https://www.thunes.com/jobs/8204609003?gh_jid=8204609003) | 18d |
+| **OKX** | Staff / Senior Engineer - Compliance, Account | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/8204703003) | 18d |
+| **OKX** | Senior/Staff Engineer, Core Infrastructure | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/8204648003) | 18d |
+| **Databricks** | Manager, Field Engineering (Launchpad Program) | Singapore | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8857696002) | 19d |
+| **Stripe** | Technical Solutions Engineer | Singapore | [Apply](https://stripe.com/jobs/search?gh_jid=8368656) | 21d |
+| **Stripe** | Solutions Architect, Metronome (Startups) | Singapore | [Apply](https://stripe.com/jobs/search?gh_jid=8338839) | 21d |
+| **Stripe** | Solution Architect, Metronome (AI Native) | Singapore | [Apply](https://stripe.com/jobs/search?gh_jid=8338845) | 21d |
+| **Stripe** | Solutions Architect (Korea Market) | Singapore | [Apply](https://stripe.com/jobs/search?gh_jid=8354762) | 22d |
+| **Stripe** | Integration Reliability Engineer, Technical Operations | Singapore | [Apply](https://stripe.com/jobs/search?gh_jid=8282171) | 22d |
+| **Binance** | Mobile Security Engineer (Android / Web) | Australia; Hong Kong; Singapore; Taiwan; Thailand | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5029666101) | 22d |
+| **Binance** | Full Stack Engineer - Recommendation Engine (APAC Remote) | Hong Kong; Japan; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5025783101) | 22d |
+| **Airwallex** | Senior Data Scientist, Analytics (Risk & Payments) | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/4401779c-419c-46d4-9c9d-4aea013652a5) | 22d |
+| **Snowflake** | Technical Architect | SG-Singapore | [Apply](https://jobs.ashbyhq.com/snowflake/8ca0b89c-45ee-4891-8db0-c7588661986c) | 23d |
+| **OpenAI** | Manager, Deployment Lead, Forward Deployed Engineering (FDE) - Singapore | Singapore | [Apply](https://jobs.ashbyhq.com/openai/1ddf1fcf-a647-4016-92c3-2da4b45d1b15) | 23d |
+| **HoYoverse** | Senior Software Engineer (Payment) | Singapore | [Apply](https://jobs.ashbyhq.com/hoyoverse/7a5f141c-c49b-4ba5-9b4e-a3cf3a7c079b) | 23d |
+| **Airwallex** | Senior Software Engineer, Infra (Cloud & Security) | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/9d770432-8a34-44d4-9273-6dbce7d93aeb) | 23d |
+| **Adyen** | Technical Support Engineer | Singapore | [Apply](https://job-boards.greenhouse.io/adyen/jobs/8352219) | 23d |
+| **Adyen** | Implementation Engineer | Singapore | [Apply](https://job-boards.greenhouse.io/adyen/jobs/8370587) | 23d |
+| **Stripe** | Specialist Solutions Architect, Crypto and Stablecoins | Singapore | [Apply](https://stripe.com/jobs/search?gh_jid=8352154) | 24d |
+| **Jump Trading** | Cloud Systems Engineer \| Production Engineering | Hong Kong or Singapore  | [Apply](https://www.jumptrading.com/hr/job?gh_jid=8370626) | 24d |
+| **Binance** | Data Scientist – Computer Vision / AI Manipulation Detection (Risk AI) | Australia; Hong Kong; Singapore; Taiwan; Thailand | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5032464101) | 24d |
+| **Airwallex** | Senior Software Engineer, Billing (Frontend) | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/739ae3d3-12ca-4f26-bd9a-a80a74c4b0e0) | 24d |
+| **Nium** | Senior Analyst - Compliance Analytics | Singapore | [Apply](https://jobs.lever.co/nium/0f064170-7681-4e6c-99e6-b2b131be2a37) | 25d |
+| **Elastic** | Senior Support Engineer | Singapore | [Apply](https://jobs.elastic.co/jobs?gh_jid=8346174&gh_jid=8346174) | 27d |
+| **OKX** | Senior Management, Platform & Infrastructure Audit | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/8197696003) | 28d |
+| **Binance** | Fullstack Engineer - Square (APAC Remote) | Hong Kong; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5028202101) | 28d |
+| **Binance** | Data Analyst (compliance) | Hong Kong; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5015530101) | 28d |
+| **Binance** | Data Analyst (AI compliance) | Hong Kong; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5024711101) | 28d |
+| **Snowflake** | Activation Solution Engineer | SG-Singapore | [Apply](https://jobs.ashbyhq.com/snowflake/6f5862ef-d3c2-48cd-99c0-c79382cc5c32) | 29d |
+| **Sierra** | Software Engineer, Agent | Singapore | [Apply](https://jobs.ashbyhq.com/Sierra/43e6eda7-6e46-43e8-82a5-6e5035f063bb) | 29d |
+| **OpenAI** | AI Deployment Manager | Singapore | [Apply](https://jobs.ashbyhq.com/openai/c2016d32-1994-471d-8900-1b49259c647c) | 29d |
+| **Binance** | Senior Data Engineer - Square (APAC Remote) | Hong Kong; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5028320101) | 29d |
+| **EBANX** | Mid-level Software Production Engineer \| Singapore | Singapore \| Hybrid | [Apply](https://job-boards.greenhouse.io/ebanx/jobs/8040041003) | 30d |
+| **Anthropic** | Head of ASEAN, Applied AI | Singapore | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5424312008) | 31d |
+| **Airwallex** | Staff Data Engineer, Data and AI, Customer Data Platform | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/e77c835b-90e8-4d77-9a44-38d2f6d929fd) | 31d |
+| **Airwallex** | Senior Data Engineer, Data and AI, Customer Data Platform | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/7b252696-914f-49a9-86ff-5a6b10136219) | 31d |
+| **Ripple** | Senior Cloud Architect | Singapore | [Apply](https://ripple.com/careers/all-jobs/job/8346319?gh_jid=8346319) | 32d |
+| **Pinterest** | Sr. Technical Program Manager | Singapore, SG | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8016646) | 32d |
+| **MongoDB** | Solutions Architect - Thai Speaking | Malaysia; Singapore | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8333381) | 32d |
+| **Databricks** | Sr. Designated Support Engineer - Spark | Singapore | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8907735002) | 32d |
+| **OKX** | Infrastructure Architect | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/8108181003) | 35d |
+| **Okta** | Senior Solutions Engineer - ASEAN | Singapore | [Apply](https://www.okta.com/company/careers/opportunity/8333120?gh_jid=8333120) | 36d |
+| **MongoDB** | Senior Solutions Architect (Public Sector) | Singapore | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8331146) | 36d |
+| **Squarepoint Capital** | Senior Quant Researcher - Intraday Statistical Arbitrage | Bangalore, Dubai, Geneva, Hong Kong, Houston, London, Madrid, Montreal, New York, Paris, Singapore, Zug, Boston | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=253413&gh_jid=253413) | 37d |
+| **Squarepoint Capital** | Senior Quant Researcher - Fixed Income | Houston, London, Madrid, Montreal, New York, Paris, Singapore, Zug, Bangalore, Dubai, Geneva, Hong Kong, Boston | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=1163559&gh_jid=1163559) | 37d |
+| **Squarepoint Capital** | Senior Quant Researcher - Equity Mid/Low Frequency | Bangalore, Dubai, Geneva, Hong Kong, Houston, London, Madrid, Montreal, New York, Paris, Singapore, Zug, Boston | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=253411&gh_jid=253411) | 37d |
+| **Squarepoint Capital** | Senior Quant Researcher - CTA/Short-Term | Houston, London, Madrid, Montreal, New York, Paris, Singapore, Zug, Bangalore, Dubai, Geneva, Hong Kong, Boston | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=253410&gh_jid=253410) | 37d |
+| **OKX** | Engineering VP / Director | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/8045820003) | 38d |
+| **Airwallex** | Software Engineer Backend, Billing | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/f4d64c0e-2425-409c-a296-4c4c6b9fe824) | 38d |
+| **OKX** | Software Engineer, Mobile (Android) | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/8045415003) | 39d |
+| **Binance** | Techops Engineer | Singapore | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5011501101) | 39d |
+| **Binance** | Software Engineer - Blockchain Security (Full-stack) | Hong Kong; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5002691101) | 39d |
+| **Binance** | Senior iOS Engineer, Futures | Hong Kong; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5002723101) | 39d |
+| **Binance** | Binance Acceleration Program - Product Data Analyst | Hong Kong; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5013528101) | 39d |
+| **OKX** | Senior Finance Transformation & Strategy PMO (BI / AI) | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/8042491003) | 42d |
+| **Binance** | Financial Data Engineer, Stock & AI Data（APAC - Remote) | Australia; Hong Kong; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5014488101) | 42d |
+| **Airwallex** | Software Engineer, Developer Experience | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/3c5176fb-6eee-4bf4-8031-36f0528c71a3) | 42d |
+| **Airwallex** | Engineering Lead, Full Stack, Growth Team | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/96a870c7-9a25-4e8a-8b4d-7ae5456e7475) | 42d |
+| **Adyen** | Team Lead - Software Engineer | Singapore | [Apply](https://job-boards.greenhouse.io/adyen/jobs/8264727) | 42d |
+| **Stripe** | Engineering Manager, Payments | Singapore | [Apply](https://stripe.com/jobs/search?gh_jid=8256027) | 43d |
+| **Airwallex** | Senior Engineering Manager, Issuing Platform | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/252a825e-ac40-41fa-b12e-dda400167e68) | 43d |
+| **Airwallex** | Head of Engineering, Payments Platform | SG - Singapore / US - Seattle / UK - London / US - San Francisco | [Apply](https://jobs.ashbyhq.com/airwallex/1df645e6-47a1-4317-808c-8ebc07af9f96) | 43d |
+| **Linear** | Solutions Engineer, APAC | Singapore / Australia | [Apply](https://jobs.ashbyhq.com/linear/d8890a6d-ce76-4c3d-aacc-34c1ed150d91) | 44d |
+| **GitLab** | Senior Solutions Architect | Remote, Singapore | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8880947002) | 44d |
+| **Coinbase** | Software Engineer Intern | Hybrid - Singapore | [Apply](https://www.coinbase.com/careers/positions/8175873?gh_jid=8175873) | 44d |
+| **Airwallex** | Staff Data Scientist, Algorithm, Financial Markets | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/b0269bf6-01b3-4793-bd3a-3565d60ed2cc) | 44d |
+| **Stripe** | Engineering Manager, Money as a Service (MaaS) | Singapore | [Apply](https://stripe.com/jobs/search?gh_jid=8282169) | 45d |
+| **Binance** | Techical Support Engineer | Singapore | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5008266101) | 45d |
+| **Airwallex** | Senior Software Engineer Backend, Billing | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/9e064013-6286-4984-9541-7bd702286d64) | 45d |
+| **Stripe** | Solutions Architect Manager, Platforms (Asia-Pacific) | Singapore | [Apply](https://stripe.com/jobs/search?gh_jid=8064171) | 46d |
+| **OpenAI** | Applied AI Engineer, Startups (Mandarin-speaking) | Singapore | [Apply](https://jobs.ashbyhq.com/openai/502fcf97-75b2-4e54-9957-a29cee8eb1ca) | 46d |
+| **Binance** | Algorithm Engineer - Search & Recommendation（APAC - Remote) | Hong Kong; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5002683101) | 46d |
+| **Airwallex** | Senior Data Engineer, Knowledge Platform | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/39069d1d-9a56-4ef2-b326-8cc1f46a25f9) | 46d |
+| **Binance** | LLM Data Scientist/Algorithm Engineer (Top Talent Program) | Australia; Hong Kong; New Zealand; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5009522101) | 47d |
+| **Binance** | Full Stack Engineer (Web,Frontend Oriented) — AI Facial Recognition, Identity & Security (Fully Remote) | Australia; Hong Kong; New Zealand; Singapore; Taiwan; United Arab Emirates | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5007086101) | 47d |
+| **OKX** | Senior / Staff Engineer, DEX Trading System | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/8034335003) | 49d |
+| **HoYoverse** | Test Development Engineer - Entry Level | Singapore | [Apply](https://jobs.ashbyhq.com/hoyoverse/68d044cb-57b9-4fee-a4e3-b35ae4b63f94) | 49d |
+| **Airwallex** | Engineering Director, Org & Identity | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/8bb6719a-71ae-48fb-a007-01fd10776587) | 49d |
+| **Binance** | Senior Android Developer - Cryptographic | Hong Kong; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5002707101) | 50d |
+| **Binance** | Senior Algorithmic Trader / Liquidity Researcher | Hong Kong; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5002369101) | 50d |
+| **Airwallex** | Software Engineer, Ecosystem | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/78947679-269c-427f-9b09-36b716493088) | 50d |
+| **Airwallex** | Senior Software Engineer, Ecosystem | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/d6562166-17e8-4df0-a97c-0596adef6bf6) | 50d |
+| **Airwallex** | Engineering Manager, Issuing Platform | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/a4a0c074-1f3f-4f17-b824-98cae00d8e41) | 50d |
+| **Snowflake** | Senior Solution Engineer, Public Sector | SG-Singapore | [Apply](https://jobs.ashbyhq.com/snowflake/a14ea6ec-9be5-4de1-8494-1a044a319c4e) | 51d |
+| **Binance** | Pioneer Talent Program - Research Data Scientist (APAC Remote) | Hong Kong; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5002565101) | 51d |
+| **Binance** | Data Analyst (12 months contract) | Hong Kong; Malaysia; Singapore | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5004445101) | 51d |
+| **Binance** | Business Intelligence/ Data Analytics Manager | Hong Kong; Malaysia; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5002365101) | 51d |
+| **Binance** | Binance Accelerator Program - Research Data Analyst | Hong Kong; Malaysia; Singapore | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5002563101) | 51d |
+| **Binance** | Senior Application Security Architect | Hong Kong; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5002487101) | 52d |
+| **Binance** | Pioneer Talent Program - Applied Data Scientist | Hong Kong; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5002729101) | 52d |
+| **Binance** | Pioneer Talent Program - Applied Data Scientist | Hong Kong; Singapore | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5002575101) | 52d |
+| **Binance** | LLM Applied Data Scientist (RAG/ NLP) | Hong Kong; Singapore | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5002635101) | 52d |
+| **Binance** | Java Backend Engineer, Global Travel Rule (GTR) | Hong Kong; Singapore | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5002673101) | 52d |
+| **Binance** | Frontend Engineer - KYC | Hong Kong; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5002661101) | 52d |
+| **Binance** | Financial Data Engineer, AI/LLM | Hong Kong; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5002687101) | 52d |
+| **Binance** | Backend Engineer (Java) -Trading | Hong Kong; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5002248101) | 52d |
+| **Binance** | Backend Engineer (Java) - KYC Tech | Hong Kong; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5002387101) | 52d |
+| **Binance** | AI Product Manager | Singapore | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5002533101) | 52d |
+| **Binance** | AI Agent  Engineer | Hong Kong; Singapore | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5002667101) | 52d |
+| **Binance** | AI & Recommendation Product Manager | Hong Kong; Singapore; Taiwan | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5002703101) | 52d |
+| **OKX** | Software Engineer, Mobile Core (Compliance) | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/8026443003) | 53d |
+| **Binance** | Backend Engineer, Java - Web 3 Wallet | Hong Kong; Singapore | [Apply](https://job-boards.eu.greenhouse.io/binance/jobs/5002679101) | 53d |
+| **Thunes** | Senior Software Engineer (B2B/B2X) | Singapore, Central, Singapore | [Apply](https://www.thunes.com/jobs/8011534003?gh_jid=8011534003) | 56d |
+| **OKX** | Senior Product Director, AI & Agent | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/8018487003) | 56d |
+| **Workato** | Analytics Engineer | Singapore | [Apply](https://www.workato.com/careers?gh_jid=8870119002#open-roles) | 57d |
+| **Airwallex** | Senior Software Engineer, Machine Learning Platform | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/89fccb81-c8cc-4769-be0c-9ed078e1a03b) | 57d |
+| **Agoda** | Staff Software Engineer, GenAI | Singapore | [Apply](https://job-boards.greenhouse.io/agoda/jobs/8263843) | 57d |
+| **OKX** | Senior Staff Engineer, Payment | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/8016081003) | 58d |
+| **Databricks** | Sr. Solutions Architect (Greater China) | Singapore | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8849932002) | 58d |
+| **Stripe** | Specialist Solutions Architect, Fraud & Risk (Asia-Pacific) | Singapore | [Apply](https://stripe.com/jobs/search?gh_jid=8225567) | 59d |
+| **OKX** | Rust Developer, Exchange OS Trading Engine | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/8014194003) | 59d |
+| **MongoDB** | Senior Solutions Architect | Malaysia; Singapore | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8230043) | 59d |
+| **Crypto.com** | VP, Product Analytics | Singapore | [Apply](https://jobs.lever.co/crypto/be6c09e2-5f24-4a9f-a05f-125301db5097) | 60d |
+| **Airwallex** | Senior Data Scientist, Analytics (Risk & Compliance) | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/70f6500b-5b70-485e-88b0-9ab77d739a7e) | 60d |
+| **Airwallex** | Senior Data Scientist, Analytics (Regulatory Reporting) | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/c54f9e87-56f0-4bb1-9dce-fbf3b0b7060c) | 60d |
+| **Riot Games** | Senior Manager, Software Engineering - Teamfight Tactics - Store & Cosmetics | Singapore | [Apply](https://www.riotgames.com/en/work-with-us/job/8221981?gh_jid=8221981) | 61d |
+| **Ripple** | Physical Security Manager, APAC/MENA | Singapore | [Apply](https://ripple.com/careers/all-jobs/job/8245075?gh_jid=8245075) | 64d |
+| **OKX** | Technology and Security Risk Director | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/8010225003) | 64d |
+| **Jane Street** | Data Centre Facilities Engineer | Singapore | [Apply](https://www.janestreet.com/join-jane-street/apply/8859670002?gh_jid=8859670002) | 64d |
+| **Airwallex** | Senior Manager - Solution Engineering (APAC) | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/6740fbbf-da73-4d34-a0a6-056058bdcff2) | 64d |
+| **OKX** | Product Lead, Growth Platform | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/8009074003) | 65d |
+| **OKX** | Global Financial Operations Platform Director | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/8010134003) | 65d |
+| **Agoda** | Senior AI Security Researcher, Singapore based | Singapore | [Apply](https://job-boards.greenhouse.io/agoda/jobs/8239196) | 65d |
+| **OpenAI** | AI Support Engineer - Singapore (Weekend Shift) | Singapore | [Apply](https://jobs.ashbyhq.com/openai/bfd83255-8491-4c92-be4d-04dd0911cbe6) | 66d |
+| **Agoda** | Lead/Principal Data Scientist | Guoco, Singapore | [Apply](https://job-boards.greenhouse.io/agoda/jobs/8238989) | 66d |
+| **Twilio** | Solution Engineer | Remote - Singapore | [Apply](https://job-boards.greenhouse.io/twilio/jobs/8114393) | 67d |
+| **Databricks** | Sr. Delivery Solutions Architect | Singapore | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8849858002) | 67d |
+| **Sierra** | Sales Engineering Manager, APJ | Singapore | [Apply](https://jobs.ashbyhq.com/Sierra/460d88d5-6ae9-4cf8-95e8-c6d29aa4e5f2) | 70d |
+| **OpenAI** | Dedicated Support Engineer - Singapore | Singapore | [Apply](https://jobs.ashbyhq.com/openai/85feb543-f234-4db3-9d9c-a6fb195ddc19) | 70d |
+| **OKX** | Software Engineer, Mobile (iOS) | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/8005095003) | 70d |
+| **OKX** | Senior/Staff Engineer - Web3 - Onchain Data | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7990958003) | 70d |
+| **Stripe** | Financial Data Analyst Intern, Technical Operations | Singapore | [Apply](https://stripe.com/jobs/search?gh_jid=8186442) | 71d |
+| **OKX** | Senior/Staff Software Engineer, Trading Services | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/8004213003) | 71d |
+| **OKX** | Senior Product Manager, Data | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/8004107003) | 72d |
+| **Agoda** | [Data Scientist] Principal Data Scientist - SG | Singapore | [Apply](https://job-boards.greenhouse.io/agoda/jobs/8229408) | 72d |
+| **Stripe** | Integration Reliability Engineer, Technical Operations | Singapore | [Apply](https://stripe.com/jobs/search?gh_jid=8186445) | 73d |
+| **Stripe** | Integration Reliability Engineer Intern, Technical Operations | Singapore | [Apply](https://stripe.com/jobs/search?gh_jid=8186367) | 73d |
+| **OKX** | Staff Engineer, Public Cloud Operations | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/8002221003) | 73d |
+| **Virtu Financial** | Electronic Trading Engineer (Retail Routing) | Singapore | [Apply](https://job-boards.greenhouse.io/virtu/jobs/8798302002) | 77d |
+| **Stripe** | Technical Support Engineer, Metronome | Singapore | [Apply](https://stripe.com/jobs/search?gh_jid=8171220) | 78d |
+| **OpenAI** | Applied AI Engineer | Singapore | [Apply](https://jobs.ashbyhq.com/openai/8acfba11-707e-4d8e-a860-88643fae24ba) | 80d |
+| **Xendit** | UX Researcher | Bangkok, Thailand; Jakarta, Indonesia; Kuala Lumpur, Malaysia; Manila, Philippines; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/xendit/jobs/7992382003) | 84d |
+| **Xendit** | Product Manager - Developer Experience | Bali, Indonesia; Bangkok, Thailand; Jakarta, Indonesia; Kuala Lumpur, Malaysia; Manila, Philippines; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/xendit/jobs/7992374003) | 84d |
+| **Roblox** | Head of Developer Relations, SEA and OCE | Singapore | [Apply](https://careers.roblox.com/jobs/8164394?gh_jid=8164394) | 86d |
+| **OpenAI** | Quality Engineer, Rack Infrastructure & Site Operations | Singapore | [Apply](https://jobs.ashbyhq.com/openai/b71906c2-51a9-4ad7-a744-2390ccdc1ad8) | 86d |
+| **Databricks** | Sr. Solutions Architect | Singapore | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8789428002) | 86d |
+| **Stripe** | Software Engineer, Intern | Singapore | [Apply](https://stripe.com/jobs/search?gh_jid=8130883) | 88d |
+| **Sierra** | Software Engineer, Agent (New Grad 2027) | Singapore | [Apply](https://jobs.ashbyhq.com/Sierra/79953d72-60d4-43e0-8c8c-6eccda422dce) | 88d |
+| **Sierra** | Software Engineer Intern, Agent (Summer 2027) | Singapore | [Apply](https://jobs.ashbyhq.com/Sierra/eb8e8b58-394b-43f0-b9bd-4f1407d9aa17) | 88d |
+| **Datadog** | Director, Sales Engineering - ASEAN | Singapore, Singapore | [Apply](https://careers.datadoghq.com/detail/8172864/?gh_jid=8172864) | 88d |
+| **Airwallex** | Product Lead, Financial Markets (FX) & Financial Platform | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/07055859-7ded-4c23-8e2d-fe67c96ea8da) | 88d |
+| **OpenAI** | Senior Support Engineer - Singapore | Singapore | [Apply](https://jobs.ashbyhq.com/openai/b3e5fcf7-50ad-4765-ac03-ac71e8b20cb8) | 91d |
+| **Datadog** | Senior Partner Manager - Channels (Security) | Singapore, Singapore | [Apply](https://careers.datadoghq.com/detail/8164588/?gh_jid=8164588) | 91d |
+| **Databricks** | Sr. Solutions Engineer | Singapore | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8783420002) | 92d |
+| **Databricks** | Solutions Architect | Singapore | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8783421002) | 92d |
+| **Workato** | Intern, Data Engineering | Singapore | [Apply](https://www.workato.com/careers?gh_jid=8731177002#open-roles) | 93d |
+| **Databricks** | Sr. Specialist Solutions Architect (AI/ML) | Singapore | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8762362002) | 93d |
+| **OpenAI** | AI Support Engineer - Singapore (Korean Speaking) | Singapore | [Apply](https://jobs.ashbyhq.com/openai/c8270289-d73d-4ad6-8cae-2b537f8d9062) | 94d |
+| **Airwallex** | Staff Data Scientist, Algorithm (Risk Product – AML & Financial Crime) | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/3644405e-f350-4a3a-bb53-54bfb9400efe) | 94d |
+| **Airwallex** | Senior Salesforce Engineer, Growth | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/4647580d-7a98-4881-9aa7-aa3db4cecde5) | 94d |
+| **OpenAI** | Applied AI Architect | Singapore | [Apply](https://jobs.ashbyhq.com/openai/b8fbe6d1-6363-4366-8484-de32cf4d1410) | 95d |
+| **Jane Street** | Software Engineer | Singapore | [Apply](https://www.janestreet.com/join-jane-street/apply/8646746002?gh_jid=8646746002) | 95d |
+| **OKX** | Staff Software Engineer, Mobile Security | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7795765003) | 98d |
+| **OKX** | Software / Senior Software Engineer, Mobile | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7978927003) | 100d |
+| **Airwallex** | Lead AI Engineer | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/02234e0a-e1fc-4b23-b3e6-513200e4ff80) | 100d |
+| **MongoDB** | Senior Solutions Architect (Thai Speaking) | Singapore | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8152623) | 101d |
+| **Airwallex** | Senior AI Engineer (Risk & Payments) | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/c7070452-6ec6-443c-8015-db339403634a) | 101d |
+| **Jump Trading** | Quantitative Developer \| Trading Team | Singapore or Hong Kong  | [Apply](https://www.jumptrading.com/hr/job?gh_jid=8105914) | 102d |
+| **Jump Trading** | Campus AI/ML Researcher (Intern) | Hong Kong; Shanghai; Singapore | [Apply](https://www.jumptrading.com/hr/job?gh_jid=8027938) | 102d |
+| **Stripe** | Solutions Architect (China Market) | Singapore | [Apply](https://stripe.com/jobs/search?gh_jid=8144223) | 105d |
+| **Coinbase** | Senior Data Scientist | Remote - Singapore | [Apply](https://www.coinbase.com/careers/positions/8147917?gh_jid=8147917) | 105d |
+| **Thunes** | Senior Software Engineer (Core) | Singapore, Central, Singapore | [Apply](https://www.thunes.com/jobs/7869355003?gh_jid=7869355003) | 106d |
+| **Jane Street** | Network Engineer | Singapore | [Apply](https://www.janestreet.com/join-jane-street/apply/8693539002?gh_jid=8693539002) | 106d |
+| **Ripple** | Staff Cloud Architect | Singapore | [Apply](https://ripple.com/careers/all-jobs/job/7685310?gh_jid=7685310) | 107d |
+| **OKX** | Senior Product Manager, AI Risk Strategy (Buy/Sell Crypto) | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7899835003) | 107d |
+| **Airwallex** | Staff Product Security Engineer | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/1b63af30-7155-4ecb-af13-12f934dd8ad3) | 107d |
+| **GitLab** | Senior Solutions Architect (Singapore) | Remote, Singapore | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8627768002) | 109d |
+| **OpenAI** | PCBA Manufacturing Engineer | Singapore | [Apply](https://jobs.ashbyhq.com/openai/a547274b-246c-41a0-8590-a874fcc6f28b) | 113d |
+| **Airwallex** | Engineering Director, Payments Platform | SG - Singapore / US - Seattle / UK - London / US - San Francisco | [Apply](https://jobs.ashbyhq.com/airwallex/17fa30b4-c813-461a-acff-f2f2e23c31d6) | 115d |
+| **OKX** | Senior/Staff Engineer - Trading Exchange Middle Platform- Market Analysis | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/6543531003) | 119d |
+| **OKX** | Staff Engineer, Security Platform Development | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7825508003) | 122d |
+| **Jump Trading** | Campus Systems Engineer (Intern) | Singapore | [Apply](https://www.jumptrading.com/hr/job?gh_jid=8027952) | 123d |
+| **Jump Trading** | Campus Quantitative Researcher (Intern) | Singapore | [Apply](https://www.jumptrading.com/hr/job?gh_jid=8027939) | 123d |
+| **OKX** | Staff/Senior Java Engineer, OKX Web3 Wallet | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7821268003) | 127d |
+| **Squarepoint Capital** | Software Developer - Data Reliability | London, Warsaw, Singapore, Bangalore, Montreal | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=8092644&gh_jid=8092644) | 129d |
+| **Squarepoint Capital** | Software Developer - Data Platform |  London, Montreal, Singapore | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=8092777&gh_jid=8092777) | 129d |
+| **Airwallex** | Senior Data Scientist, Analytics (Lending) | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/341d23f4-f254-4a2b-a75c-eb267eedfffc) | 129d |
+| **OKX** | AI Enablement Project Director | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7814862003) | 133d |
+| **Squarepoint Capital** | Junior SRE | New York, London, Singapore | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=6380892&gh_jid=6380892) | 134d |
+| **OpenAI** | AI Support Engineer - Singapore | Singapore | [Apply](https://jobs.ashbyhq.com/openai/278990f1-59be-41ee-aad2-a9c69c5c7064) | 135d |
+| **Airwallex** | Senior Data Scientist, Algorithm (Lending & Onboarding) | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/9a620994-db83-4dca-b9bd-0e5c792cf2f3) | 135d |
+| **Jane Street** | Software Engineer | Singapore | [Apply](https://www.janestreet.com/join-jane-street/apply/8632392002?gh_jid=8632392002) | 136d |
+| **OKX** | Senior Java Backend Engineer — Asset & Earn | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7749091003) | 140d |
+| **Airwallex** | Senior Software Engineer, Org & Identity | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/aa6d6432-8871-4aea-9c8c-50f60e2bffa2) | 143d |
+| **Databricks** | Sr. Staff Forward Deployed Engineer | Singapore | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8555674002) | 148d |
+| **OpenAI** | Applied AI Engineer, Cyber | Singapore | [Apply](https://jobs.ashbyhq.com/openai/29f15e50-1611-4256-afad-03b7df0b7aa7) | 149d |
+| **OKX** | Senior/Staff Engineer, Security Platform Development | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7795714003) | 151d |
+| **OKX** | Senior/Staff Engineer, R&D Efficiency Platform | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7795698003) | 151d |
+| **OKX** | Product Manager, R&D Efficiency Platform | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7795777003) | 151d |
+| **OKX** | Big Data Engineer, Web3 | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7795796003) | 151d |
+| **WorldQuant** | Senior C++ Software Engineer | Singapore | [Apply](https://job-boards.greenhouse.io/worldquant/jobs/4451658006) | 155d |
+| **OKX** | Growth & AI Initiatives Manager 增长与 AI 专项经理 | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7762046003) | 155d |
+| **OKX** | Principal/Senior Mobile Engineer, Trading Strategies, CEX | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7789825003) | 157d |
+| **OKX** | Senior Staff Software Engineer, Mobile Infrastructure | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7777031003) | 158d |
+| **OKX** | Engineering Director, Mobile Infrastructure | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7777037003) | 158d |
+| **MongoDB** | Advisory Solutions Architect | Singapore | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8023912) | 161d |
+| **Jump Trading** | Site Reliability Engineer \| Production Infrastructure | Singapore | [Apply](https://www.jumptrading.com/hr/job?gh_jid=7809761) | 162d |
+| **Jump Trading** | Senior Software Engineer  \| Core Development | Singapore, Hong Kong or Shanghai | [Apply](https://www.jumptrading.com/hr/job?gh_jid=7809758) | 162d |
+| **OKX** | Senior/Staff Data Engineer, Risk Control | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7783020003) | 163d |
+| **Airwallex** | Senior Mobile Engineer (iOS), Global Payments | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/a06a8ae0-1328-424a-ae5f-e0bfaa5dbf1a) | 163d |
+| **Airwallex** | Senior Product Manager, Liquidity Platform | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/879ff772-adc3-4873-a011-09bc1f747b8d) | 164d |
+| **OKX** | Software Engineer, Mobile, Web3 | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7777043003) | 165d |
+| **OKX** | Engineering Director, Mobile, Web3 | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7778747003) | 165d |
+| **Airwallex** | Staff Software Engineer, Lending Platform | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/4a1e2e02-59c0-4c96-bc86-4164609eedfb) | 165d |
+| **Airwallex** | Staff Software Engineer, Lending | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/078de7a5-2f5b-4420-ba5c-8d82a2110548) | 165d |
+| **Airwallex** | Senior Software Engineer, Lending Platform | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/0887ecca-15c1-479b-b4be-b0cb705d168a) | 165d |
+| **Airwallex** | Senior Software Engineer, Lending | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/6c29e112-c94c-4346-9721-283aa4f4bcdc) | 165d |
+| **OKX** | Senior Staff Software Engineer, Mobile | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7777048003) | 168d |
+| **OKX** | Engineering Director, Mobile (iOS/Android) | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7777137003) | 168d |
+| **OKX** | Tech Governance - Security Compliance & Governance Engineer | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7777063003) | 169d |
+| **OKX** | Principal/Senior Product Manager, AI & Web3 Wallet | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7777028003) | 170d |
+| **OKX** | Senior/Staff Software Engineer, Liquidity Platform | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7774178003) | 171d |
+| **Sierra** | Software Engineer, Agent (Mandarin Speaking) | Singapore | [Apply](https://jobs.ashbyhq.com/Sierra/b37a6f9e-53c7-4c47-beb5-1ab4451f3001) | 175d |
+| **OKX** | Staff/Senior Staff Engineer, Kubernetes | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7767880003) | 177d |
+| **OKX** | Principal/Senior Software Engineer, Mobile, CEX | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7768121003) | 177d |
+| **OKX** | DevOps / Site Reliability Engineer | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7767872003) | 177d |
+| **OKX** | Staff/Senior Staff Engineer, Public Cloud Operations | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7767815003) | 178d |
+| **OKX** | Application Architect (Senior Staff Enginer) | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7766838003) | 178d |
+| **OKX** | Staff Data Engineer, Finance Data Platform | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7765811003) | 179d |
+| **OKX** | Senior Data Engineer, Compliance Data Platform | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7765814003) | 179d |
+| **OpenAI** | Manufacturing Test Engineer | Singapore | [Apply](https://jobs.ashbyhq.com/openai/94172ebc-2219-40b4-ae04-c10be0fd2158) | 182d |
+| **OKX** | AI Application Architect | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7761002003) | 185d |
+| **Squarepoint Capital** | Platform Storage Specialist | Singapore  | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=7907168&gh_jid=7907168) | 192d |
+| **Airwallex** | Staff Data Platform Engineer, Knowledge Platform | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/5fa97d90-9c8c-452a-9ec0-d0949ec10ae0) | 196d |
+| **OKX** | (Senior) Data Infra Product Manager, On Chain (Algorithm and Search) | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7742384003) | 197d |
+| **OKX** | Product Manager / Director, Trading Infrastructure | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7739030003) | 199d |
+| **OKX** | Principal / Staff Engineer - Compliance | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7736920003) | 201d |
+| **Jump Trading** | Software Engineer \| Trading Team | Shanghai, Hong Kong or Singapore | [Apply](https://www.jumptrading.com/hr/job?gh_jid=7929540) | 203d |
+| **Squarepoint Capital** | Graduate Quant Developer | London, Montreal, Singapore | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=7918610&gh_jid=7918610) | 206d |
+| **Airwallex** | Senior Software Engineer, Risk | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/a532b09a-bfdc-4537-8bb7-d1c35f5dc0bc) | 212d |
+| **Squarepoint Capital** | Trading Infrastructure Specialist – Graduate Program | London, Montreal, Hong Kong, New York, Singapore | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=7757021&gh_jid=7757021) | 213d |
+| **OKX** | Senior Risk Manager, Trading (AI-Augmented Operations) | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7718885003) | 220d |
+| **OKX** | Staff/Senior Staff Frontend Engineer - Growth | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7712939003) | 224d |
+| **OKX** | Staff/Senior Staff Frontend Engineer - Customer Genius & BOSS | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7712938003) | 224d |
+| **OKX** | Product Manager / Director, AI Trading | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7712844003) | 224d |
+| **OpenAI** | Forward Deployed Engineer - Singapore | Singapore | [Apply](https://jobs.ashbyhq.com/openai/4c078f82-93b9-427c-8fd8-95de198884b4) | 227d |
+| **Jane Street** | Cybersecurity Engineer | Singapore | [Apply](https://www.janestreet.com/join-jane-street/apply/8057314002?gh_jid=8057314002) | 227d |
+| **Crypto.com** | Growth Data Analyst | Singapore | [Apply](https://jobs.lever.co/crypto/7983ff1a-dd4a-45c2-9f6a-dda28ccca9ce) | 227d |
+| **Squarepoint Capital** | Trade Flow Support - Trading Infrastructure Support Lead | Montreal, London, New York, Singapore  | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=7709566&gh_jid=7709566) | 228d |
+| **OKX** | Senior/Staff Engineer, AI Agent Development | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7699598003) | 234d |
+| **Workato** | Senior Software Engineer (Golang - Platform team) | Singapore | [Apply](https://www.workato.com/careers?gh_jid=8499680002#open-roles) | 239d |
+| **Airwallex** | Staff Data Scientist, Algorithm (Payments Fraud & Optimization) | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/089d131a-0b3c-4f5d-9eb4-db8643eb42fc) | 240d |
+| **OKX** | Head of Product, AI and Agent | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7691998003) | 241d |
+| **OKX** | Engineering Director, Frontend Business Lead | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7687326003) | 246d |
+| **OKX** | Engineering Director, Frontend | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7687329003) | 246d |
+| **OKX** | Vice President, AI Strategy & Transformation | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7684887003) | 248d |
+| **Jane Street** | Network Engineer, Security | Singapore | [Apply](https://www.janestreet.com/join-jane-street/apply/8480752002?gh_jid=8480752002) | 250d |
+| **OKX** | Senior/Staff Java Engineer, Fraud Risk | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7678342003) | 254d |
+| **OKX** | Senior AI Engineer, Identity Risk & Trust | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7675050003) | 256d |
+| **OKX** | Growth & AI Initiatives Manager | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7668551003) | 256d |
+| **OKX** | VP/ Senior Engineering Director, Trading Services | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7673170003) | 259d |
+| **WorldQuant** | Software Engineering Lead | Singapore | [Apply](https://job-boards.greenhouse.io/worldquant/jobs/4661177006) | 260d |
+| **OKX** | (Senior) Data Infra Product Manager, On Chain (Web3) | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7671639003) | 260d |
+| **Airwallex** | Staff Corporate Security Engineer | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/57669e71-5a32-46a6-8821-e672bc57c774) | 267d |
+| **Airwallex** | Staff Software Engineer,  Risk | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/9ff4c0f1-d279-40c4-8dfd-beba4ba69815) | 273d |
+| **Airwallex** | Senior Data Platform Engineer, Knowledge Platform & AI Enablement | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/6e975468-e033-4f50-95fe-0f4351457003) | 273d |
+| **Airwallex** | (Senior) iOS Engineer, Mobile - Identity & Org | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/0248185e-80e7-49e5-bef2-269323b4c0c4) | 276d |
+| **OKX** | Principal Engineer, Agent Infrastructure & Memory Architecture | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7648794003) | 277d |
+| **OKX** | Principal AI Engineer, Chatbot Development | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7648781003) | 277d |
+| **OpenAI** | Product Manufacturing Engineer | Singapore | [Apply](https://jobs.ashbyhq.com/openai/cb9280db-df39-4c88-b411-5fdf149a6e52) | 288d |
+| **Workato** | Senior Infrastructure Engineer (AI Lab) | Singapore | [Apply](https://www.workato.com/careers?gh_jid=8288630002#open-roles) | 298d |
+| **OKX** | Senior/Staff Engineer, Decentralize Exchange (DEX) | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7611329003) | 308d |
+| **OKX** | Senior Java Engineer, OKX Pay Smart Account Team | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7596531003) | 311d |
+| **OKX** | Senior/Staff Engineer, P2P Trading | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7601870003) | 315d |
+| **OKX** | Senior/Staff Data Engineer, Analytics and Reporting | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7601762003) | 315d |
+| **OKX** | Data Engineer, Product Data Development | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7601723003) | 315d |
+| **OKX** | Senior/Staff Engineer, Growth | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7594323003) | 322d |
+| **Airwallex** | Senior Backend Engineer, Spend | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/8c7f2601-c8c6-44e8-855e-699ad8ba3bda) | 322d |
+| **Palantir** | Software Engineer, Internship | Singapore, Singapore | [Apply](https://jobs.lever.co/palantir/3531977a-9b2f-40a0-a486-4eeb38e75fc1) | 324d |
+| **OKX** | Senior Data Scientist, Risk (Risk Strategy) | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7575853003) | 336d |
+| **Squarepoint Capital** | Senior Information Security Engineer | Singapore | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=7479509&gh_jid=7479509) | 352d |
+| **Riot Games** | Manager, Software Engineering, Publishing Engagement - Publishing Platform (based in Seoul, South Korea) | Seoul, Korea; Singapore | [Apply](https://www.riotgames.com/en/work-with-us/job/7454356?gh_jid=7454356) | 359d |
+| **OKX** | Senior/Staff Engineer, Data Governance | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7535733003) | 379d |
+| **OKX** | Principal/Senior Product Manager, AI and Agent | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/7531921003) | 381d |
+| **Jane Street** | Facilities Operations Engineer | Singapore | [Apply](https://www.janestreet.com/join-jane-street/apply/8210335002?gh_jid=8210335002) | 400d |
+| **Jump Trading** | Quantitative Researcher \| Trading Team | Singapore | [Apply](https://www.jumptrading.com/hr/job?gh_jid=5870589) | 436d |
+| **Airwallex** | Engineering Manager, Org & Identity | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/65c33a72-d6e5-4fe3-b39b-048b08e411e0) | 445d |
+| **Jane Street** | FIX Onboarding and Connectivity Engineer | Singapore | [Apply](https://www.janestreet.com/join-jane-street/apply/8159216002?gh_jid=8159216002) | 449d |
+| **Airwallex** | Engineering Lead / Manager, KYC | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/f217b125-5639-4e88-befd-7b070cc1b701) | 451d |
+| **OKX** | Principal AI Engineer, AI Agent Development | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/6690158003) | 469d |
+| **Airwallex** | Staff Software Engineer, Spend | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/1711508a-927f-48c2-b3ef-0a79ccd0299d) | 471d |
+| **OKX** | Senior Staff Software Engineer, Trading Service (Retail Trading) | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/6664617003) | 493d |
+| **OKX** | Senior Software Engineer, Trading Services | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/6656607003) | 500d |
+| **OKX** | Senior/Staff Engineer, Data Platform Development | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/6651092003) | 506d |
+| **Squarepoint Capital** | Network Specialist - Security | Montreal, New York, Singapore | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=7068120&gh_jid=7068120) | 508d |
+| **Agoda** | Lead Data Scientist - (Singapore Based) | Singapore | [Apply](https://job-boards.greenhouse.io/agoda/jobs/7009865) | 527d |
+| **OKX** | Senior Staff Software Engineer, Trading Services | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/6610645003) | 534d |
+| **OKX** | Senior Staff Software Engineer, Trading Service (C++) | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/6615074003) | 534d |
+| **Airwallex** | Staff AI Engineer | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/260fdad2-74f5-4b94-b7af-caa7eec0393e) | 562d |
+| **Airwallex** | Senior AI Engineer | SG - Singapore | [Apply](https://jobs.ashbyhq.com/airwallex/f5c945c9-dc25-4b35-a6bd-ae2fef539727) | 562d |
+| **OKX** | Staff Engineer, Middleware | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/6576781003) | 568d |
+| **Jump Trading** | Research Engineer \| AI Agents | Singapore | [Apply](https://www.jumptrading.com/hr/job?gh_jid=6881808) | 571d |
+| **OKX** | Engineering Director, DBA | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/6569486003) | 575d |
+| **OKX** | Staff / Senior Staff Software Engineer, Matching Engine | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/6543530003) | 598d |
+| **OKX** | Infrastructure Stability Architect  (Senior Staff Engineer) | Hong Kong, Hong Kong SAR; Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/6507075003) | 632d |
+| **OKX** | Senior Product Manager - Risk Platform | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/okx/jobs/6498663003) | 640d |
+| **Palantir** | Production Engineer - Database Operations | Singapore, Singapore | [Apply](https://jobs.lever.co/palantir/c80690ca-704b-46c2-9d95-e4f6e98ce4e2) | 666d |
+| **Jump Trading** | Deep Learning Researcher \| Trading Team | Shanghai, Singapore or Hong Kong | [Apply](https://www.jumptrading.com/hr/job?gh_jid=6603013) | 668d |
+| **WorldQuant** | Quantitative Developer | Singapore | [Apply](https://job-boards.greenhouse.io/worldquant/jobs/4435904006) | 686d |
+| **Squarepoint Capital** | Trade Flow Support - Trading Infrastructure Support | Singapore, London, Houston, Montreal | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=6420505&gh_jid=6420505) | 730d |
+| **Squarepoint Capital** | Software Developer - Risk Technology | Singapore, Montreal, Bangalore  | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=6212106&gh_jid=6212106) | 795d |
+| **Palantir** | Software Engineer, New Grad | Singapore, Singapore | [Apply](https://jobs.lever.co/palantir/2458ba08-de79-4e8f-b553-060f9568727e) | 801d |
+| **Jane Street** | Cybersecurity Engineer - Detection and Response | Singapore | [Apply](https://www.janestreet.com/join-jane-street/apply/7642974002?gh_jid=7642974002) | 802d |
+| **Virtu Financial** | 2027 Internship - Quantitative Researcher (PhD) | Singapore | [Apply](https://job-boards.greenhouse.io/virtu/jobs/7617953002) | 826d |
+| **Squarepoint Capital** | Platform Application Specialist | Montreal, New York, Houston, Boston, Singapore, Hong Kong, London | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=6212084&gh_jid=6212084) | 828d |
+| **Squarepoint Capital** | Intern Software Developer - Singapore - 2027 | Singapore  | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=6201998&gh_jid=6201998) | 828d |
+| **Squarepoint Capital** | Junior Platform Specialist | Montreal, London, Singapore, Warsaw, Houston | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=6099903&gh_jid=6099903) | 848d |
+| **Squarepoint Capital** | Platform Compute Specialist | Montreal, New York, London, Singapore, Bangalore  | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=6119781&gh_jid=6119781) | 862d |
+| **Squarepoint Capital** | Junior Quant Researcher - ML Alpha Research | London, New York, Singapore, Boston, Paris, Zug, Geneva, Hong Kong, Bangalore | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=6069464&gh_jid=6069464) | 876d |
+| **Squarepoint Capital** | Junior Software Developer - Front-end | London, Montreal, Singapore | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=6034447&gh_jid=6034447) | 896d |
+| **Squarepoint Capital** | Junior Software Developer (KDB+/Q) | London, Montreal, Singapore | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=6040773&gh_jid=6040773) | 896d |
+| **Squarepoint Capital** | Junior Software Developer (C++) | London, Montreal, Singapore | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=6040731&gh_jid=6040731) | 896d |
+| **Squarepoint Capital** | Junior Software Developer (Python) | London, Montreal, Singapore | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=6033550&gh_jid=6033550) | 903d |
+| **Squarepoint Capital** | Junior Quant Developer | London, Montreal, Singapore | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=6034466&gh_jid=6034466) | 903d |
+| **Squarepoint Capital** | Graduate Software Developer | London, Montreal, Singapore, Warsaw | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=6040910&gh_jid=6040910) | 903d |
+| **Squarepoint Capital** | Software Developer - Internal Compute Frameworks (Rust) | London, Montreal, Singapore, Warsaw | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=5986280&gh_jid=5986280) | 920d |
+| **Jane Street** | Senior Network Engineer | Singapore | [Apply](https://www.janestreet.com/join-jane-street/apply/7284911002?gh_jid=7284911002) | 992d |
+| **Squarepoint Capital** | Software Developer - Internal Compute Frameworks (Python) | London, Montreal, Singapore, Warsaw | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=4906785&gh_jid=4906785) | 1085d |
+| **Squarepoint Capital** | Software Developer - Risk Reliability | Singapore, Montreal , London | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=5384579&gh_jid=5384579) | 1166d |
+| **Squarepoint Capital** | Intern Quant Researcher | London, Paris, New York, Singapore, Hong Kong | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=243853&gh_jid=243853) | 1247d |
+| **Squarepoint Capital** | Software Developer – Internal Compute Frameworks (C++) | London, Montreal, Singapore | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=4992227&gh_jid=4992227) | 1312d |
+| **Jane Street** | Data Centre Engineer | Singapore | [Apply](https://www.janestreet.com/join-jane-street/apply/6102180002?gh_jid=6102180002) | 1337d |
+| **Virtu Financial** | 2027 Internship – Core Operations Engineer | Singapore | [Apply](https://job-boards.greenhouse.io/virtu/jobs/6329460002) | 1572d |
+| **Squarepoint Capital** | Software Developer - Data Products and Services | Montreal, London, Singapore, Bangalore | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=4346989&gh_jid=4346989) | 1625d |
+| **Jane Street** | Production Engineer | Singapore | [Apply](https://www.janestreet.com/join-jane-street/apply/5807405002?gh_jid=5807405002) | 1789d |
+| **Jane Street** | Software Engineer | Singapore | [Apply](https://www.janestreet.com/join-jane-street/apply/5791948002?gh_jid=5791948002) | 1801d |
+| **Jane Street** | Linux Engineer | Singapore | [Apply](https://www.janestreet.com/join-jane-street/apply/5701269002?gh_jid=5701269002) | 1844d |
+| **Virtu Financial** | 2027 Internship – Software Engineer | Singapore | [Apply](https://job-boards.greenhouse.io/virtu/jobs/5513756002) | 1921d |
+| **Squarepoint Capital** | Quant Developer (KDB) | London, Montreal, Singapore, Hong Kong | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=3277003&gh_jid=3277003) | 1977d |
+| **Squarepoint Capital** | Software Developer - Core Data | Singapore, Hong Kong, Montreal, London | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=1468761&gh_jid=1468761) | 2195d |
+| **Virtu Financial** | Core Developer - China Desk | Singapore | [Apply](https://job-boards.greenhouse.io/virtu/jobs/4678573002) | 2458d |
+| **Squarepoint Capital** | Quant Developer (Python) | London, Montreal, Warsaw, Hong Kong, Singapore, Madrid, Houston, Bangalore | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=1433622&gh_jid=1433622) | 2599d |
+| **Squarepoint Capital** | Senior Quant Researcher - Volatility | Bangalore, Dubai, Geneva, Hong Kong, Houston, London, Madrid, Montreal, New York, Paris, Singapore, Zug, Boston | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=253414&gh_jid=253414) | 2747d |
+| **Squarepoint Capital** | Junior Quant Researcher | London, New York, Singapore, Boston, Paris, Zug, Geneva, Hong Kong, Bangalore | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=239376&gh_jid=239376) | 2802d |
 
 ## Add a company
 
