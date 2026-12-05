@@ -1,5 +1,29 @@
 [
  {
+  "company": "Elastic",
+  "title": "Consulting Architect - Security",
+  "location": "Singapore",
+  "url": "https://jobs.elastic.co/jobs?gh_jid=8442528&gh_jid=8442528",
+  "posted": "2026-12-04",
+  "ai": false
+ },
+ {
+  "company": "Airwallex",
+  "title": "Senior Software Engineer, Growth",
+  "location": "SG - Singapore",
+  "url": "https://jobs.ashbyhq.com/airwallex/97b1fb70-efd9-4331-87aa-1f9046dba31b",
+  "posted": "2026-12-04",
+  "ai": false
+ },
+ {
+  "company": "Airwallex",
+  "title": "Senior Software Engineer, Frontend, Growth",
+  "location": "SG - Singapore",
+  "url": "https://jobs.ashbyhq.com/airwallex/5642930e-1399-4470-b3b7-6115e7112ead",
+  "posted": "2026-12-04",
+  "ai": false
+ },
+ {
   "company": "OpenAI",
   "title": "Applied AI Engineer, Startups",
   "location": "Singapore",
@@ -53,6 +77,14 @@
   "location": "Australia; Hong Kong; Malaysia; New Zealand; Singapore; Taiwan",
   "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5041039101",
   "posted": "2026-12-01",
+  "ai": false
+ },
+ {
+  "company": "Binance",
+  "title": "Senior Software Engineer (Java)",
+  "location": "Singapore",
+  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5055543101",
+  "posted": "2026-11-30",
   "ai": false
  },
  {
@@ -195,7 +227,7 @@
   "company": "Twilio",
   "title": "Presales Architect",
   "location": "Remote - Singapore",
-  "url": "https://job-boards.greenhouse.io/twilio/jobs/8405829",
+  "url": "https://job-boards.greenhouse.io/twilio/jobs/8405801",
   "posted": "2026-11-24",
   "ai": false
  },
@@ -203,7 +235,7 @@
   "company": "Twilio",
   "title": "Presales Architect",
   "location": "Remote - Singapore",
-  "url": "https://job-boards.greenhouse.io/twilio/jobs/8405801",
+  "url": "https://job-boards.greenhouse.io/twilio/jobs/8405829",
   "posted": "2026-11-24",
   "ai": false
  },
@@ -236,14 +268,6 @@
   "title": "AI Engineer （internal tool)",
   "location": "Hong Kong; Singapore",
   "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5041060101",
-  "posted": "2026-11-24",
-  "ai": true
- },
- {
-  "company": "Agoda",
-  "title": "Staff AI Security Researcher, Singapore based",
-  "location": "Guoco, Singapore",
-  "url": "https://job-boards.greenhouse.io/agoda/jobs/8323409",
   "posted": "2026-11-24",
   "ai": true
  },
@@ -444,14 +468,6 @@
   "title": "Mobile Security Engineer (Android / Web)",
   "location": "Australia; Hong Kong; Singapore; Taiwan; Thailand",
   "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5029666101",
-  "posted": "2026-11-12",
-  "ai": false
- },
- {
-  "company": "Binance",
-  "title": "Full Stack Engineer - Recommendation Engine (APAC Remote)",
-  "location": "Hong Kong; Japan; Singapore; Taiwan",
-  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5025783101",
   "posted": "2026-11-12",
   "ai": false
  },
@@ -785,14 +801,6 @@
  },
  {
   "company": "Binance",
-  "title": "Senior iOS Engineer, Futures",
-  "location": "Hong Kong; Singapore; Taiwan",
-  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002723101",
-  "posted": "2026-10-26",
-  "ai": false
- },
- {
-  "company": "Binance",
   "title": "Binance Acceleration Program - Product Data Analyst",
   "location": "Hong Kong; Singapore; Taiwan",
   "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5013528101",
@@ -1082,16 +1090,16 @@
  {
   "company": "Binance",
   "title": "Pioneer Talent Program - Applied Data Scientist",
-  "location": "Hong Kong; Singapore; Taiwan",
-  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002729101",
+  "location": "Hong Kong; Singapore",
+  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002575101",
   "posted": "2026-10-13",
   "ai": false
  },
  {
   "company": "Binance",
   "title": "Pioneer Talent Program - Applied Data Scientist",
-  "location": "Hong Kong; Singapore",
-  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002575101",
+  "location": "Hong Kong; Singapore; Taiwan",
+  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002729101",
   "posted": "2026-10-13",
   "ai": false
  },
@@ -1344,14 +1352,6 @@
   "ai": false
  },
  {
-  "company": "Agoda",
-  "title": "Senior AI Security Researcher, Singapore based",
-  "location": "Singapore",
-  "url": "https://job-boards.greenhouse.io/agoda/jobs/8239196",
-  "posted": "2026-09-30",
-  "ai": true
- },
- {
   "company": "OpenAI",
   "title": "AI Support Engineer - Singapore (Weekend Shift)",
   "location": "Singapore",
@@ -1509,14 +1509,6 @@
   "location": "Bali, Indonesia; Bangkok, Thailand; Jakarta, Indonesia; Kuala Lumpur, Malaysia; Manila, Philippines; Singapore, Singapore",
   "url": "https://job-boards.greenhouse.io/xendit/jobs/7992374003",
   "posted": "2026-09-11",
-  "ai": false
- },
- {
-  "company": "Roblox",
-  "title": "Head of Developer Relations, SEA and OCE",
-  "location": "Singapore",
-  "url": "https://careers.roblox.com/jobs/8164394?gh_jid=8164394",
-  "posted": "2026-09-09",
   "ai": false
  },
  {
@@ -1909,14 +1901,6 @@
   "location": "Hong Kong, Hong Kong SAR; Singapore, Singapore",
   "url": "https://job-boards.greenhouse.io/okx/jobs/7749091003",
   "posted": "2026-07-17",
-  "ai": false
- },
- {
-  "company": "Airwallex",
-  "title": "Senior Software Engineer, Org & Identity",
-  "location": "SG - Singapore",
-  "url": "https://jobs.ashbyhq.com/airwallex/aa6d6432-8871-4aea-9c8c-50f60e2bffa2",
-  "posted": "2026-07-14",
   "ai": false
  },
  {
@@ -2452,6 +2436,14 @@
   "title": "VP/ Senior Engineering Director, Trading Services",
   "location": "Hong Kong, Hong Kong SAR; Singapore, Singapore",
   "url": "https://job-boards.greenhouse.io/okx/jobs/7673170003",
+  "posted": "2026-03-20",
+  "ai": false
+ },
+ {
+  "company": "Agoda",
+  "title": "Agoda Tech - Software Engineering & Engineering Management roles (Sushmi)",
+  "location": "Bangkok, Gurgaon, Singapore",
+  "url": "https://job-boards.greenhouse.io/agoda/jobs/7737436",
   "posted": "2026-03-20",
   "ai": false
  },
