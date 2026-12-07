@@ -1,5 +1,45 @@
 [
  {
+  "company": "MongoDB",
+  "title": "Consulting Engineer",
+  "location": "Singapore",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8437321",
+  "posted": "2026-12-07",
+  "ai": false
+ },
+ {
+  "company": "Binance",
+  "title": "Algorithm Engineer",
+  "location": "Hong Kong; Japan; Singapore; Taiwan",
+  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5025513101",
+  "posted": "2026-12-07",
+  "ai": false
+ },
+ {
+  "company": "Binance",
+  "title": "AI Intrusion Detection Engineer",
+  "location": "Australia; Hong Kong; Japan; Singapore; Taiwan",
+  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5040880101",
+  "posted": "2026-12-07",
+  "ai": true
+ },
+ {
+  "company": "Airwallex",
+  "title": "Senior Manager, Operations Strategy (AI Chatbot/CS System)",
+  "location": "SG - Singapore",
+  "url": "https://jobs.ashbyhq.com/airwallex/a1e3ff56-2f05-4482-a826-987f1944c58d",
+  "posted": "2026-12-07",
+  "ai": true
+ },
+ {
+  "company": "Snowflake",
+  "title": "Principal Solutions Architect, Migrations",
+  "location": "SG-Singapore",
+  "url": "https://jobs.ashbyhq.com/snowflake/1c3a8667-bf11-4091-b8e5-2ffcf1d19734",
+  "posted": "2026-12-04",
+  "ai": false
+ },
+ {
   "company": "Elastic",
   "title": "Consulting Architect - Security",
   "location": "Singapore",
@@ -227,7 +267,7 @@
   "company": "Twilio",
   "title": "Presales Architect",
   "location": "Remote - Singapore",
-  "url": "https://job-boards.greenhouse.io/twilio/jobs/8405801",
+  "url": "https://job-boards.greenhouse.io/twilio/jobs/8405829",
   "posted": "2026-11-24",
   "ai": false
  },
@@ -235,7 +275,7 @@
   "company": "Twilio",
   "title": "Presales Architect",
   "location": "Remote - Singapore",
-  "url": "https://job-boards.greenhouse.io/twilio/jobs/8405829",
+  "url": "https://job-boards.greenhouse.io/twilio/jobs/8405801",
   "posted": "2026-11-24",
   "ai": false
  },
@@ -513,14 +553,6 @@
  },
  {
   "company": "Adyen",
-  "title": "Technical Support Engineer",
-  "location": "Singapore",
-  "url": "https://job-boards.greenhouse.io/adyen/jobs/8352219",
-  "posted": "2026-11-11",
-  "ai": false
- },
- {
-  "company": "Adyen",
   "title": "Implementation Engineer",
   "location": "Singapore",
   "url": "https://job-boards.greenhouse.io/adyen/jobs/8370587",
@@ -622,14 +654,6 @@
   "url": "https://jobs.ashbyhq.com/Sierra/43e6eda7-6e46-43e8-82a5-6e5035f063bb",
   "posted": "2026-11-05",
   "ai": false
- },
- {
-  "company": "OpenAI",
-  "title": "AI Deployment Manager",
-  "location": "Singapore",
-  "url": "https://jobs.ashbyhq.com/openai/c2016d32-1994-471d-8900-1b49259c647c",
-  "posted": "2026-11-05",
-  "ai": true
  },
  {
   "company": "Binance",
@@ -1561,7 +1585,7 @@
  },
  {
   "company": "Airwallex",
-  "title": "Product Lead, Financial Markets (FX) & Financial Platform",
+  "title": "Product Director, Financial Markets (FX) & Financial Platform",
   "location": "SG - Singapore",
   "url": "https://jobs.ashbyhq.com/airwallex/07055859-7ded-4c23-8e2d-fe67c96ea8da",
   "posted": "2026-09-07",
@@ -2033,7 +2057,7 @@
  },
  {
   "company": "Airwallex",
-  "title": "Senior Product Manager, Liquidity Platform",
+  "title": "Staff Product Manager, Liquidity & FX Platform",
   "location": "SG - Singapore",
   "url": "https://jobs.ashbyhq.com/airwallex/879ff772-adc3-4873-a011-09bc1f747b8d",
   "posted": "2026-06-23",
