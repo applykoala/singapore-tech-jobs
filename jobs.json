@@ -1,5 +1,21 @@
 [
  {
+  "company": "Binance",
+  "title": "DevOps Engineer, Frontend (Fully Remote)",
+  "location": "Australia; Hong Kong; Malaysia; New Zealand; Singapore; Taiwan",
+  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5041047101",
+  "posted": "2026-12-08",
+  "ai": false
+ },
+ {
+  "company": "Binance",
+  "title": "DevOps Engineer - Endpoint Security / Zero-Trust Platform Operations Engineer (DACS), Fully Remote",
+  "location": "Australia; Hong Kong; Malaysia; New Zealand; Singapore; Taiwan",
+  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5059694101",
+  "posted": "2026-12-08",
+  "ai": false
+ },
+ {
   "company": "MongoDB",
   "title": "Consulting Engineer",
   "location": "Singapore",
@@ -1114,16 +1130,16 @@
  {
   "company": "Binance",
   "title": "Pioneer Talent Program - Applied Data Scientist",
-  "location": "Hong Kong; Singapore",
-  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002575101",
+  "location": "Hong Kong; Singapore; Taiwan",
+  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002729101",
   "posted": "2026-10-13",
   "ai": false
  },
  {
   "company": "Binance",
   "title": "Pioneer Talent Program - Applied Data Scientist",
-  "location": "Hong Kong; Singapore; Taiwan",
-  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002729101",
+  "location": "Hong Kong; Singapore",
+  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002575101",
   "posted": "2026-10-13",
   "ai": false
  },
@@ -1646,6 +1662,14 @@
   "url": "https://jobs.ashbyhq.com/openai/c8270289-d73d-4ad6-8cae-2b537f8d9062",
   "posted": "2026-09-01",
   "ai": true
+ },
+ {
+  "company": "Akuna Capital",
+  "title": "Trade Support Engineer",
+  "location": "Singapore",
+  "url": "https://www.akunacapital.com/careers/job/8166528/?gh_jid=8166528",
+  "posted": "2026-09-01",
+  "ai": false
  },
  {
   "company": "Airwallex",
