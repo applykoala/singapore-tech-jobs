@@ -1,5 +1,21 @@
 [
  {
+  "company": "Snowflake",
+  "title": "Senior Solution Engineer – Public Sector",
+  "location": "SG-Singapore",
+  "url": "https://jobs.ashbyhq.com/snowflake/daca5e0a-7f36-44f5-98d6-73a7e54e2cb2",
+  "posted": "2026-12-09",
+  "ai": false
+ },
+ {
+  "company": "Elastic",
+  "title": "Senior Partner Solutions Architect",
+  "location": "Singapore",
+  "url": "https://jobs.elastic.co/jobs?gh_jid=8433032&gh_jid=8433032",
+  "posted": "2026-12-09",
+  "ai": false
+ },
+ {
   "company": "Binance",
   "title": "DevOps Engineer, Frontend (Fully Remote)",
   "location": "Australia; Hong Kong; Malaysia; New Zealand; Singapore; Taiwan",
@@ -140,14 +156,6 @@
   "title": "Senior Software Engineer (Java)",
   "location": "Singapore",
   "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5055543101",
-  "posted": "2026-11-30",
-  "ai": false
- },
- {
-  "company": "Binance",
-  "title": "Senior Data Engineer",
-  "location": "Hong Kong; Singapore; Taiwan",
-  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5047457101",
   "posted": "2026-11-30",
   "ai": false
  },
@@ -928,14 +936,6 @@
   "ai": false
  },
  {
-  "company": "Coinbase",
-  "title": "Software Engineer Intern",
-  "location": "Hybrid - Singapore",
-  "url": "https://www.coinbase.com/careers/positions/8175873?gh_jid=8175873",
-  "posted": "2026-10-21",
-  "ai": false
- },
- {
   "company": "Airwallex",
   "title": "Staff Data Scientist, Algorithm, Financial Markets",
   "location": "SG - Singapore",
@@ -1130,16 +1130,16 @@
  {
   "company": "Binance",
   "title": "Pioneer Talent Program - Applied Data Scientist",
-  "location": "Hong Kong; Singapore; Taiwan",
-  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002729101",
+  "location": "Hong Kong; Singapore",
+  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002575101",
   "posted": "2026-10-13",
   "ai": false
  },
  {
   "company": "Binance",
   "title": "Pioneer Talent Program - Applied Data Scientist",
-  "location": "Hong Kong; Singapore",
-  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002575101",
+  "location": "Hong Kong; Singapore; Taiwan",
+  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002729101",
   "posted": "2026-10-13",
   "ai": false
  },
@@ -1520,14 +1520,6 @@
   "ai": false
  },
  {
-  "company": "Stripe",
-  "title": "Technical Support Engineer, Metronome",
-  "location": "Singapore",
-  "url": "https://stripe.com/jobs/search?gh_jid=8171220",
-  "posted": "2026-09-17",
-  "ai": false
- },
- {
   "company": "OpenAI",
   "title": "Applied AI Engineer",
   "location": "Singapore",
@@ -1764,14 +1756,6 @@
   "title": "Solutions Architect (China Market)",
   "location": "Singapore",
   "url": "https://stripe.com/jobs/search?gh_jid=8144223",
-  "posted": "2026-08-21",
-  "ai": false
- },
- {
-  "company": "Coinbase",
-  "title": "Senior Data Scientist",
-  "location": "Remote - Singapore",
-  "url": "https://www.coinbase.com/careers/positions/8147917?gh_jid=8147917",
   "posted": "2026-08-21",
   "ai": false
  },
