@@ -1,5 +1,21 @@
 [
  {
+  "company": "Workato",
+  "title": "Technical Architect",
+  "location": "Singapore",
+  "url": "https://www.workato.com/careers?gh_jid=8980259002#open-roles",
+  "posted": "2026-12-10",
+  "ai": false
+ },
+ {
+  "company": "Workato",
+  "title": "Senior Solutions Architect",
+  "location": "Singapore",
+  "url": "https://www.workato.com/careers?gh_jid=8975668002#open-roles",
+  "posted": "2026-12-10",
+  "ai": false
+ },
+ {
   "company": "Snowflake",
   "title": "Senior Solution Engineer – Public Sector",
   "location": "SG-Singapore",
@@ -12,6 +28,14 @@
   "title": "Senior Partner Solutions Architect",
   "location": "Singapore",
   "url": "https://jobs.elastic.co/jobs?gh_jid=8433032&gh_jid=8433032",
+  "posted": "2026-12-09",
+  "ai": false
+ },
+ {
+  "company": "Binance",
+  "title": "Full Stack Engineer — Recommendation Engine",
+  "location": "Hong Kong; Singapore; Taiwan",
+  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5073128101",
   "posted": "2026-12-09",
   "ai": false
  },
@@ -57,7 +81,7 @@
  },
  {
   "company": "Airwallex",
-  "title": "Senior Manager, Operations Strategy (AI Chatbot/CS System)",
+  "title": "Manager, Operations Strategy (AI Chatbot/CS System)",
   "location": "SG - Singapore",
   "url": "https://jobs.ashbyhq.com/airwallex/a1e3ff56-2f05-4482-a826-987f1944c58d",
   "posted": "2026-12-07",
@@ -291,7 +315,7 @@
   "company": "Twilio",
   "title": "Presales Architect",
   "location": "Remote - Singapore",
-  "url": "https://job-boards.greenhouse.io/twilio/jobs/8405829",
+  "url": "https://job-boards.greenhouse.io/twilio/jobs/8405801",
   "posted": "2026-11-24",
   "ai": false
  },
@@ -299,7 +323,7 @@
   "company": "Twilio",
   "title": "Presales Architect",
   "location": "Remote - Singapore",
-  "url": "https://job-boards.greenhouse.io/twilio/jobs/8405801",
+  "url": "https://job-boards.greenhouse.io/twilio/jobs/8405829",
   "posted": "2026-11-24",
   "ai": false
  },
@@ -662,14 +686,6 @@
   "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5024711101",
   "posted": "2026-11-06",
   "ai": true
- },
- {
-  "company": "Snowflake",
-  "title": "Activation Solution Engineer",
-  "location": "SG-Singapore",
-  "url": "https://jobs.ashbyhq.com/snowflake/6f5862ef-d3c2-48cd-99c0-c79382cc5c32",
-  "posted": "2026-11-05",
-  "ai": false
  },
  {
   "company": "Sierra",
@@ -1080,14 +1096,6 @@
   "ai": false
  },
  {
-  "company": "Snowflake",
-  "title": "Senior Solution Engineer, Public Sector",
-  "location": "SG-Singapore",
-  "url": "https://jobs.ashbyhq.com/snowflake/a14ea6ec-9be5-4de1-8494-1a044a319c4e",
-  "posted": "2026-10-14",
-  "ai": false
- },
- {
   "company": "Binance",
   "title": "Pioneer Talent Program - Research Data Scientist (APAC Remote)",
   "location": "Hong Kong; Singapore; Taiwan",
@@ -1130,16 +1138,16 @@
  {
   "company": "Binance",
   "title": "Pioneer Talent Program - Applied Data Scientist",
-  "location": "Hong Kong; Singapore",
-  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002575101",
+  "location": "Hong Kong; Singapore; Taiwan",
+  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002729101",
   "posted": "2026-10-13",
   "ai": false
  },
  {
   "company": "Binance",
   "title": "Pioneer Talent Program - Applied Data Scientist",
-  "location": "Hong Kong; Singapore; Taiwan",
-  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002729101",
+  "location": "Hong Kong; Singapore",
+  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002575101",
   "posted": "2026-10-13",
   "ai": false
  },
@@ -1950,6 +1958,14 @@
   "url": "https://jobs.ashbyhq.com/openai/29f15e50-1611-4256-afad-03b7df0b7aa7",
   "posted": "2026-07-08",
   "ai": true
+ },
+ {
+  "company": "OKX",
+  "title": "Staff/Senior Staff Web3 Big Data Engineer",
+  "location": "Hong Kong, Hong Kong SAR; Singapore, Singapore",
+  "url": "https://job-boards.greenhouse.io/okx/jobs/7795773003",
+  "posted": "2026-07-06",
+  "ai": false
  },
  {
   "company": "OKX",
@@ -2837,6 +2853,14 @@
   "location": "Singapore, Singapore",
   "url": "https://job-boards.greenhouse.io/okx/jobs/6498663003",
   "posted": "2025-03-04",
+  "ai": false
+ },
+ {
+  "company": "Akuna Capital",
+  "title": "Systems Engineer",
+  "location": "Singapore",
+  "url": "https://www.akunacapital.com/careers/job/6632731/?gh_jid=6632731",
+  "posted": "2025-02-14",
   "ai": false
  },
  {
