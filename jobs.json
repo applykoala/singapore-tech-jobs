@@ -632,14 +632,6 @@
   "ai": false
  },
  {
-  "company": "Binance",
-  "title": "Mobile Security Engineer (Android / Web)",
-  "location": "Australia; Hong Kong; Singapore; Taiwan; Thailand",
-  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5029666101",
-  "posted": "2026-11-12",
-  "ai": false
- },
- {
   "company": "Airwallex",
   "title": "Senior Data Scientist, Analytics (Risk & Payments)",
   "location": "SG - Singapore",
@@ -944,14 +936,6 @@
   "ai": false
  },
  {
-  "company": "Binance",
-  "title": "Binance Acceleration Program - Product Data Analyst",
-  "location": "Hong Kong; Singapore; Taiwan",
-  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5013528101",
-  "posted": "2026-10-26",
-  "ai": false
- },
- {
   "company": "OKX",
   "title": "Senior Finance Transformation & Strategy PMO (BI / AI)",
   "location": "Hong Kong, Hong Kong SAR; Singapore, Singapore",
@@ -1218,16 +1202,16 @@
  {
   "company": "Binance",
   "title": "Pioneer Talent Program - Applied Data Scientist",
-  "location": "Hong Kong; Singapore",
-  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002575101",
+  "location": "Hong Kong; Singapore; Taiwan",
+  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002729101",
   "posted": "2026-10-13",
   "ai": false
  },
  {
   "company": "Binance",
   "title": "Pioneer Talent Program - Applied Data Scientist",
-  "location": "Hong Kong; Singapore; Taiwan",
-  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002729101",
+  "location": "Hong Kong; Singapore",
+  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002575101",
   "posted": "2026-10-13",
   "ai": false
  },
