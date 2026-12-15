@@ -1,5 +1,13 @@
 [
  {
+  "company": "Coinbase",
+  "title": "Senior Software Engineer, Consumer - Onboarding",
+  "location": "Remote - Singapore",
+  "url": "https://www.coinbase.com/careers/positions/8475722?gh_jid=8475722",
+  "posted": "2026-12-15",
+  "ai": false
+ },
+ {
   "company": "Pinterest",
   "title": "Manager II, Engineering",
   "location": "Singapore, SG",
@@ -408,14 +416,6 @@
   "ai": false
  },
  {
-  "company": "Databricks",
-  "title": "Manager, Field Engineering (Greater China)",
-  "location": "Singapore",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8963204002",
-  "posted": "2026-11-25",
-  "ai": false
- },
- {
   "company": "Airwallex",
   "title": "Software Engineer II - Financial Platform",
   "location": "SG - Singapore",
@@ -451,7 +451,7 @@
   "company": "Twilio",
   "title": "Presales Architect",
   "location": "Remote - Singapore",
-  "url": "https://job-boards.greenhouse.io/twilio/jobs/8405829",
+  "url": "https://job-boards.greenhouse.io/twilio/jobs/8405801",
   "posted": "2026-11-24",
   "ai": false
  },
@@ -459,7 +459,7 @@
   "company": "Twilio",
   "title": "Presales Architect",
   "location": "Remote - Singapore",
-  "url": "https://job-boards.greenhouse.io/twilio/jobs/8405801",
+  "url": "https://job-boards.greenhouse.io/twilio/jobs/8405829",
   "posted": "2026-11-24",
   "ai": false
  },
@@ -1600,19 +1600,19 @@
   "ai": false
  },
  {
-  "company": "Stripe",
-  "title": "Integration Reliability Engineer Intern, Technical Operations",
-  "location": "Singapore",
-  "url": "https://stripe.com/jobs/search?gh_jid=8186367",
-  "posted": "2026-09-22",
-  "ai": false
- },
- {
   "company": "OKX",
   "title": "Staff Engineer, Public Cloud Operations",
   "location": "Singapore, Singapore",
   "url": "https://job-boards.greenhouse.io/okx/jobs/8002221003",
   "posted": "2026-09-22",
+  "ai": false
+ },
+ {
+  "company": "Adyen",
+  "title": "Technical Support Engineer (Finance)",
+  "location": "Singapore",
+  "url": "https://job-boards.greenhouse.io/adyen/jobs/8212878",
+  "posted": "2026-09-20",
   "ai": false
  },
  {
@@ -1857,7 +1857,7 @@
  },
  {
   "company": "Stripe",
-  "title": "Solutions Architect (China Market)",
+  "title": "Platforms Solutions Architect (China Market)",
   "location": "Singapore",
   "url": "https://stripe.com/jobs/search?gh_jid=8144223",
   "posted": "2026-08-21",
@@ -1948,14 +1948,6 @@
   "title": "Campus Systems Engineer (Intern)",
   "location": "Singapore",
   "url": "https://www.jumptrading.com/hr/job?gh_jid=8027952",
-  "posted": "2026-08-03",
-  "ai": false
- },
- {
-  "company": "Jump Trading",
-  "title": "Campus Quantitative Researcher (Intern)",
-  "location": "Singapore",
-  "url": "https://www.jumptrading.com/hr/job?gh_jid=8027939",
   "posted": "2026-08-03",
   "ai": false
  },
@@ -2369,14 +2361,6 @@
  },
  {
   "company": "OKX",
-  "title": "(Senior) Data Infra Product Manager, On Chain (Algorithm and Search)",
-  "location": "Singapore, Singapore",
-  "url": "https://job-boards.greenhouse.io/okx/jobs/7742384003",
-  "posted": "2026-05-21",
-  "ai": false
- },
- {
-  "company": "OKX",
   "title": "Product Manager / Director, Trading Infrastructure",
   "location": "Singapore, Singapore",
   "url": "https://job-boards.greenhouse.io/okx/jobs/7739030003",
@@ -2588,14 +2572,6 @@
   "title": "Software Engineering Lead",
   "location": "Singapore",
   "url": "https://job-boards.greenhouse.io/worldquant/jobs/4661177006",
-  "posted": "2026-03-19",
-  "ai": false
- },
- {
-  "company": "OKX",
-  "title": "(Senior) Data Infra Product Manager, On Chain (Web3)",
-  "location": "Singapore, Singapore",
-  "url": "https://job-boards.greenhouse.io/okx/jobs/7671639003",
   "posted": "2026-03-19",
   "ai": false
  },
@@ -2966,14 +2942,6 @@
   "url": "https://www.jumptrading.com/hr/job?gh_jid=6603013",
   "posted": "2025-02-04",
   "ai": true
- },
- {
-  "company": "WorldQuant",
-  "title": "Quantitative Developer",
-  "location": "Singapore",
-  "url": "https://job-boards.greenhouse.io/worldquant/jobs/4435904006",
-  "posted": "2025-01-17",
-  "ai": false
  },
  {
   "company": "Squarepoint Capital",
