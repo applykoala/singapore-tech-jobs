@@ -176,6 +176,14 @@
   "ai": false
  },
  {
+  "company": "GitLab",
+  "title": "Solutions Architect (Singapore)",
+  "location": "Remote, Singapore",
+  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8977518002",
+  "posted": "2026-12-09",
+  "ai": false
+ },
+ {
   "company": "Elastic",
   "title": "Senior Partner Solutions Architect",
   "location": "Singapore",
@@ -696,14 +704,6 @@
   "ai": false
  },
  {
-  "company": "Snowflake",
-  "title": "Technical Architect",
-  "location": "SG-Singapore",
-  "url": "https://jobs.ashbyhq.com/snowflake/8ca0b89c-45ee-4891-8db0-c7588661986c",
-  "posted": "2026-11-11",
-  "ai": false
- },
- {
   "company": "OpenAI",
   "title": "Manager, Deployment Lead, Forward Deployed Engineering (FDE) - Singapore",
   "location": "Singapore",
@@ -969,14 +969,6 @@
  },
  {
   "company": "Binance",
-  "title": "Techops Engineer",
-  "location": "Singapore",
-  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5011501101",
-  "posted": "2026-10-26",
-  "ai": false
- },
- {
-  "company": "Binance",
   "title": "Software Engineer - Blockchain Security (Full-stack)",
   "location": "Hong Kong; Singapore; Taiwan",
   "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002691101",
@@ -1012,14 +1004,6 @@
   "title": "Engineering Lead, Full Stack, Growth Team",
   "location": "SG - Singapore",
   "url": "https://jobs.ashbyhq.com/airwallex/96a870c7-9a25-4e8a-8b4d-7ae5456e7475",
-  "posted": "2026-10-23",
-  "ai": false
- },
- {
-  "company": "Adyen",
-  "title": "Team Lead - Software Engineer",
-  "location": "Singapore",
-  "url": "https://job-boards.greenhouse.io/adyen/jobs/8264727",
   "posted": "2026-10-23",
   "ai": false
  },
@@ -1313,14 +1297,6 @@
  },
  {
   "company": "Binance",
-  "title": "AI Product Manager",
-  "location": "Singapore",
-  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002533101",
-  "posted": "2026-10-13",
-  "ai": true
- },
- {
-  "company": "Binance",
   "title": "AI Agent  Engineer",
   "location": "Hong Kong; Singapore",
   "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002667101",
@@ -1340,14 +1316,6 @@
   "title": "Software Engineer, Mobile Core (Compliance)",
   "location": "Singapore, Singapore",
   "url": "https://job-boards.greenhouse.io/okx/jobs/8026443003",
-  "posted": "2026-10-12",
-  "ai": false
- },
- {
-  "company": "Binance",
-  "title": "Backend Engineer, Java - Web 3 Wallet",
-  "location": "Hong Kong; Singapore",
-  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002679101",
   "posted": "2026-10-12",
   "ai": false
  },
@@ -2430,14 +2398,6 @@
   "url": "https://job-boards.greenhouse.io/okx/jobs/7712938003",
   "posted": "2026-04-24",
   "ai": false
- },
- {
-  "company": "OKX",
-  "title": "Product Manager / Director, AI Trading",
-  "location": "Singapore, Singapore",
-  "url": "https://job-boards.greenhouse.io/okx/jobs/7712844003",
-  "posted": "2026-04-24",
-  "ai": true
  },
  {
   "company": "OpenAI",
