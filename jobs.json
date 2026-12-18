@@ -1,5 +1,21 @@
 [
  {
+  "company": "MongoDB",
+  "title": "Solutions Architect",
+  "location": "Singapore",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8484336",
+  "posted": "2026-12-18",
+  "ai": false
+ },
+ {
+  "company": "OpenAI",
+  "title": "Manufacturing & Quality Engineer, Manufacturing Engineer Processes",
+  "location": "Singapore",
+  "url": "https://jobs.ashbyhq.com/openai/923b8689-b5e6-4fb7-a08a-9c6f375c499d",
+  "posted": "2026-12-17",
+  "ai": false
+ },
+ {
   "company": "Jump Trading",
   "title": "C++ Software Engineer | Core Development",
   "location": "Singapore, Hong Kong",
@@ -152,14 +168,6 @@
   "ai": false
  },
  {
-  "company": "Binance",
-  "title": "DevOps Engineer (SPIFFE / SPIRE)",
-  "location": "Hong Kong; Singapore; Taiwan",
-  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5057673101",
-  "posted": "2026-12-11",
-  "ai": false
- },
- {
   "company": "Anthropic",
   "title": "Applied AI Architect,Cybersecurity",
   "location": "Singapore",
@@ -213,14 +221,6 @@
   "location": "Singapore",
   "url": "https://www.workato.com/careers?gh_jid=8975668002#open-roles",
   "posted": "2026-12-10",
-  "ai": false
- },
- {
-  "company": "Snowflake",
-  "title": "Senior Solution Engineer – Public Sector",
-  "location": "SG-Singapore",
-  "url": "https://jobs.ashbyhq.com/snowflake/daca5e0a-7f36-44f5-98d6-73a7e54e2cb2",
-  "posted": "2026-12-09",
   "ai": false
  },
  {
@@ -2128,14 +2128,6 @@
   "ai": false
  },
  {
-  "company": "Jump Trading",
-  "title": "Senior Software Engineer  | Core Development",
-  "location": "Singapore, Hong Kong or Shanghai",
-  "url": "https://www.jumptrading.com/hr/job?gh_jid=7809758",
-  "posted": "2026-06-25",
-  "ai": false
- },
- {
   "company": "OKX",
   "title": "Senior/Staff Data Engineer, Risk Control",
   "location": "Singapore, Singapore",
@@ -2718,14 +2710,6 @@
   "url": "https://job-boards.greenhouse.io/okx/jobs/7531921003",
   "posted": "2025-11-18",
   "ai": true
- },
- {
-  "company": "Jane Street",
-  "title": "Facilities Operations Engineer",
-  "location": "Singapore",
-  "url": "https://www.janestreet.com/join-jane-street/apply/8210335002?gh_jid=8210335002",
-  "posted": "2025-10-30",
-  "ai": false
  },
  {
   "company": "Jump Trading",
