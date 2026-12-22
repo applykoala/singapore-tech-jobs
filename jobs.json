@@ -1,5 +1,13 @@
 [
  {
+  "company": "Stripe",
+  "title": "Solutions Architect (Southeast Asia)",
+  "location": "Singapore",
+  "url": "https://stripe.com/jobs/search?gh_jid=8505825",
+  "posted": "2026-12-22",
+  "ai": false
+ },
+ {
   "company": "Riot Games",
   "title": "Senior Manager, Quality Assurance (QA)",
   "location": "Singapore",
@@ -424,14 +432,6 @@
   "ai": false
  },
  {
-  "company": "Xendit",
-  "title": "Salesforce Engineer",
-  "location": "Singapore, Singapore",
-  "url": "https://job-boards.greenhouse.io/xendit/jobs/8221923003",
-  "posted": "2026-12-01",
-  "ai": false
- },
- {
   "company": "Binance",
   "title": "Platform Engineer (CI/CD & Developer Productivity) - Fully Remote",
   "location": "Australia; Hong Kong; Malaysia; New Zealand; Singapore; Taiwan",
@@ -517,14 +517,6 @@
   "location": "Hong Kong; Singapore; Taiwan",
   "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5047657101",
   "posted": "2026-11-26",
-  "ai": false
- },
- {
-  "company": "Databricks",
-  "title": "Solutions Architect",
-  "location": "Singapore",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8937350002",
-  "posted": "2026-11-25",
   "ai": false
  },
  {
@@ -940,14 +932,6 @@
   "title": "Senior Cloud Architect",
   "location": "Singapore",
   "url": "https://ripple.com/careers/all-jobs/job/8346319?gh_jid=8346319",
-  "posted": "2026-11-02",
-  "ai": false
- },
- {
-  "company": "Pinterest",
-  "title": "Sr. Technical Program Manager",
-  "location": "Singapore, SG",
-  "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8016646",
   "posted": "2026-11-02",
   "ai": false
  },
@@ -1390,14 +1374,6 @@
   "url": "https://www.workato.com/careers?gh_jid=8870119002#open-roles",
   "posted": "2026-10-08",
   "ai": false
- },
- {
-  "company": "Agoda",
-  "title": "Staff Software Engineer, GenAI",
-  "location": "Singapore",
-  "url": "https://job-boards.greenhouse.io/agoda/jobs/8263843",
-  "posted": "2026-10-08",
-  "ai": true
  },
  {
   "company": "OKX",
