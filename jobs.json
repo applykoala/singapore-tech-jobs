@@ -1,11 +1,59 @@
 [
  {
+  "company": "OpenAI",
+  "title": "Head of AI Transformation, APAC",
+  "location": "Singapore",
+  "url": "https://jobs.ashbyhq.com/openai/a419f833-613c-4530-9c34-bcd578cd27c3",
+  "posted": "2026-12-23",
+  "ai": true
+ },
+ {
+  "company": "Airwallex",
+  "title": "Staff Software Engineer, Risk",
+  "location": "SG - Singapore",
+  "url": "https://jobs.ashbyhq.com/airwallex/3807f8b5-3d5e-477c-8fab-cf12741cb17a",
+  "posted": "2026-12-23",
+  "ai": false
+ },
+ {
   "company": "Stripe",
   "title": "Solutions Architect (Southeast Asia)",
   "location": "Singapore",
   "url": "https://stripe.com/jobs/search?gh_jid=8505825",
   "posted": "2026-12-22",
   "ai": false
+ },
+ {
+  "company": "Stripe",
+  "title": "Solutions Architect  (China Market)",
+  "location": "Singapore",
+  "url": "https://stripe.com/jobs/search?gh_jid=8486944",
+  "posted": "2026-12-22",
+  "ai": false
+ },
+ {
+  "company": "MongoDB",
+  "title": "Senior Solutions Architect (Modernization Specialist)",
+  "location": "Singapore",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8500971",
+  "posted": "2026-12-22",
+  "ai": false
+ },
+ {
+  "company": "EBANX",
+  "title": "Sales Engineering Specialist - APAC",
+  "location": "Singapore",
+  "url": "https://job-boards.greenhouse.io/ebanx/jobs/8177615003",
+  "posted": "2026-12-22",
+  "ai": false
+ },
+ {
+  "company": "Binance",
+  "title": "AI Innovation Associate-Remote",
+  "location": "Australia; Hong Kong; Japan; Macau; Malaysia; New Zealand; Singapore; Taiwan; Thailand; United Arab Emirates",
+  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5086691101",
+  "posted": "2026-12-22",
+  "ai": true
  },
  {
   "company": "Riot Games",
@@ -398,14 +446,6 @@
   "url": "https://jobs.ashbyhq.com/openai/a49dc6f5-752e-4c4b-9e48-1e73d6981220",
   "posted": "2026-12-03",
   "ai": true
- },
- {
-  "company": "Databricks",
-  "title": "Solutions Architect",
-  "location": "Singapore",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8937340002",
-  "posted": "2026-12-03",
-  "ai": false
  },
  {
   "company": "Binance",
@@ -1336,14 +1376,6 @@
   "ai": true
  },
  {
-  "company": "Binance",
-  "title": "AI & Recommendation Product Manager",
-  "location": "Hong Kong; Singapore; Taiwan",
-  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002703101",
-  "posted": "2026-10-13",
-  "ai": true
- },
- {
   "company": "OKX",
   "title": "Software Engineer, Mobile Core (Compliance)",
   "location": "Singapore, Singapore",
@@ -1833,14 +1865,6 @@
  },
  {
   "company": "Jump Trading",
-  "title": "Quantitative Developer | Trading Team",
-  "location": "Singapore or Hong Kong ",
-  "url": "https://www.jumptrading.com/hr/job?gh_jid=8105914",
-  "posted": "2026-08-24",
-  "ai": false
- },
- {
-  "company": "Jump Trading",
   "title": "Campus AI/ML Researcher (Intern)",
   "location": "Hong Kong; Shanghai; Singapore",
   "url": "https://www.jumptrading.com/hr/job?gh_jid=8027938",
@@ -1849,7 +1873,7 @@
  },
  {
   "company": "Stripe",
-  "title": "Platforms Solutions Architect (China Market)",
+  "title": "Solutions Architect - Platforms (China Market)",
   "location": "Singapore",
   "url": "https://stripe.com/jobs/search?gh_jid=8144223",
   "posted": "2026-08-21",
@@ -2557,14 +2581,6 @@
   "location": "SG - Singapore",
   "url": "https://jobs.ashbyhq.com/airwallex/57669e71-5a32-46a6-8821-e672bc57c774",
   "posted": "2026-03-12",
-  "ai": false
- },
- {
-  "company": "Airwallex",
-  "title": "Staff Software Engineer,  Risk",
-  "location": "SG - Singapore",
-  "url": "https://jobs.ashbyhq.com/airwallex/9ff4c0f1-d279-40c4-8dfd-beba4ba69815",
-  "posted": "2026-03-06",
   "ai": false
  },
  {
