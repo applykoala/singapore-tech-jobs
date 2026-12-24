@@ -8,6 +8,14 @@
   "ai": true
  },
  {
+  "company": "Binance",
+  "title": "Senior Finance Transformation Manager/ Finance Engineer",
+  "location": "Singapore",
+  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5088388101",
+  "posted": "2026-12-23",
+  "ai": false
+ },
+ {
   "company": "Airwallex",
   "title": "Staff Software Engineer, Risk",
   "location": "SG - Singapore",
@@ -608,20 +616,20 @@
   "ai": true
  },
  {
+  "company": "Elastic",
+  "title": "Security Sales Specialist",
+  "location": "Singapore",
+  "url": "https://jobs.elastic.co/jobs?gh_jid=8382872&gh_jid=8382872",
+  "posted": "2026-11-24",
+  "ai": false
+ },
+ {
   "company": "Binance",
   "title": "Recommendation Engine & Audio Backend Engineer (Golang) (APAC Remote)",
   "location": "Hong Kong; Singapore; Taiwan",
   "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5021408101",
   "posted": "2026-11-24",
   "ai": false
- },
- {
-  "company": "Binance",
-  "title": "AI Security Engineer (APAC Remote)",
-  "location": "Hong Kong; Singapore; Taiwan",
-  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5030531101",
-  "posted": "2026-11-24",
-  "ai": true
  },
  {
   "company": "Binance",
@@ -933,14 +941,6 @@
   "location": "Singapore",
   "url": "https://jobs.ashbyhq.com/Sierra/43e6eda7-6e46-43e8-82a5-6e5035f063bb",
   "posted": "2026-11-05",
-  "ai": false
- },
- {
-  "company": "EBANX",
-  "title": "Mid-level Software Production Engineer | Singapore",
-  "location": "Singapore | Hybrid",
-  "url": "https://job-boards.greenhouse.io/ebanx/jobs/8040041003",
-  "posted": "2026-11-04",
   "ai": false
  },
  {
@@ -1306,16 +1306,16 @@
  {
   "company": "Binance",
   "title": "Pioneer Talent Program - Applied Data Scientist",
-  "location": "Hong Kong; Singapore; Taiwan",
-  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002729101",
+  "location": "Hong Kong; Singapore",
+  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002575101",
   "posted": "2026-10-13",
   "ai": false
  },
  {
   "company": "Binance",
   "title": "Pioneer Talent Program - Applied Data Scientist",
-  "location": "Hong Kong; Singapore",
-  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002575101",
+  "location": "Hong Kong; Singapore; Taiwan",
+  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002729101",
   "posted": "2026-10-13",
   "ai": false
  },
