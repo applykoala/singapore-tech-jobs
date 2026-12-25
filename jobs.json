@@ -1,5 +1,29 @@
 [
  {
+  "company": "OKX",
+  "title": "Director, Compliance Data Science & AI",
+  "location": "Singapore, Singapore",
+  "url": "https://job-boards.greenhouse.io/okx/jobs/8242928003",
+  "posted": "2026-12-24",
+  "ai": true
+ },
+ {
+  "company": "OKX",
+  "title": "(Senior) Compliance Data Scientist",
+  "location": "Singapore, Singapore",
+  "url": "https://job-boards.greenhouse.io/okx/jobs/8242931003",
+  "posted": "2026-12-24",
+  "ai": false
+ },
+ {
+  "company": "Binance",
+  "title": "Data Analyst (Exchange & Growth Analytics)",
+  "location": "Singapore",
+  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5088009101",
+  "posted": "2026-12-24",
+  "ai": false
+ },
+ {
   "company": "OpenAI",
   "title": "Head of AI Transformation, APAC",
   "location": "Singapore",
@@ -696,14 +720,6 @@
   "ai": false
  },
  {
-  "company": "Elastic",
-  "title": "Senior Solutions Architect",
-  "location": "Singapore",
-  "url": "https://jobs.elastic.co/jobs?gh_jid=8382571&gh_jid=8382571",
-  "posted": "2026-11-18",
-  "ai": false
- },
- {
   "company": "Binance",
   "title": "Security Architect",
   "location": "Australia; Hong Kong; Malaysia; Singapore; Taiwan; United Arab Emirates",
@@ -1306,16 +1322,16 @@
  {
   "company": "Binance",
   "title": "Pioneer Talent Program - Applied Data Scientist",
-  "location": "Hong Kong; Singapore",
-  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002575101",
+  "location": "Hong Kong; Singapore; Taiwan",
+  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002729101",
   "posted": "2026-10-13",
   "ai": false
  },
  {
   "company": "Binance",
   "title": "Pioneer Talent Program - Applied Data Scientist",
-  "location": "Hong Kong; Singapore; Taiwan",
-  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002729101",
+  "location": "Hong Kong; Singapore",
+  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002575101",
   "posted": "2026-10-13",
   "ai": false
  },
@@ -1421,14 +1437,6 @@
   "location": "Singapore",
   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8849932002",
   "posted": "2026-10-07",
-  "ai": false
- },
- {
-  "company": "Stripe",
-  "title": "Specialist Solutions Architect, Fraud & Risk (Asia-Pacific)",
-  "location": "Singapore",
-  "url": "https://stripe.com/jobs/search?gh_jid=8225567",
-  "posted": "2026-10-06",
   "ai": false
  },
  {
