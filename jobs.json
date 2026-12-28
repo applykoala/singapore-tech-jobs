@@ -1,5 +1,13 @@
 [
  {
+  "company": "OKX",
+  "title": "Staff/Senior Staff Engineer, Offensive Security",
+  "location": "Hong Kong, Hong Kong SAR; Singapore, Singapore",
+  "url": "https://job-boards.greenhouse.io/okx/jobs/8243597003",
+  "posted": "2026-12-28",
+  "ai": false
+ },
+ {
   "company": "Binance",
   "title": "iOS Architect",
   "location": "Hong Kong; Malaysia; Singapore; Taiwan; United Arab Emirates",
@@ -1380,14 +1388,6 @@
   "title": "Backend Engineer (Java) -Trading",
   "location": "Hong Kong; Singapore; Taiwan",
   "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002248101",
-  "posted": "2026-10-13",
-  "ai": false
- },
- {
-  "company": "Binance",
-  "title": "Backend Engineer (Java) - KYC Tech",
-  "location": "Hong Kong; Singapore; Taiwan",
-  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002387101",
   "posted": "2026-10-13",
   "ai": false
  },
