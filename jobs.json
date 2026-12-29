@@ -1,11 +1,35 @@
 [
  {
   "company": "OKX",
+  "title": "Team Lead, Financial Crime Compliance QA",
+  "location": "Singapore, Singapore",
+  "url": "https://job-boards.greenhouse.io/okx/jobs/8244563003",
+  "posted": "2026-12-29",
+  "ai": false
+ },
+ {
+  "company": "OKX",
   "title": "Staff/Senior Staff Engineer, Offensive Security",
   "location": "Hong Kong, Hong Kong SAR; Singapore, Singapore",
   "url": "https://job-boards.greenhouse.io/okx/jobs/8243597003",
   "posted": "2026-12-28",
   "ai": false
+ },
+ {
+  "company": "Binance",
+  "title": "iOS Engineer, Cloud",
+  "location": "Hong Kong; Singapore; Taiwan",
+  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5088015101",
+  "posted": "2026-12-28",
+  "ai": false
+ },
+ {
+  "company": "Binance",
+  "title": "Senior Android Engineer (AI-Driven Development)— Regional Exchange Apps",
+  "location": "Hong Kong; Singapore; Taiwan",
+  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5088011101",
+  "posted": "2026-12-28",
+  "ai": true
  },
  {
   "company": "Binance",
@@ -497,7 +521,7 @@
  },
  {
   "company": "Binance",
-  "title": "Senior Security Architect - SPIFFE / SPIRE",
+  "title": "Senior Security Architect",
   "location": "Hong Kong; Malaysia; New Zealand; Singapore; Taiwan; United Arab Emirates",
   "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5049681101",
   "posted": "2026-12-03",
@@ -1414,14 +1438,6 @@
   "url": "https://www.thunes.com/jobs/8011534003?gh_jid=8011534003",
   "posted": "2026-10-09",
   "ai": false
- },
- {
-  "company": "OKX",
-  "title": "Senior Product Director, AI & Agent",
-  "location": "Singapore, Singapore",
-  "url": "https://job-boards.greenhouse.io/okx/jobs/8018487003",
-  "posted": "2026-10-09",
-  "ai": true
  },
  {
   "company": "Workato",
@@ -2878,14 +2894,6 @@
   "url": "https://job-boards.greenhouse.io/okx/jobs/6576781003",
   "posted": "2025-05-15",
   "ai": false
- },
- {
-  "company": "Jump Trading",
-  "title": "Research Engineer | AI Agents",
-  "location": "Singapore",
-  "url": "https://www.jumptrading.com/hr/job?gh_jid=6881808",
-  "posted": "2025-05-12",
-  "ai": true
  },
  {
   "company": "OKX",
