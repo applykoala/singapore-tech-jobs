@@ -8,6 +8,14 @@
   "ai": false
  },
  {
+  "company": "Binance",
+  "title": "Senior Java Engineer",
+  "location": "Hong Kong; Malaysia; Singapore; Taiwan; Thailand",
+  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5055550101",
+  "posted": "2026-12-29",
+  "ai": false
+ },
+ {
   "company": "OKX",
   "title": "Staff/Senior Staff Engineer, Offensive Security",
   "location": "Hong Kong, Hong Kong SAR; Singapore, Singapore",
@@ -1362,16 +1370,16 @@
  {
   "company": "Binance",
   "title": "Pioneer Talent Program - Applied Data Scientist",
-  "location": "Hong Kong; Singapore; Taiwan",
-  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002729101",
+  "location": "Hong Kong; Singapore",
+  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002575101",
   "posted": "2026-10-13",
   "ai": false
  },
  {
   "company": "Binance",
   "title": "Pioneer Talent Program - Applied Data Scientist",
-  "location": "Hong Kong; Singapore",
-  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002575101",
+  "location": "Hong Kong; Singapore; Taiwan",
+  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002729101",
   "posted": "2026-10-13",
   "ai": false
  },
@@ -2534,22 +2542,6 @@
   "url": "https://job-boards.greenhouse.io/okx/jobs/7691998003",
   "posted": "2026-04-07",
   "ai": true
- },
- {
-  "company": "OKX",
-  "title": "Engineering Director, Frontend Business Lead",
-  "location": "Singapore, Singapore",
-  "url": "https://job-boards.greenhouse.io/okx/jobs/7687326003",
-  "posted": "2026-04-02",
-  "ai": false
- },
- {
-  "company": "OKX",
-  "title": "Engineering Director, Frontend",
-  "location": "Singapore, Singapore",
-  "url": "https://job-boards.greenhouse.io/okx/jobs/7687329003",
-  "posted": "2026-04-02",
-  "ai": false
  },
  {
   "company": "OKX",
