@@ -224,14 +224,6 @@
   "ai": false
  },
  {
-  "company": "Binance",
-  "title": "DevOps Architect",
-  "location": "Singapore",
-  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5082396101",
-  "posted": "2026-12-17",
-  "ai": false
- },
- {
   "company": "Airwallex",
   "title": "Senior Software Engineer (Frontend)",
   "location": "SG - Singapore",
@@ -428,14 +420,6 @@
   "title": "Senior Partner Solutions Architect",
   "location": "Singapore",
   "url": "https://jobs.elastic.co/jobs?gh_jid=8433032&gh_jid=8433032",
-  "posted": "2026-12-09",
-  "ai": false
- },
- {
-  "company": "Binance",
-  "title": "Full Stack Engineer — Recommendation Engine",
-  "location": "Hong Kong; Singapore; Taiwan",
-  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5073128101",
   "posted": "2026-12-09",
   "ai": false
  },
@@ -1370,16 +1354,16 @@
  {
   "company": "Binance",
   "title": "Pioneer Talent Program - Applied Data Scientist",
-  "location": "Hong Kong; Singapore",
-  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002575101",
+  "location": "Hong Kong; Singapore; Taiwan",
+  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002729101",
   "posted": "2026-10-13",
   "ai": false
  },
  {
   "company": "Binance",
   "title": "Pioneer Talent Program - Applied Data Scientist",
-  "location": "Hong Kong; Singapore; Taiwan",
-  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002729101",
+  "location": "Hong Kong; Singapore",
+  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002575101",
   "posted": "2026-10-13",
   "ai": false
  },
@@ -1420,6 +1404,14 @@
   "title": "Backend Engineer (Java) -Trading",
   "location": "Hong Kong; Singapore; Taiwan",
   "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002248101",
+  "posted": "2026-10-13",
+  "ai": false
+ },
+ {
+  "company": "Binance",
+  "title": "Backend Engineer (Java) - KYC Tech",
+  "location": "Hong Kong; Singapore; Taiwan",
+  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002387101",
   "posted": "2026-10-13",
   "ai": false
  },
@@ -1776,14 +1768,6 @@
   "ai": false
  },
  {
-  "company": "Datadog",
-  "title": "Senior Partner Manager - Channels (Security)",
-  "location": "Singapore, Singapore",
-  "url": "https://careers.datadoghq.com/detail/8164588/?gh_jid=8164588",
-  "posted": "2026-09-04",
-  "ai": false
- },
- {
   "company": "Databricks",
   "title": "Sr. Solutions Engineer",
   "location": "Singapore",
@@ -1836,14 +1820,6 @@
   "title": "Staff Data Scientist, Algorithm (Risk Product – AML & Financial Crime)",
   "location": "SG - Singapore",
   "url": "https://jobs.ashbyhq.com/airwallex/3644405e-f350-4a3a-bb53-54bfb9400efe",
-  "posted": "2026-09-01",
-  "ai": false
- },
- {
-  "company": "Airwallex",
-  "title": "Senior Salesforce Engineer, Growth",
-  "location": "SG - Singapore",
-  "url": "https://jobs.ashbyhq.com/airwallex/4647580d-7a98-4881-9aa7-aa3db4cecde5",
   "posted": "2026-09-01",
   "ai": false
  },
@@ -1985,7 +1961,7 @@
  },
  {
   "company": "OKX",
-  "title": "Senior/Staff Engineer - Trading Exchange Middle Platform- Market Analysis",
+  "title": "Senior/Staff Engineer - Trading Exchange Middle Platform",
   "location": "Singapore, Singapore",
   "url": "https://job-boards.greenhouse.io/okx/jobs/6543531003",
   "posted": "2026-08-07",
@@ -2893,14 +2869,6 @@
   "location": "Singapore, Singapore",
   "url": "https://job-boards.greenhouse.io/okx/jobs/6569486003",
   "posted": "2025-05-08",
-  "ai": false
- },
- {
-  "company": "OKX",
-  "title": "Staff / Senior Staff Software Engineer, Matching Engine",
-  "location": "Singapore, Singapore",
-  "url": "https://job-boards.greenhouse.io/okx/jobs/6543530003",
-  "posted": "2025-04-15",
   "ai": false
  },
  {
