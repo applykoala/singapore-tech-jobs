@@ -920,6 +920,14 @@
   "ai": false
  },
  {
+  "company": "Adyen",
+  "title": "Implementation Engineer",
+  "location": "Singapore",
+  "url": "https://job-boards.greenhouse.io/adyen/jobs/8370587",
+  "posted": "2026-11-11",
+  "ai": false
+ },
+ {
   "company": "Stripe",
   "title": "Specialist Solutions Architect, Crypto and Stablecoins",
   "location": "Singapore",
@@ -1354,16 +1362,16 @@
  {
   "company": "Binance",
   "title": "Pioneer Talent Program - Applied Data Scientist",
-  "location": "Hong Kong; Singapore",
-  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002575101",
+  "location": "Hong Kong; Singapore; Taiwan",
+  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002729101",
   "posted": "2026-10-13",
   "ai": false
  },
  {
   "company": "Binance",
   "title": "Pioneer Talent Program - Applied Data Scientist",
-  "location": "Hong Kong; Singapore; Taiwan",
-  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002729101",
+  "location": "Hong Kong; Singapore",
+  "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002575101",
   "posted": "2026-10-13",
   "ai": false
  },
